@@ -70,8 +70,7 @@
 
     /* LAYOUT */
     .page { padding:2rem 1.5rem; max-width:1200px; margin:0 auto; width:100%; flex:1; }
-    .page-title { font-family:'Outfit',sans-serif; font-size:1.5rem; font-weight:800; color:var(--navy); margin-bottom:.25rem; padding-left:.75rem; border-left:3px solid var(--cyan); }
-    .page-sub { color:var(--muted); font-size:.8rem; margin-bottom:1.5rem; line-height:1.5; }
+    .page-title { font-family:'Outfit',sans-serif; font-size:1.5rem; font-weight:800; color:var(--navy); margin-bottom:1.5rem; padding-left:.75rem; border-left:3px solid var(--cyan); }
     .back-btn { display:inline-flex; align-items:center; gap:.3rem; color:var(--muted); font-size:.8rem;
                 cursor:pointer; margin-bottom:1.25rem; background:none; border:none; padding:0; }
     .back-btn:hover { color:var(--cyan); }
@@ -88,8 +87,6 @@
             outline:none; cursor:pointer; max-width:155px; }
     .rcount { margin-left:auto; color:var(--muted); font-size:.74rem; white-space:nowrap; }
     .tscroll { overflow-x:auto; -webkit-overflow-scrolling:touch; }
-    .shint { display:none; font-size:.7rem; color:var(--muted); padding:.3rem 1rem; border-bottom:1px solid var(--border); }
-    @media(max-width:680px) { .shint { display:block; } }
     table { width:100%; border-collapse:collapse; min-width:520px; }
     thead tr { background:var(--navy); border-bottom:2px solid var(--cyan); }
     thead th { padding:.58rem .85rem; font-family:'Outfit',sans-serif; font-size:.63rem; font-weight:700;
@@ -133,6 +130,7 @@
     /* Team page: games left, charts stacked right */
     .team-layout { display:grid; grid-template-columns:1fr 1fr; gap:1.2rem; align-items:start; }
     .team-charts-col { display:flex; flex-direction:column; gap:1.2rem; }
+    .team-charts-col .cbox { margin-bottom:0; }
     @media(max-width:680px) { .team-layout { grid-template-columns:1fr; } }
 
     /* Section header inside games card */
@@ -176,8 +174,7 @@
 
     /* HOME */
     .home-wrap { padding:2.5rem 1.5rem 1.5rem; max-width:1200px; margin:0 auto; width:100%; box-sizing:border-box; flex:1; display:flex; flex-direction:column; align-items:stretch; }
-    .home-title { font-family:'Outfit',sans-serif; font-size:2rem; font-weight:800; color:var(--navy); margin-bottom:.4rem; padding-bottom:.5rem; border-bottom:3px solid var(--cyan); align-self:flex-start; }
-    .home-sub { color:var(--muted); margin-bottom:2.25rem; font-size:.9rem; }
+    .home-title { font-family:'Outfit',sans-serif; font-size:2rem; font-weight:800; color:var(--navy); margin-bottom:2.25rem; padding-bottom:.5rem; border-bottom:3px solid var(--cyan); align-self:flex-start; }
     /* Desktop: 4 cards in one row. Mobile: 2x2. Cards fill available height. */
     .card-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:1.25rem; align-items:stretch; flex:1; }
     @media(max-width:680px) { .card-grid { grid-template-columns:repeat(2,1fr); } }
@@ -499,7 +496,6 @@ function HomePage({ nav }) {
   return (
     <div className="home-wrap">
       <h1 className="home-title">Schauer Stats</h1>
-      <p className="home-sub">D3 men's basketball ratings, predictions, and resume scores</p>
       <div className="card-grid">
         {cards.map(c => (
           <div key={c.href} className="card" onClick={() => nav(c.href)}>
@@ -554,7 +550,6 @@ function RatingsPage({ nav }) {
   return (
     <div className="page">
       <h1 className="page-title">D3 Men's Basketball Ratings</h1>
-      <p className="page-sub">Predictive ratings and resume quality (wins above bubble) for all D3 teams &middot; Click a team name for their full profile</p>
       <div className="table-wrap">
         <div className="toolbar">
           <input className="srch" placeholder="Search teams..." value={search} onChange={e => setSearch(e.target.value)} />
@@ -563,7 +558,6 @@ function RatingsPage({ nav }) {
           </select>
           <span className="rcount">{updated && updated[0].scraper_last_run_display ? 'Updated ' + updated[0].scraper_last_run_display : ''}</span>
         </div>
-        <div className="shint">Scroll right to see all columns &rarr;</div>
         <div className="tscroll">
           <table>
             <thead><tr>
@@ -628,13 +622,11 @@ function PredictionsPage({ nav }) {
   return (
     <div className="page">
       <h1 className="page-title">D3 Score Predictions</h1>
-      <p className="page-sub">Upcoming games with pre-game score predictions</p>
       <div className="table-wrap">
         <div className="toolbar">
           <input className="srch" placeholder="Search teams..." value={search} onChange={e => setSearch(e.target.value)} />
           <span className="rcount">{filtered.length} games</span>
         </div>
-        <div className="shint">Scroll right to see all columns &rarr;</div>
         <div className="tscroll">
           <table>
             <thead><tr>
@@ -724,13 +716,11 @@ function AccuracyPage({ nav }) {
   return (
     <div className="page">
       <h1 className="page-title">Prediction Accuracy</h1>
-      <p className="page-sub">Predicted vs. actual scores for all completed games &middot; Click a team name to see their profile</p>
       <div className="table-wrap">
         <div className="toolbar">
           <input className="srch" placeholder="Search teams..." value={search} onChange={e => setSearch(e.target.value)} />
           <span className="rcount">{filtered.length} games</span>
         </div>
-        <div className="shint">Scroll right to see all columns &rarr;</div>
         <div className="tscroll">
           <table>
             <thead><tr>
@@ -834,7 +824,7 @@ function NpiBars({ by, view }) {
   if (!rows.length) return <div className="empty">No simulation data.</div>;
   // Narrower drawing on phones so the labels stay readable when the chart shrinks to fit
   const narrow = window.matchMedia('(max-width:680px)').matches;
-  const W=narrow ? 360 : 560, H=narrow ? 190 : 200, P={t:16,r:6,b:40,l:32};
+  const W=narrow ? 360 : 560, H=narrow ? 160 : 165, P={t:16,r:6,b:40,l:32};
   const iW=W-P.l-P.r, iH=H-P.t-P.b;
   const slot = iW / rows.length;
   const bw = Math.min(34, slot * 0.7);
@@ -883,7 +873,7 @@ function NpiOddsBox({ teamId }) {
   return (
     <div className="cbox">
       <div className="box-hdr npi-hdr">
-        <span>NCAA Tournament Odds</span>
+        <span>NPI Simulations</span>
         <div style={{display:'flex',alignItems:'center',gap:'.4rem'}}>
           {Object.entries(NPI_VIEWS).map(([k,v]) => (
             <button key={k} className={`sbtn${view===k?' active':''}`} onClick={() => setView(k)}>{v.label}</button>
@@ -1303,9 +1293,7 @@ function ConferencesPage({ nav }) {
   return (
     <div className="page">
       <h1 className="page-title">D3 Conferences</h1>
-      <p className="page-sub">{rows.length} conferences &middot; Click a conference name to see team standings</p>
       <div className="table-wrap">
-        <div className="shint">Scroll right to see all columns &rarr;</div>
         <div className="tscroll">
           <table>
             <thead><tr>
@@ -1398,7 +1386,6 @@ function ConferencePage({ confId, nav }) {
         <div className="cbs"><div className="val">{f1(conf.avg_rating)}</div><div className="lbl">Avg Rating</div></div>
       </div>
       <div className="table-wrap">
-        <div className="shint">Scroll right to see all columns &rarr;</div>
         <div className="tscroll">
           <table>
             <thead><tr>
