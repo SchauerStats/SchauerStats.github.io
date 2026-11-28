@@ -231,6 +231,10 @@
     .sbtn { font-size:.68rem; padding:.15rem .45rem; border-radius:3px; border:1px solid var(--border); cursor:pointer; background:transparent; color:var(--muted); }
     .npi-sum { display:flex; flex-wrap:wrap; gap:.35rem 1.1rem; margin-bottom:.55rem; font-size:.7rem; color:var(--muted); }
     .npi-sum b { font-family:'IBM Plex Mono',monospace; font-weight:500; color:var(--navy); margin-left:.25rem; }
+    @media(max-width:680px) {
+      .npi-sum { flex-wrap:nowrap; justify-content:space-between; gap:.3rem; font-size:clamp(.5rem, 2.3vw, .62rem); white-space:nowrap; }
+      .npi-sum b { margin-left:.15rem; }
+    }
     .npi-hdr { flex-wrap:wrap; gap:.4rem .6rem; }
     .npi-hdr span, .npi-hdr .sbtn { white-space:nowrap; }
     .npi-note { font-size:.66rem; color:var(--muted); margin-top:.35rem; }
