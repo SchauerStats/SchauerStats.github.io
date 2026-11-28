@@ -232,6 +232,11 @@
     }
     .empty { padding:1.2rem 1rem; color:var(--muted); font-size:.81rem; }
     .sbtn { font-size:.68rem; padding:.15rem .45rem; border-radius:3px; border:1px solid var(--border); cursor:pointer; background:transparent; color:var(--muted); }
+    .npi-sum { display:flex; flex-wrap:wrap; gap:.35rem 1.1rem; margin-bottom:.55rem; font-size:.7rem; color:var(--muted); }
+    .npi-sum b { font-family:'IBM Plex Mono',monospace; font-weight:500; color:var(--navy); margin-left:.25rem; }
+    .npi-hdr { flex-wrap:wrap; gap:.4rem .6rem; }
+    .npi-hdr span, .npi-hdr .sbtn { white-space:nowrap; }
+    .npi-note { font-size:.66rem; color:var(--muted); margin-top:.35rem; }
     .sbtn.active { background:var(--cyan); color:var(--navy); border-color:var(--cyan); font-weight:600; }
 
     /* PREDICTIONS */
@@ -813,6 +818,93 @@ function RHChart({ history }) {
   );
 }
 
+// NCAA TOURNAMENT ODDS (npi_sim.json)
+// Bars: chance of the selected outcome for each possible final loss total (D3 games, after conference tournaments).
+// Grey % under each loss total = how often the team finished with that many losses in the simulations.
+const NPI_VIEWS = {
+  at_large: { key:'p_at_large_if_needed', label:'At-Large If Needed', what:'At-Large If Needed' },
+  top8:     { key:'p_top8',               label:'Top 8',    what:'Top 8 NPI' },
+  top16:    { key:'p_top16',              label:'Top 16',   what:'Top 16 NPI' },
+};
+const pct = v => v == null ? '-' : Math.round(v * 100) + '%';
+
+function NpiBars({ by, view }) {
+  const v = NPI_VIEWS[view];
+  const rows = by.losses.map((l,i) => ({ l, share:by.share[i], p:by[v.key][i] }));
+  if (!rows.length) return <div className="empty">No simulation data.</div>;
+  // Narrower drawing on phones so the labels stay readable when the chart shrinks to fit
+  const narrow = window.matchMedia('(max-width:680px)').matches;
+  const W=narrow ? 360 : 560, H=narrow ? 190 : 200, P={t:16,r:6,b:40,l:32};
+  const iW=W-P.l-P.r, iH=H-P.t-P.b;
+  const slot = iW / rows.length;
+  const bw = Math.min(34, slot * 0.7);
+  const yS = p => P.t + (1-p)*iH;
+  return (
+    <svg viewBox={`0 0 ${W} ${H}`} style={{width:'100%',display:'block'}} xmlns="http://www.w3.org/2000/svg">
+      {[0,0.25,0.5,0.75,1].map(t => (
+        <g key={t}>
+          <line x1={P.l} y1={yS(t)} x2={W-P.r} y2={yS(t)} stroke={t===0 ? '#DDE1EA' : '#EEF1F5'} strokeWidth="1"/>
+          <text x={P.l-5} y={yS(t)+3.5} textAnchor="end" fontSize="9" fill="#9CA3AF">{t*100}%</text>
+        </g>
+      ))}
+      {rows.map((r,i) => {
+        const cx = P.l + slot*(i+0.5);
+        const h = r.p == null ? 0 : Math.max(r.p*iH, r.p > 0 ? 2 : 0);
+        const tip = r.l + (r.l === 1 ? ' loss' : ' losses') + ': ' + (r.p == null
+          ? 'won the automatic bid in every simulation with this record'
+          : pct(r.p) + ' ' + v.what) + ' (' + pct(r.share) + ' chance of finishing with this record)';
+        return (
+          <g key={r.l}>
+            <title>{tip}</title>
+            <rect x={cx-slot/2} y={P.t} width={slot} height={iH+P.b} fill="transparent"/>
+            {h > 0 && <path d={`M ${cx-bw/2} ${yS(0)} V ${yS(0)-h+Math.min(4,h)} Q ${cx-bw/2} ${yS(0)-h} ${cx-bw/2+Math.min(4,h)} ${yS(0)-h} H ${cx+bw/2-Math.min(4,h)} Q ${cx+bw/2} ${yS(0)-h} ${cx+bw/2} ${yS(0)-h+Math.min(4,h)} V ${yS(0)} Z`} fill="#081F2C" stroke="#00AEEF" strokeWidth="1.5"/>}
+            <text x={cx} y={yS(0)-h-4} textAnchor="middle" fontSize="9" fill={r.p == null ? '#9CA3AF' : '#081F2C'} fontFamily="'IBM Plex Mono',monospace">{r.p == null ? 'AQ' : pct(r.p)}</text>
+            <text x={cx} y={H-P.b+13} textAnchor="middle" fontSize="10" fill="#081F2C" fontFamily="'IBM Plex Mono',monospace">{r.l}</text>
+            <text x={cx} y={H-P.b+25} textAnchor="middle" fontSize="8" fill="#9CA3AF" fontFamily="'IBM Plex Mono',monospace">{pct(r.share)}</text>
+          </g>
+        );
+      })}
+    </svg>
+  );
+}
+
+// " Updated Nov 28." from npi_sim.json; nothing if the field is missing
+function simUpdated(file) {
+  if (!file.updated) return null;
+  const d = new Date(String(file.updated).slice(0,10) + 'T12:00:00');
+  return isNaN(d) ? null : ' Updated ' + d.toLocaleDateString('en-US', { month:'short', day:'numeric' }) + '.';
+}
+
+function NpiOddsBox({ teamId }) {
+  const { data } = useData('npi_sim.json');
+  const [view, setView] = useState('at_large');
+  const sim = data && data[0] && data[0].teams ? data[0].teams[teamId] : null;
+  if (!sim || !sim.by_losses_final) return null;
+  return (
+    <div className="cbox">
+      <div className="box-hdr npi-hdr">
+        <span>NCAA Tournament Odds</span>
+        <div style={{display:'flex',alignItems:'center',gap:'.4rem'}}>
+          {Object.entries(NPI_VIEWS).map(([k,v]) => (
+            <button key={k} className={`sbtn${view===k?' active':''}`} onClick={() => setView(k)}>{v.label}</button>
+          ))}
+        </div>
+      </div>
+      <div className="box-body">
+        <div className="npi-sum">
+          <span>Bid<b>{pct(sim.p_bid)}</b></span>
+          <span>Auto Bid<b>{pct(sim.p_aq)}</b></span>
+          <span>At-Large If Needed<b>{pct(sim.p_at_large_if_needed)}</b></span>
+          <span>Top 8<b>{pct(sim.p_top8)}</b></span>
+          <span>Top 16<b>{pct(sim.p_top16)}</b></span>
+        </div>
+        <NpiBars by={sim.by_losses_final} view={view} />
+        <div className="npi-note">Final D3 losses after the conference tournament. Grey % = chance of finishing with that many.{simUpdated(data[0])}</div>
+      </div>
+    </div>
+  );
+}
+
 // WAB HISTORY CHART (per-season wins above bubble)
 function WABChart({ history }) {
   const wabData = history.filter(h => h.wab != null);
@@ -1115,6 +1207,7 @@ function TeamPage({ teamId, nav }) {
 
         {/* RIGHT: charts stacked */}
         <div className="team-charts-col">
+          <NpiOddsBox teamId={teamId} />
           <div className="cbox">
             <div className="box-hdr">
               <span>Rating History</span>
