@@ -893,7 +893,7 @@ function NpiOddsBox({ teamId }) {
           <span>Top 16<b>{pct(sim.p_top16)}</b></span>
         </div>
         <NpiBars by={sim.by_losses_final} view={view} />
-        <div className="npi-note">Final D3 losses after the conference tournament. Grey % = chance of finishing with that many.{simUpdated(data[0])}</div>
+        <div className="npi-note">X-axis = final D3 losses after conf. tournament. Grey % = chance of that many losses.{simUpdated(data[0])}</div>
       </div>
     </div>
   );
