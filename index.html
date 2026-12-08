@@ -342,6 +342,9 @@ function parseRoute(hash) {
 }
 
 // HELPERS
+// SOR as a percentage with one decimal (0.2935 -> 29.4%)
+function fmtSor(v) { return v == null || !isFinite(v) ? '-' : (v * 100).toFixed(1) + '%'; }
+
 function hs(val, min, max, rev = false) {
   if (val == null || !isFinite(min) || !isFinite(max) || min === max) return {};
   let t = (val - min) / (max - min);
@@ -543,10 +546,10 @@ function RatingsPage({ nav }) {
   const [on,ox] = of.length ? [Math.min(...of), Math.max(...of)] : [0,1];
   const [dn,dx] = df.length ? [Math.min(...df), Math.max(...df)] : [0,1];
   const [wn,wx] = wb.length ? [Math.min(...wb), Math.max(...wb)] : [-1,1];
-  const wqa = rows.map(t => t.win_qual  != null ? +t.win_qual  : null).filter(v => v != null && isFinite(v));
-  const lqa = rows.map(t => t.loss_qual != null ? +t.loss_qual : null).filter(v => v != null && isFinite(v));
+  const wqa = rows.map(t => t.sor     != null ? +t.sor     : null).filter(v => v != null && isFinite(v));
+  const lqa = rows.map(t => t.em_plus != null ? +t.em_plus : null).filter(v => v != null && isFinite(v));
   const [wqn,wqx] = wqa.length ? [Math.min(...wqa), Math.max(...wqa)] : [0,1];
-  const [lqn,lqx] = lqa.length ? [Math.min(...lqa), Math.max(...lqa)] : [-1,0];
+  const [lqn,lqx] = lqa.length ? [Math.min(...lqa), Math.max(...lqa)] : [0,1];
 
   if (loading) return <Spin />;
   if (error)   return <ErrMsg m={error} />;
@@ -574,8 +577,8 @@ function RatingsPage({ nav }) {
               <Th col="def"        sc={sc} ico={ico} tog={tog} tip="Defensive rating: opponent-adjusted points allowed per 100 possessions. Lower is better.">Def</Th>
               <Th col="pace"       sc={sc} ico={ico} tog={tog} tip="Tempo: estimated possessions per 40 minutes">Tempo</Th>
               <Th col="wab"        sc={sc} ico={ico} tog={tog} tip="Wins Above Bubble: how many more wins this team has than a hypothetical bubble-caliber team would earn against the same schedule">WAB</Th>
-              <Th col="win_qual"   sc={sc} ico={ico} tog={tog} tip="Win Quality: total WAB credit earned from wins only">Win Qual</Th>
-              <Th col="loss_qual"  sc={sc} ico={ico} tog={tog} tip="Loss Quality: total WAB penalty from losses (negative values are worse)">Loss Qual</Th>
+              <Th col="sor"        sc={sc} ico={ico} tog={tog} tip="SOR (Strength of Record): chance a typical 25th-best team would have at least as many wins against the same schedule. Lower is better">SOR</Th>
+              <Th col="em_plus"    sc={sc} ico={ico} tog={tog} tip="EM+ (Efficiency Margin Plus): margin per 100 possessions above or below what a typical 25th-best team would have against the same schedule. Higher is better">EM+</Th>
               <Th col="rank"        sc={sc} ico={ico} tog={tog} tip="National predictive rating rank among all D3 teams">Rtg Rank</Th>
               <Th col="resume_rank" sc={sc} ico={ico} tog={tog} tip="National resume rank (Wins Above Bubble) among all D3 teams">Res Rank</Th>
             </tr></thead>
@@ -593,8 +596,8 @@ function RatingsPage({ nav }) {
                   <td className="hc" style={t.wab != null ? wabHs(+t.wab, wn, wx) : {}}>
                     {t.wab != null ? (+t.wab).toFixed(1) : '-'}
                   </td>
-                  <td className="hc" style={t.win_qual  != null ? hs(+t.win_qual,  wqn, wqx)       : {}}>{t.win_qual  != null ? (+t.win_qual).toFixed(1)  : '-'}</td>
-                  <td className="hc" style={t.loss_qual != null ? hs(+t.loss_qual, lqn, lqx)       : {}}>{t.loss_qual != null ? (+t.loss_qual).toFixed(1) : '-'}</td>
+                  <td className="hc" style={t.sor     != null ? hs(+t.sor,     wqn, wqx, true) : {}}>{fmtSor(t.sor)}</td>
+                  <td className="hc" style={t.em_plus != null ? hs(+t.em_plus, lqn, lqx)       : {}}>{t.em_plus != null ? (+t.em_plus).toFixed(1) : '-'}</td>
                   <td className="rc">#{t.rank}</td>
                   <td className="rc">{t.resume_rank ? `#${t.resume_rank}` : '-'}</td>
                 </tr>
@@ -1154,8 +1157,8 @@ function TeamPage({ teamId, nav }) {
     { val: (+team.def).toFixed(1),  lbl: 'Def Rating' },
     { val: (+team.pace).toFixed(1), lbl: 'Tempo' },
     team.wab       != null && { val: (+team.wab).toFixed(2), lbl: 'Wins Above Bubble' },
-    team.win_qual  != null && { val: (+team.win_qual).toFixed(2),                        lbl: 'Win Quality' },
-    team.loss_qual != null && { val: (+team.loss_qual).toFixed(2),                       lbl: 'Loss Quality' },
+    team.sor      != null && { val: fmtSor(team.sor),                                    lbl: 'Strength of Record' },
+    team.em_plus  != null && { val: (+team.em_plus).toFixed(1),                         lbl: 'Eff Margin Above Top 25' },
   ].filter(Boolean);
 
   return (
@@ -1265,8 +1268,8 @@ function ConferencesPage({ nav }) {
         avg_def:    avg(ct.map(t => +t.def)),
         avg_tempo:  avg(ct.map(t => +t.pace)),
         avg_resume: avg(ct.map(t => t.wab != null ? +t.wab : null)),
-        avg_win_qual:  avg2(ct.map(t => t.win_qual  != null ? +t.win_qual  : null)),
-        avg_loss_qual: avg2(ct.map(t => t.loss_qual != null ? +t.loss_qual : null)),
+        avg_sor:      avg2(ct.map(t => t.sor     != null ? +t.sor     : null)),
+        avg_em_plus:  avg2(ct.map(t => t.em_plus != null ? +t.em_plus : null)),
       };
     });
     // Conference rank by average rating (same as the Conf. Rank on each conference page)
@@ -1289,10 +1292,10 @@ function ConferencesPage({ nav }) {
   const [rLo,rHi]   = avgRat.length   ? [Math.min(...avgRat),   Math.max(...avgRat)]   : [0,1];
   // tLo/tHi removed — tempo column no longer uses conditional formatting
   const [resLo,resHi] = avgRes.length ? [Math.min(...avgRes),   Math.max(...avgRes)]   : [0,1];
-  const avgWq = rows.map(r => r.avg_win_qual).filter(v => v != null && isFinite(v));
-  const avgLq = rows.map(r => r.avg_loss_qual).filter(v => v != null && isFinite(v));
+  const avgWq = rows.map(r => r.avg_sor).filter(v => v != null && isFinite(v));
+  const avgLq = rows.map(r => r.avg_em_plus).filter(v => v != null && isFinite(v));
   const [wqLo,wqHi] = avgWq.length ? [Math.min(...avgWq), Math.max(...avgWq)] : [0,1];
-  const [lqLo,lqHi] = avgLq.length ? [Math.min(...avgLq), Math.max(...avgLq)] : [-1,0];
+  const [lqLo,lqHi] = avgLq.length ? [Math.min(...avgLq), Math.max(...avgLq)] : [0,1];
 
   return (
     <div className="page">
@@ -1309,8 +1312,8 @@ function ConferencesPage({ nav }) {
               <Th col="avg_def"     sc={sc} ico={ico} tog={tog} tip="Average defensive rating: opponent-adjusted points allowed per 100 possessions (lower is better)">Avg Def</Th>
               <Th col="avg_tempo"   sc={sc} ico={ico} tog={tog} tip="Average tempo: estimated possessions per 40 minutes">Avg Tempo</Th>
               <Th col="avg_resume"  sc={sc} ico={ico} tog={tog} tip="Average Wins Above Bubble across all teams in the conference">Avg WAB</Th>
-              <Th col="avg_win_qual"  sc={sc} ico={ico} tog={tog} tip="Average Win Quality (WAB credit earned from wins) across teams that have played">Avg Win Qual</Th>
-              <Th col="avg_loss_qual" sc={sc} ico={ico} tog={tog} tip="Average Loss Quality (WAB penalty from losses, negative is worse) across teams that have played">Avg Loss Qual</Th>
+              <Th col="avg_sor"       sc={sc} ico={ico} tog={tog} tip="Average SOR (Strength of Record) across teams that count toward NPI. Lower is better">Avg SOR</Th>
+              <Th col="avg_em_plus"   sc={sc} ico={ico} tog={tog} tip="Average EM+ (Efficiency Margin Plus) across teams that count toward NPI. Higher is better">Avg EM+</Th>
             </tr></thead>
             <tbody>
               {rows.map((c, idx) => (
@@ -1323,8 +1326,8 @@ function ConferencesPage({ nav }) {
                   <td className="hc" style={hs(c.avg_def,    dLo, dHi, true)}>{f1(c.avg_def)}</td>
                   <td className="mono">{f1(c.avg_tempo)}</td>
                   <td className="hc" style={c.avg_resume != null ? wabHs(c.avg_resume, resLo, resHi) : {}}>{f1(c.avg_resume)}</td>
-                  <td className="hc" style={c.avg_win_qual  != null ? hs(c.avg_win_qual,  wqLo, wqHi) : {}}>{f1(c.avg_win_qual)}</td>
-                  <td className="hc" style={c.avg_loss_qual != null ? hs(c.avg_loss_qual, lqLo, lqHi) : {}}>{f1(c.avg_loss_qual)}</td>
+                  <td className="hc" style={c.avg_sor     != null ? hs(c.avg_sor,     wqLo, wqHi, true) : {}}>{fmtSor(c.avg_sor)}</td>
+                  <td className="hc" style={c.avg_em_plus != null ? hs(c.avg_em_plus, lqLo, lqHi) : {}}>{f1(c.avg_em_plus)}</td>
                 </tr>
               ))}
             </tbody>
@@ -1366,10 +1369,10 @@ function ConferencePage({ confId, nav }) {
   const [on,ox] = of.length>1?[Math.min(...of),Math.max(...of)]:[0,1];
   const [dn,dx] = df.length>1?[Math.min(...df),Math.max(...df)]:[0,1];
   const [wn,wx] = wb.length  ?[Math.min(...wb),Math.max(...wb)]:[-1,1];
-  const wqa = rows.map(t => t.win_qual  != null ? +t.win_qual  : null).filter(v => v != null && isFinite(v));
-  const lqa = rows.map(t => t.loss_qual != null ? +t.loss_qual : null).filter(v => v != null && isFinite(v));
+  const wqa = rows.map(t => t.sor     != null ? +t.sor     : null).filter(v => v != null && isFinite(v));
+  const lqa = rows.map(t => t.em_plus != null ? +t.em_plus : null).filter(v => v != null && isFinite(v));
   const [wqn,wqx] = wqa.length ? [Math.min(...wqa), Math.max(...wqa)] : [0,1];
-  const [lqn,lqx] = lqa.length ? [Math.min(...lqa), Math.max(...lqa)] : [-1,0];
+  const [lqn,lqx] = lqa.length ? [Math.min(...lqa), Math.max(...lqa)] : [0,1];
 
   if (loading) return <Spin />;
   if (error)   return <ErrMsg m={error} />;
@@ -1401,8 +1404,8 @@ function ConferencePage({ confId, nav }) {
               <Th col="def"         sc={sc} ico={ico} tog={tog} tip="Defensive rating: opponent-adjusted points allowed per 100 possessions. Lower is better.">Def</Th>
               <Th col="pace"        sc={sc} ico={ico} tog={tog} className="tempo-col" tip="Tempo: estimated possessions per 40 minutes">Tempo</Th>
               <Th col="wab"         sc={sc} ico={ico} tog={tog} tip="Wins Above Bubble: how many more wins this team has than a hypothetical bubble-caliber team would earn against the same schedule">WAB</Th>
-              <Th col="win_qual"    sc={sc} ico={ico} tog={tog} tip="Win Quality: total WAB credit earned from wins only">Win Qual</Th>
-              <Th col="loss_qual"   sc={sc} ico={ico} tog={tog} tip="Loss Quality: total WAB penalty from losses (negative values are worse)">Loss Qual</Th>
+              <Th col="sor"         sc={sc} ico={ico} tog={tog} tip="SOR (Strength of Record): chance a typical 25th-best team would have at least as many wins against the same schedule. Lower is better">SOR</Th>
+              <Th col="em_plus"     sc={sc} ico={ico} tog={tog} tip="EM+ (Efficiency Margin Plus): margin per 100 possessions above or below what a typical 25th-best team would have against the same schedule. Higher is better">EM+</Th>
               <Th col="rank"        sc={sc} ico={ico} tog={tog} tip="National predictive rating rank among all D3 teams">Natl. Rtg</Th>
               <Th col="resume_rank" sc={sc} ico={ico} tog={tog} tip="National resume rank (Wins Above Bubble) among all D3 teams">Natl. Res.</Th>
             </tr></thead>
@@ -1417,8 +1420,8 @@ function ConferencePage({ confId, nav }) {
                   <td className="hc" style={hs(+t.def,    dn, dx, true)}>{(+t.def).toFixed(1)}</td>
                   <td className="mono">{(+t.pace).toFixed(1)}</td>
                   <td className="hc" style={t.wab!=null?wabHs(+t.wab,wn,wx):{}}>{t.wab!=null?(+t.wab).toFixed(1):'-'}</td>
-                  <td className="hc" style={t.win_qual  != null ? hs(+t.win_qual,  wqn, wqx) : {}}>{t.win_qual  != null ? (+t.win_qual).toFixed(1)  : '-'}</td>
-                  <td className="hc" style={t.loss_qual != null ? hs(+t.loss_qual, lqn, lqx) : {}}>{t.loss_qual != null ? (+t.loss_qual).toFixed(1) : '-'}</td>
+                  <td className="hc" style={t.sor     != null ? hs(+t.sor,     wqn, wqx, true) : {}}>{fmtSor(t.sor)}</td>
+                  <td className="hc" style={t.em_plus != null ? hs(+t.em_plus, lqn, lqx) : {}}>{t.em_plus != null ? (+t.em_plus).toFixed(1) : '-'}</td>
                   <td className="rc">#{t.rank}</td>
                   <td className="rc">{t.resume_rank ? `#${t.resume_rank}` : '-'}</td>
                 </tr>
