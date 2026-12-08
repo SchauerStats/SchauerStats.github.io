@@ -578,7 +578,7 @@ function RatingsPage({ nav }) {
               <Th col="pace"       sc={sc} ico={ico} tog={tog} tip="Tempo: estimated possessions per 40 minutes">Tempo</Th>
               <Th col="wab"        sc={sc} ico={ico} tog={tog} tip="Wins Above Bubble: how many more wins this team has than a hypothetical bubble-caliber team would earn against the same schedule">WAB</Th>
               <Th col="sor"        sc={sc} ico={ico} tog={tog} tip="SOR (Strength of Record): chance a typical 25th-best team would have at least as many wins against the same schedule. Lower is better">SOR</Th>
-              <Th col="em_plus"    sc={sc} ico={ico} tog={tog} tip="EM+ (Efficiency Margin Plus): margin per 100 possessions above or below what a typical 25th-best team would have against the same schedule. Higher is better">EM+</Th>
+              <Th col="em_plus"    sc={sc} ico={ico} tog={tog} tip="EMA25 (Efficiency Margin Above Top 25): margin per 100 possessions above or below what a typical 25th-best team would have against the same schedule. Higher is better">EMA25</Th>
               <Th col="rank"        sc={sc} ico={ico} tog={tog} tip="National predictive rating rank among all D3 teams">Rtg Rank</Th>
               <Th col="resume_rank" sc={sc} ico={ico} tog={tog} tip="National resume rank (Wins Above Bubble) among all D3 teams">Res Rank</Th>
             </tr></thead>
@@ -1313,7 +1313,7 @@ function ConferencesPage({ nav }) {
               <Th col="avg_tempo"   sc={sc} ico={ico} tog={tog} tip="Average tempo: estimated possessions per 40 minutes">Avg Tempo</Th>
               <Th col="avg_resume"  sc={sc} ico={ico} tog={tog} tip="Average Wins Above Bubble across all teams in the conference">Avg WAB</Th>
               <Th col="avg_sor"       sc={sc} ico={ico} tog={tog} tip="Average SOR (Strength of Record) across teams that count toward NPI. Lower is better">Avg SOR</Th>
-              <Th col="avg_em_plus"   sc={sc} ico={ico} tog={tog} tip="Average EM+ (Efficiency Margin Plus) across teams that count toward NPI. Higher is better">Avg EM+</Th>
+              <Th col="avg_em_plus"   sc={sc} ico={ico} tog={tog} tip="Average EMA25 (Efficiency Margin Above Top 25) across teams that count toward NPI. Higher is better">Avg EMA25</Th>
             </tr></thead>
             <tbody>
               {rows.map((c, idx) => (
@@ -1405,7 +1405,7 @@ function ConferencePage({ confId, nav }) {
               <Th col="pace"        sc={sc} ico={ico} tog={tog} className="tempo-col" tip="Tempo: estimated possessions per 40 minutes">Tempo</Th>
               <Th col="wab"         sc={sc} ico={ico} tog={tog} tip="Wins Above Bubble: how many more wins this team has than a hypothetical bubble-caliber team would earn against the same schedule">WAB</Th>
               <Th col="sor"         sc={sc} ico={ico} tog={tog} tip="SOR (Strength of Record): chance a typical 25th-best team would have at least as many wins against the same schedule. Lower is better">SOR</Th>
-              <Th col="em_plus"     sc={sc} ico={ico} tog={tog} tip="EM+ (Efficiency Margin Plus): margin per 100 possessions above or below what a typical 25th-best team would have against the same schedule. Higher is better">EM+</Th>
+              <Th col="em_plus"     sc={sc} ico={ico} tog={tog} tip="EMA25 (Efficiency Margin Above Top 25): margin per 100 possessions above or below what a typical 25th-best team would have against the same schedule. Higher is better">EMA25</Th>
               <Th col="rank"        sc={sc} ico={ico} tog={tog} tip="National predictive rating rank among all D3 teams">Natl. Rtg</Th>
               <Th col="resume_rank" sc={sc} ico={ico} tog={tog} tip="National resume rank (Wins Above Bubble) among all D3 teams">Natl. Res.</Th>
             </tr></thead>
