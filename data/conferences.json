@@ -3,7 +3,7 @@
     "conference_id":"odac",
     "conference":"ODAC",
     "team_count":12,
-    "avg_rating":12.31,
+    "avg_rating":12.32,
     "best_rank":1,
     "team_ids":[
       "randolph-macon",
@@ -80,7 +80,7 @@
     "conference_id":"uaa",
     "conference":"UAA",
     "team_count":8,
-    "avg_rating":16.94,
+    "avg_rating":17.32,
     "best_rank":7,
     "team_ids":[
       "washington-u",
@@ -321,7 +321,7 @@
     "conference_id":"macc",
     "conference":"MACC",
     "team_count":9,
-    "avg_rating":0.84,
+    "avg_rating":0.83,
     "best_rank":30,
     "team_ids":[
       "hood",
@@ -355,29 +355,11 @@
     ]
   },
   {
-    "conference_id":"newmac",
-    "conference":"NEWMAC",
-    "team_count":9,
-    "avg_rating":3.05,
-    "best_rank":36,
-    "team_ids":[
-      "wpi",
-      "babson",
-      "emerson",
-      "wheaton-mass",
-      "salve-regina",
-      "springfield",
-      "mit",
-      "clark",
-      "coast-guard"
-    ]
-  },
-  {
     "conference_id":"land",
     "conference":"LAND",
     "team_count":10,
-    "avg_rating":1.17,
-    "best_rank":38,
+    "avg_rating":1.19,
+    "best_rank":37,
     "team_ids":[
       "catholic",
       "drew",
@@ -389,6 +371,24 @@
       "moravian",
       "goucher",
       "lycoming"
+    ]
+  },
+  {
+    "conference_id":"newmac",
+    "conference":"NEWMAC",
+    "team_count":9,
+    "avg_rating":2.74,
+    "best_rank":38,
+    "team_ids":[
+      "wpi",
+      "babson",
+      "emerson",
+      "wheaton-mass",
+      "salve-regina",
+      "springfield",
+      "mit",
+      "clark",
+      "coast-guard"
     ]
   },
   {
@@ -452,8 +452,8 @@
     "conference_id":"uec",
     "conference":"UEC",
     "team_count":12,
-    "avg_rating":-12.48,
-    "best_rank":53,
+    "avg_rating":-12.44,
+    "best_rank":48,
     "team_ids":[
       "lancaster-bible",
       "penn-state-harrisburg",
@@ -546,7 +546,7 @@
     "conference_id":"pac",
     "conference":"PAC",
     "team_count":13,
-    "avg_rating":-5.45,
+    "avg_rating":-5.44,
     "best_rank":91,
     "team_ids":[
       "st-vincent",
@@ -568,7 +568,7 @@
     "conference_id":"macf",
     "conference":"MACF",
     "team_count":9,
-    "avg_rating":-0.73,
+    "avg_rating":-0.74,
     "best_rank":92,
     "team_ids":[
       "stevens",
@@ -586,8 +586,8 @@
     "conference_id":"lec",
     "conference":"LEC",
     "team_count":9,
-    "avg_rating":0.69,
-    "best_rank":94,
+    "avg_rating":0.66,
+    "best_rank":95,
     "team_ids":[
       "southern-maine",
       "keene-state",
@@ -605,7 +605,7 @@
     "conference":"CCS",
     "team_count":6,
     "avg_rating":-3.3,
-    "best_rank":104,
+    "best_rank":105,
     "team_ids":[
       "belhaven",
       "lagrange",
@@ -620,7 +620,7 @@
     "conference":"E8",
     "team_count":12,
     "avg_rating":-4.23,
-    "best_rank":105,
+    "best_rank":106,
     "team_ids":[
       "brockport",
       "suny-geneseo",
@@ -641,7 +641,7 @@
     "conference":"NWC",
     "team_count":9,
     "avg_rating":1.68,
-    "best_rank":109,
+    "best_rank":110,
     "team_ids":[
       "willamette",
       "puget-sound",
@@ -658,7 +658,7 @@
     "conference_id":"nac",
     "conference":"NAC",
     "team_count":8,
-    "avg_rating":-14.99,
+    "avg_rating":-15.01,
     "best_rank":128,
     "team_ids":[
       "maine-farmington",
@@ -675,7 +675,7 @@
     "conference_id":"aec",
     "conference":"AEC",
     "team_count":6,
-    "avg_rating":-12.22,
+    "avg_rating":-12.36,
     "best_rank":129,
     "team_ids":[
       "marymount",
@@ -690,7 +690,7 @@
     "conference_id":"sky",
     "conference":"SKY",
     "team_count":12,
-    "avg_rating":-12.22,
+    "avg_rating":-12.23,
     "best_rank":131,
     "team_ids":[
       "farmingdale-state",
@@ -762,12 +762,12 @@
     "conference_id":"mascac",
     "conference":"MASCAC",
     "team_count":7,
-    "avg_rating":-6.49,
-    "best_rank":192,
+    "avg_rating":-6.47,
+    "best_rank":191,
     "team_ids":[
       "westfield-state",
-      "worcester-state",
       "salem-state",
+      "worcester-state",
       "bridgewater-state",
       "fitchburg-state",
       "framingham-state",
@@ -778,12 +778,12 @@
     "conference_id":"cunyac",
     "conference":"CUNYAC",
     "team_count":8,
-    "avg_rating":-18.86,
+    "avg_rating":-18.87,
     "best_rank":247,
     "team_ids":[
       "lehman",
-      "ccny",
       "baruch",
+      "ccny",
       "brooklyn",
       "john-jay",
       "york-n-y",

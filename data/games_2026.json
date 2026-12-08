@@ -492,8 +492,8 @@
     "pred_score_1":69.495,
     "pred_score_2":62.941,
     "error":23.446,
-    "t1_wab":0.069,
-    "t2_wab":-0.723
+    "t1_wab":0.068,
+    "t2_wab":-0.724
   },
   {
     "game_key":"2026-11-06_Methodist_St. Mary's (MD)",
@@ -636,7 +636,7 @@
     "pred_score_1":67.523,
     "pred_score_2":73.507,
     "error":8.984,
-    "t1_wab":0.105,
+    "t1_wab":0.104,
     "t2_wab":-0.966
   },
   {
@@ -1069,7 +1069,7 @@
     "pred_score_2":70.404,
     "error":2.437,
     "t1_wab":0.044,
-    "t2_wab":-0.797
+    "t2_wab":-0.796
   },
   {
     "game_key":"2026-11-06_Centenary (NJ)_TCNJ",
@@ -1084,8 +1084,8 @@
     "pred_score_1":81.032,
     "pred_score_2":68.664,
     "error":5.368,
-    "t1_wab":0.041,
-    "t2_wab":-0.911
+    "t1_wab":0.038,
+    "t2_wab":-0.912
   },
   {
     "game_key":"2026-11-06_Franklin_Olivet",
@@ -1181,7 +1181,7 @@
     "pred_score_2":71.174,
     "error":19.461,
     "t1_wab":0.118,
-    "t2_wab":-0.657
+    "t2_wab":-0.656
   },
   {
     "game_key":"2026-11-06_Elizabethtown_McDaniel",
@@ -1325,7 +1325,7 @@
     "pred_score_2":76.196,
     "error":5.208,
     "t1_wab":0.02,
-    "t2_wab":-0.816
+    "t2_wab":-0.817
   },
   {
     "game_key":"2026-11-06_Clarkson_Emmanuel (MA)",
@@ -1341,7 +1341,7 @@
     "pred_score_2":70.343,
     "error":0.293,
     "t1_wab":0.131,
-    "t2_wab":-0.801
+    "t2_wab":-0.799
   },
   {
     "game_key":"2026-11-06_Drew_FDU-Florham",
@@ -1357,7 +1357,7 @@
     "pred_score_2":72.276,
     "error":16.811,
     "t1_wab":0.051,
-    "t2_wab":-0.812
+    "t2_wab":-0.808
   },
   {
     "game_key":"2026-11-06_Chapman_Trinity (TX)",
@@ -1517,7 +1517,7 @@
     "pred_score_2":63.058,
     "error":13.673,
     "t1_wab":0.023,
-    "t2_wab":-0.895
+    "t2_wab":-0.896
   },
   {
     "game_key":"2026-11-07_Haverford_Rutgers-Camden",
@@ -1532,7 +1532,7 @@
     "pred_score_1":70.663,
     "pred_score_2":66.361,
     "error":0.698,
-    "t1_wab":0.069,
+    "t1_wab":0.068,
     "t2_wab":-0.858
   },
   {
@@ -1548,8 +1548,8 @@
     "pred_score_1":80.222,
     "pred_score_2":81.68,
     "error":37.458,
-    "t1_wab":0.197,
-    "t2_wab":-0.661
+    "t1_wab":0.198,
+    "t2_wab":-0.649
   },
   {
     "game_key":"2026-11-07_John Carroll_Pitt.-Bradford",
@@ -1676,7 +1676,7 @@
     "pred_score_1":67.434,
     "pred_score_2":69.492,
     "error":4.058,
-    "t1_wab":0.434,
+    "t1_wab":0.435,
     "t2_wab":-0.66
   },
   {
@@ -1965,7 +1965,7 @@
     "pred_score_2":69.1,
     "error":2.403,
     "t1_wab":0.279,
-    "t2_wab":-0.377
+    "t2_wab":-0.376
   },
   {
     "game_key":"2026-11-07_Otterbein_Waynesburg",
@@ -2044,8 +2044,8 @@
     "pred_score_1":82.527,
     "pred_score_2":70.578,
     "error":3.949,
-    "t1_wab":0.126,
-    "t2_wab":-0.59
+    "t1_wab":0.125,
+    "t2_wab":-0.592
   },
   {
     "game_key":"2026-11-07_Neumann_Schreiner",
@@ -2300,7 +2300,7 @@
     "pred_score_1":70.35,
     "pred_score_2":77.267,
     "error":20.918,
-    "t1_wab":0.198,
+    "t1_wab":0.197,
     "t2_wab":-0.879
   },
   {
@@ -2317,7 +2317,7 @@
     "pred_score_2":67.111,
     "error":12.902,
     "t1_wab":0.084,
-    "t2_wab":-0.801
+    "t2_wab":-0.799
   },
   {
     "game_key":"2026-11-07_CWRU_Oswego St.",
@@ -2380,8 +2380,8 @@
     "pred_score_1":70.499,
     "pred_score_2":71.803,
     "error":7.304,
-    "t1_wab":0.309,
-    "t2_wab":-0.396
+    "t1_wab":0.384,
+    "t2_wab":-0.394
   },
   {
     "game_key":"2026-11-07_Bluffton_Ohio Northern",
@@ -2445,7 +2445,7 @@
     "pred_score_2":84.926,
     "error":5.725,
     "t1_wab":0.087,
-    "t2_wab":-0.776
+    "t2_wab":-0.777
   },
   {
     "game_key":"2026-11-07_Beloit_Maranatha Baptist",
@@ -2716,8 +2716,8 @@
     "pred_score_1":79.683,
     "pred_score_2":66.95,
     "error":4.267,
-    "t1_wab":0.133,
-    "t2_wab":-0.454
+    "t1_wab":0.134,
+    "t2_wab":-0.451
   },
   {
     "game_key":"2026-11-07_Caltech_Occidental",
@@ -2861,7 +2861,7 @@
     "pred_score_2":81.142,
     "error":6.682,
     "t1_wab":0.124,
-    "t2_wab":-0.812
+    "t2_wab":-0.808
   },
   {
     "game_key":"2026-11-07_Dominican (IL)_Principia",
@@ -2989,7 +2989,7 @@
     "pred_score_2":71.705,
     "error":4.301,
     "t1_wab":0.047,
-    "t2_wab":-0.797
+    "t2_wab":-0.796
   },
   {
     "game_key":"2026-11-07_Colby-Sawyer_VTSU-Johnson",
@@ -3133,7 +3133,7 @@
     "pred_score_2":61.313,
     "error":11.419,
     "t1_wab":0.034,
-    "t2_wab":-0.223
+    "t2_wab":-0.222
   },
   {
     "game_key":"2026-11-07_Clark (MA)_St. Joseph's (ME)",
@@ -3148,8 +3148,8 @@
     "pred_score_1":84.482,
     "pred_score_2":72.625,
     "error":4.144,
-    "t1_wab":0.053,
-    "t2_wab":-0.591
+    "t1_wab":0.04,
+    "t2_wab":-0.593
   },
   {
     "game_key":"2026-11-07_Clarkson_Endicott",
@@ -3165,7 +3165,7 @@
     "pred_score_2":73.049,
     "error":1.978,
     "t1_wab":0.18,
-    "t2_wab":-0.657
+    "t2_wab":-0.656
   },
   {
     "game_key":"2026-11-07_Centenary (NJ)_FDU-Florham",
@@ -3181,7 +3181,7 @@
     "pred_score_2":75.931,
     "error":9.805,
     "t1_wab":0.036,
-    "t2_wab":-0.959
+    "t2_wab":-0.962
   },
   {
     "game_key":"2026-11-08_Sewanee_Spalding",
@@ -3372,8 +3372,8 @@
     "pred_score_1":83.47,
     "pred_score_2":81.34,
     "error":1.13,
-    "t1_wab":0.103,
-    "t2_wab":-0.947
+    "t1_wab":0.102,
+    "t2_wab":-0.96
   },
   {
     "game_key":"2026-11-08_Carleton_UW-River Falls",
@@ -3740,7 +3740,7 @@
     "pred_score_1":74.785,
     "pred_score_2":70.608,
     "error":2.823,
-    "t1_wab":0.076,
+    "t1_wab":0.075,
     "t2_wab":-0.885
   },
   {
@@ -4028,8 +4028,8 @@
     "pred_score_1":74.381,
     "pred_score_2":72.054,
     "error":2.673,
-    "t1_wab":0.261,
-    "t2_wab":-0.736
+    "t1_wab":0.263,
+    "t2_wab":-0.735
   },
   {
     "game_key":"2026-11-10_Carlow_Geneva",
@@ -4061,7 +4061,7 @@
     "pred_score_2":69.697,
     "error":2.058,
     "t1_wab":0.024,
-    "t2_wab":-0.759
+    "t2_wab":-0.758
   },
   {
     "game_key":"2026-11-10_Berry_LaGrange",
@@ -4125,7 +4125,7 @@
     "pred_score_2":61.164,
     "error":4.268,
     "t1_wab":0.191,
-    "t2_wab":-0.566
+    "t2_wab":-0.565
   },
   {
     "game_key":"2026-11-10_Goucher_Stevenson",
@@ -4220,7 +4220,7 @@
     "pred_score_1":70.551,
     "pred_score_2":68.116,
     "error":1.435,
-    "t1_wab":0.133,
+    "t1_wab":0.134,
     "t2_wab":-0.659
   },
   {
@@ -4238,22 +4238,6 @@
     "error":8.448,
     "t1_wab":0.062,
     "t2_wab":-0.874
-  },
-  {
-    "game_key":"2026-11-11_Wilmington (OH)_Wittenberg",
-    "date":"2026-11-11",
-    "team_1":"Wilmington",
-    "team_1_id":"wilmington",
-    "team_1_hfa":1,
-    "team_2":"Wittenberg",
-    "team_2_id":"wittenberg",
-    "team_1_score":81,
-    "team_2_score":70,
-    "pred_score_1":71.333,
-    "pred_score_2":72.933,
-    "error":12.599,
-    "t1_wab":0.092,
-    "t2_wab":-0.66
   },
   {
     "game_key":"2026-11-11_Keuka_SUNY Morrisville",
@@ -4288,6 +4272,22 @@
     "t2_wab":-0.965
   },
   {
+    "game_key":"2026-11-11_Wilmington (OH)_Wittenberg",
+    "date":"2026-11-11",
+    "team_1":"Wilmington",
+    "team_1_id":"wilmington",
+    "team_1_hfa":1,
+    "team_2":"Wittenberg",
+    "team_2_id":"wittenberg",
+    "team_1_score":81,
+    "team_2_score":70,
+    "pred_score_1":71.333,
+    "pred_score_2":72.933,
+    "error":12.599,
+    "t1_wab":0.092,
+    "t2_wab":-0.66
+  },
+  {
     "game_key":"2026-11-11_Husson_St. Joseph's (ME)",
     "date":"2026-11-11",
     "team_1":"St. Joseph's (Maine)",
@@ -4301,7 +4301,7 @@
     "pred_score_2":71.759,
     "error":8.609,
     "t1_wab":0.051,
-    "t2_wab":-0.591
+    "t2_wab":-0.593
   },
   {
     "game_key":"2026-11-11_Eureka_Knox",
@@ -4429,7 +4429,7 @@
     "pred_score_2":66.769,
     "error":4.457,
     "t1_wab":0.013,
-    "t2_wab":-0.881
+    "t2_wab":-0.882
   },
   {
     "game_key":"2026-11-11_Hunter_Old Westbury",
@@ -4508,7 +4508,7 @@
     "pred_score_1":78.729,
     "pred_score_2":77.43,
     "error":11.701,
-    "t1_wab":0.169,
+    "t1_wab":0.171,
     "t2_wab":-0.851
   },
   {
@@ -4540,8 +4540,8 @@
     "pred_score_1":68.547,
     "pred_score_2":63.608,
     "error":28.061,
-    "t1_wab":0.153,
-    "t2_wab":-0.396
+    "t1_wab":0.154,
+    "t2_wab":-0.394
   },
   {
     "game_key":"2026-11-11_Southern Me._U New England",
@@ -4573,7 +4573,7 @@
     "pred_score_2":74.8,
     "error":28.068,
     "t1_wab":0.057,
-    "t2_wab":-0.756
+    "t2_wab":-0.757
   },
   {
     "game_key":"2026-11-11_Ripon_St. Norbert",
@@ -4700,8 +4700,8 @@
     "pred_score_1":73.976,
     "pred_score_2":78.925,
     "error":10.949,
-    "t1_wab":0.197,
-    "t2_wab":-0.936
+    "t1_wab":0.195,
+    "t2_wab":-0.937
   },
   {
     "game_key":"2026-11-11_Nazareth_RIT",
@@ -4748,8 +4748,8 @@
     "pred_score_1":71.979,
     "pred_score_2":71.719,
     "error":7.74,
-    "t1_wab":0.139,
-    "t2_wab":-0.925
+    "t1_wab":0.138,
+    "t2_wab":-0.926
   },
   {
     "game_key":"2026-11-11_Messiah_Saint Francis",
@@ -4781,7 +4781,7 @@
     "pred_score_2":60.365,
     "error":0.085,
     "t1_wab":0.019,
-    "t2_wab":-0.688
+    "t2_wab":-0.691
   },
   {
     "game_key":"2026-11-11_Elms_Russell Sage",
@@ -4800,20 +4800,20 @@
     "t2_wab":-0.913
   },
   {
-    "game_key":"2026-11-11_Coe_Saint Mary's (MN)",
+    "game_key":"2026-11-11_Concordia Chicago_Greenville",
     "date":"2026-11-11",
-    "team_1":"Coe",
-    "team_1_id":"coe",
+    "team_1":"Concordia-Chicago",
+    "team_1_id":"concordia-chicago",
     "team_1_hfa":-1,
-    "team_2":"St. Mary's (Minn.)",
-    "team_2_id":"st-mary-s-minn",
-    "team_1_score":71,
-    "team_2_score":62,
-    "pred_score_1":84.335,
-    "pred_score_2":66.776,
-    "error":8.559,
-    "t1_wab":0.024,
-    "t2_wab":-0.754
+    "team_2":"Greenville",
+    "team_2_id":"greenville",
+    "team_1_score":136,
+    "team_2_score":133,
+    "pred_score_1":104.872,
+    "pred_score_2":104.286,
+    "error":2.415,
+    "t1_wab":0.069,
+    "t2_wab":-0.948
   },
   {
     "game_key":"2026-11-11_Eastern_Rowan",
@@ -4893,7 +4893,7 @@
     "pred_score_2":82.314,
     "error":12.272,
     "t1_wab":0.025,
-    "t2_wab":-0.895
+    "t2_wab":-0.894
   },
   {
     "game_key":"2026-11-11_Bethany (WV)_Penn St.-Behrend",
@@ -4972,8 +4972,8 @@
     "pred_score_1":77.833,
     "pred_score_2":68.99,
     "error":2.844,
-    "t1_wab":0.309,
-    "t2_wab":-0.637
+    "t1_wab":0.384,
+    "t2_wab":-0.635
   },
   {
     "game_key":"2026-11-11_Aurora_North Central (IL)",
@@ -5116,7 +5116,7 @@
     "pred_score_1":85.952,
     "pred_score_2":81.015,
     "error":14.063,
-    "t1_wab":0.073,
+    "t1_wab":0.074,
     "t2_wab":-0.469
   },
   {
@@ -5133,7 +5133,7 @@
     "pred_score_2":76.126,
     "error":12.519,
     "t1_wab":0.507,
-    "t2_wab":-0.651
+    "t2_wab":-0.65
   },
   {
     "game_key":"2026-11-11_Centre_Transylvania",
@@ -5228,7 +5228,7 @@
     "pred_score_1":83.71,
     "pred_score_2":83.781,
     "error":10.071,
-    "t1_wab":0.252,
+    "t1_wab":0.256,
     "t2_wab":-0.681
   },
   {
@@ -5276,7 +5276,7 @@
     "pred_score_1":67.205,
     "pred_score_2":73.628,
     "error":7.422,
-    "t1_wab":0.041,
+    "t1_wab":0.038,
     "t2_wab":-0.986
   },
   {
@@ -5328,22 +5328,6 @@
     "t2_wab":-0.768
   },
   {
-    "game_key":"2026-11-11_Concordia Chicago_Greenville",
-    "date":"2026-11-11",
-    "team_1":"Concordia-Chicago",
-    "team_1_id":"concordia-chicago",
-    "team_1_hfa":-1,
-    "team_2":"Greenville",
-    "team_2_id":"greenville",
-    "team_1_score":136,
-    "team_2_score":133,
-    "pred_score_1":104.872,
-    "pred_score_2":104.286,
-    "error":2.415,
-    "t1_wab":0.069,
-    "t2_wab":-0.948
-  },
-  {
     "game_key":"2026-11-11_Colby-Sawyer_Lesley",
     "date":"2026-11-11",
     "team_1":"Lesley",
@@ -5360,6 +5344,22 @@
     "t2_wab":-0.991
   },
   {
+    "game_key":"2026-11-11_Coe_Saint Mary's (MN)",
+    "date":"2026-11-11",
+    "team_1":"Coe",
+    "team_1_id":"coe",
+    "team_1_hfa":-1,
+    "team_2":"St. Mary's (Minn.)",
+    "team_2_id":"st-mary-s-minn",
+    "team_1_score":71,
+    "team_2_score":62,
+    "pred_score_1":84.335,
+    "pred_score_2":66.776,
+    "error":8.559,
+    "t1_wab":0.024,
+    "t2_wab":-0.754
+  },
+  {
     "game_key":"2026-11-11_Coast Guard_Sarah Lawrence",
     "date":"2026-11-11",
     "team_1":"Sarah Lawrence",
@@ -5373,7 +5373,7 @@
     "pred_score_2":70.156,
     "error":6.296,
     "t1_wab":0.02,
-    "t2_wab":-0.903
+    "t2_wab":-0.904
   },
   {
     "game_key":"2026-11-11_Clark (MA)_Roger Williams",
@@ -5388,8 +5388,8 @@
     "pred_score_1":77.184,
     "pred_score_2":76.403,
     "error":3.219,
-    "t1_wab":0.097,
-    "t2_wab":-0.894
+    "t1_wab":0.096,
+    "t2_wab":-0.918
   },
   {
     "game_key":"2026-11-11_Claremont-M-S_Puget Sound",
@@ -5565,7 +5565,7 @@
     "pred_score_2":75.402,
     "error":18.774,
     "t1_wab":0.082,
-    "t2_wab":-0.903
+    "t2_wab":-0.904
   },
   {
     "game_key":"2026-11-12_Hartford_Springfield",
@@ -5581,7 +5581,7 @@
     "pred_score_2":65.801,
     "error":21.045,
     "t1_wab":0.043,
-    "t2_wab":-0.847
+    "t2_wab":-0.846
   },
   {
     "game_key":"2026-11-12_Connecticut Col._York (NY)",
@@ -5597,7 +5597,7 @@
     "pred_score_2":64.045,
     "error":12.55,
     "t1_wab":0.013,
-    "t2_wab":-0.706
+    "t2_wab":-0.707
   },
   {
     "game_key":"2026-11-13_Hendrix_Rhodes",
@@ -5789,7 +5789,7 @@
     "pred_score_2":69.507,
     "error":2.517,
     "t1_wab":0.012,
-    "t2_wab":-0.776
+    "t2_wab":-0.777
   },
   {
     "game_key":"2026-11-13_McDaniel_Shenandoah",
@@ -5901,7 +5901,7 @@
     "pred_score_2":62.199,
     "error":0.448,
     "t1_wab":0.088,
-    "t2_wab":-0.404
+    "t2_wab":-0.407
   },
   {
     "game_key":"2026-11-13_UMSV_York (NY)",
@@ -6173,7 +6173,7 @@
     "pred_score_2":89.877,
     "error":15.913,
     "t1_wab":0.628,
-    "t2_wab":-0.651
+    "t2_wab":-0.65
   },
   {
     "game_key":"2026-11-13_Carleton_Wis.-Platteville",
@@ -6492,7 +6492,7 @@
     "pred_score_1":79.766,
     "pred_score_2":69.699,
     "error":6.067,
-    "t1_wab":0.033,
+    "t1_wab":0.032,
     "t2_wab":-0.94
   },
   {
@@ -6509,7 +6509,7 @@
     "pred_score_2":68.562,
     "error":3.031,
     "t1_wab":0.022,
-    "t2_wab":-0.48
+    "t2_wab":-0.466
   },
   {
     "game_key":"2026-11-13_Framingham St._Husson",
@@ -6525,7 +6525,7 @@
     "pred_score_2":73.578,
     "error":1.267,
     "t1_wab":0.024,
-    "t2_wab":-0.927
+    "t2_wab":-0.928
   },
   {
     "game_key":"2026-11-13_Endicott_Regis (MA)",
@@ -6556,7 +6556,7 @@
     "pred_score_1":80.544,
     "pred_score_2":62.491,
     "error":9.053,
-    "t1_wab":0.198,
+    "t1_wab":0.197,
     "t2_wab":-0.231
   },
   {
@@ -6572,8 +6572,8 @@
     "pred_score_1":77.344,
     "pred_score_2":73.507,
     "error":0.163,
-    "t1_wab":0.097,
-    "t2_wab":-0.801
+    "t1_wab":0.096,
+    "t2_wab":-0.799
   },
   {
     "game_key":"2026-11-13_Denison_Vassar",
@@ -6765,7 +6765,7 @@
     "pred_score_2":79.38,
     "error":8.734,
     "t1_wab":0.113,
-    "t2_wab":-0.893
+    "t2_wab":-0.894
   },
   {
     "game_key":"2026-11-14_Lakeland_Martin Luther",
@@ -6877,7 +6877,7 @@
     "pred_score_2":82.832,
     "error":11.884,
     "t1_wab":0.036,
-    "t2_wab":-0.745
+    "t2_wab":-0.744
   },
   {
     "game_key":"2026-11-14_Keene St._Western New Eng.",
@@ -6893,7 +6893,7 @@
     "pred_score_2":70.354,
     "error":16.782,
     "t1_wab":0.202,
-    "t2_wab":-0.237
+    "t2_wab":-0.235
   },
   {
     "game_key":"2026-11-14_Hunter_Penn St.-Berks",
@@ -7100,7 +7100,7 @@
     "pred_score_1":80.919,
     "pred_score_2":79.534,
     "error":7.615,
-    "t1_wab":0.073,
+    "t1_wab":0.072,
     "t2_wab":-0.877
   },
   {
@@ -7341,7 +7341,7 @@
     "pred_score_2":80.51,
     "error":14.542,
     "t1_wab":0.137,
-    "t2_wab":-0.912
+    "t2_wab":-0.911
   },
   {
     "game_key":"2026-11-14_SUNY Oneonta_St. Joseph's (L.I.)",
@@ -7484,7 +7484,7 @@
     "pred_score_1":72.442,
     "pred_score_2":67.679,
     "error":0.238,
-    "t1_wab":0.197,
+    "t1_wab":0.195,
     "t2_wab":-0.868
   },
   {
@@ -7597,7 +7597,7 @@
     "pred_score_2":91.076,
     "error":20.394,
     "t1_wab":0.037,
-    "t2_wab":-0.776
+    "t2_wab":-0.777
   },
   {
     "game_key":"2026-11-14_N.C. Wesleyan_Randolph",
@@ -7629,7 +7629,7 @@
     "pred_score_2":63.077,
     "error":0.343,
     "t1_wab":0.168,
-    "t2_wab":-0.468
+    "t2_wab":-0.467
   },
   {
     "game_key":"2026-11-14_Oglethorpe_Piedmont",
@@ -7661,7 +7661,7 @@
     "pred_score_2":66.601,
     "error":21.906,
     "t1_wab":0.022,
-    "t2_wab":-0.936
+    "t2_wab":-0.937
   },
   {
     "game_key":"2026-11-14_Penn St.-Abington_Pratt",
@@ -7676,7 +7676,7 @@
     "pred_score_1":76.468,
     "pred_score_2":76.341,
     "error":0.873,
-    "t1_wab":0.033,
+    "t1_wab":0.032,
     "t2_wab":-0.971
   },
   {
@@ -7741,7 +7741,7 @@
     "pred_score_2":71.18,
     "error":14.061,
     "t1_wab":0.07,
-    "t2_wab":-0.48
+    "t2_wab":-0.466
   },
   {
     "game_key":"2026-11-14_Baldwin Wallace_Ohio Wesleyan",
@@ -7837,7 +7837,7 @@
     "pred_score_2":79.058,
     "error":6.783,
     "t1_wab":0.053,
-    "t2_wab":-0.691
+    "t2_wab":-0.616
   },
   {
     "game_key":"2026-11-14_Greenville_Loras",
@@ -7981,7 +7981,7 @@
     "pred_score_2":69.592,
     "error":6.562,
     "t1_wab":0.139,
-    "t2_wab":-0.688
+    "t2_wab":-0.691
   },
   {
     "game_key":"2026-11-14_Baruch_Drew",
@@ -7997,7 +7997,7 @@
     "pred_score_2":72.871,
     "error":5.451,
     "t1_wab":0.063,
-    "t2_wab":-0.863
+    "t2_wab":-0.86
   },
   {
     "game_key":"2026-11-14_CCNY_Gwynedd Mercy",
@@ -8269,7 +8269,7 @@
     "pred_score_2":68.798,
     "error":3.063,
     "t1_wab":0.057,
-    "t2_wab":-0.454
+    "t2_wab":-0.451
   },
   {
     "game_key":"2026-11-14_CWRU_Kalamazoo",
@@ -8300,8 +8300,8 @@
     "pred_score_1":76.885,
     "pred_score_2":66.161,
     "error":13.276,
-    "t1_wab":0.143,
-    "t2_wab":-0.431
+    "t1_wab":0.145,
+    "t2_wab":-0.43
   },
   {
     "game_key":"2026-11-14_Caltech_Neb. Wesleyan",
@@ -8413,7 +8413,7 @@
     "pred_score_2":54.682,
     "error":18.493,
     "t1_wab":0.017,
-    "t2_wab":-0.404
+    "t2_wab":-0.407
   },
   {
     "game_key":"2026-11-14_Elms_VTSU-Johnson",
@@ -8493,7 +8493,7 @@
     "pred_score_2":65.339,
     "error":1.038,
     "t1_wab":0.1,
-    "t2_wab":-0.854
+    "t2_wab":-0.856
   },
   {
     "game_key":"2026-11-14_Dickinson_York (PA)",
@@ -8669,7 +8669,7 @@
     "pred_score_2":68.687,
     "error":15.317,
     "t1_wab":0.408,
-    "t2_wab":-0.223
+    "t2_wab":-0.222
   },
   {
     "game_key":"2026-11-14_Centenary (NJ)_Sarah Lawrence",
@@ -8684,8 +8684,8 @@
     "pred_score_1":77.561,
     "pred_score_2":68.325,
     "error":4.235,
-    "t1_wab":0.02,
-    "t2_wab":-0.903
+    "t1_wab":0.018,
+    "t2_wab":-0.904
   },
   {
     "game_key":"2026-11-14_Carleton_North Park",
@@ -8748,8 +8748,8 @@
     "pred_score_1":69.935,
     "pred_score_2":70.979,
     "error":7.044,
-    "t1_wab":0.126,
-    "t2_wab":-0.947
+    "t1_wab":0.125,
+    "t2_wab":-0.96
   },
   {
     "game_key":"2026-11-14_Clarkson_St. Lawrence",
@@ -8765,7 +8765,7 @@
     "pred_score_2":67.922,
     "error":11.675,
     "t1_wab":0.057,
-    "t2_wab":-0.759
+    "t2_wab":-0.758
   },
   {
     "game_key":"2026-11-14_Coast Guard_Mitchell",
@@ -8893,7 +8893,7 @@
     "pred_score_2":64.695,
     "error":1.342,
     "t1_wab":0.122,
-    "t2_wab":-0.431
+    "t2_wab":-0.43
   },
   {
     "game_key":"2026-11-15_Saint John's (MN)_WestConn",
@@ -8908,7 +8908,7 @@
     "pred_score_1":76.479,
     "pred_score_2":71.419,
     "error":9.939,
-    "t1_wab":0.312,
+    "t1_wab":0.309,
     "t2_wab":-0.349
   },
   {
@@ -8925,7 +8925,7 @@
     "pred_score_2":71.009,
     "error":0.964,
     "t1_wab":0.025,
-    "t2_wab":-0.816
+    "t2_wab":-0.817
   },
   {
     "game_key":"2026-11-15_SUNY Oneonta_St. John Fisher",
@@ -8989,7 +8989,7 @@
     "pred_score_2":66.41,
     "error":7.514,
     "t1_wab":0.032,
-    "t2_wab":-0.893
+    "t2_wab":-0.894
   },
   {
     "game_key":"2026-11-15_Olivet_Transylvania",
@@ -9021,7 +9021,7 @@
     "pred_score_2":61.274,
     "error":15.549,
     "t1_wab":0.021,
-    "t2_wab":-0.695
+    "t2_wab":-0.696
   },
   {
     "game_key":"2026-11-15_NYU_Union (NY)",
@@ -9196,8 +9196,8 @@
     "pred_score_1":74.955,
     "pred_score_2":66.611,
     "error":7.657,
-    "t1_wab":0.195,
-    "t2_wab":-0.468
+    "t1_wab":0.197,
+    "t2_wab":-0.467
   },
   {
     "game_key":"2026-11-15_Benedictine (IL)_Yeshiva",
@@ -9260,7 +9260,7 @@
     "pred_score_1":82.773,
     "pred_score_2":71.758,
     "error":12.985,
-    "t1_wab":0.247,
+    "t1_wab":0.245,
     "t2_wab":-0.124
   },
   {
@@ -9340,8 +9340,8 @@
     "pred_score_1":74.284,
     "pred_score_2":86.203,
     "error":12.918,
-    "t1_wab":0.245,
-    "t2_wab":-0.912
+    "t1_wab":0.246,
+    "t2_wab":-0.911
   },
   {
     "game_key":"2026-11-17_Hardin-Simmons_LeTourneau",
@@ -9533,7 +9533,7 @@
     "pred_score_2":59.776,
     "error":21.917,
     "t1_wab":0.001,
-    "t2_wab":-0.745
+    "t2_wab":-0.744
   },
   {
     "game_key":"2026-11-17_Monmouth (IL)_Westminster (MO)",
@@ -9677,7 +9677,7 @@
     "pred_score_2":69.433,
     "error":17.503,
     "t1_wab":0.113,
-    "t2_wab":-0.59
+    "t2_wab":-0.592
   },
   {
     "game_key":"2026-11-17_Macalester_Wis.-Stout",
@@ -9965,7 +9965,7 @@
     "pred_score_2":63.583,
     "error":5.36,
     "t1_wab":0.017,
-    "t2_wab":-0.852
+    "t2_wab":-0.853
   },
   {
     "game_key":"2026-11-17_Clark (MA)_WestConn",
@@ -9980,8 +9980,8 @@
     "pred_score_1":68.723,
     "pred_score_2":64.095,
     "error":8.372,
-    "t1_wab":0.106,
-    "t2_wab":-0.824
+    "t1_wab":0.082,
+    "t2_wab":-0.825
   },
   {
     "game_key":"2026-11-17_Coast Guard_Connecticut Col.",
@@ -9997,7 +9997,7 @@
     "pred_score_2":71.111,
     "error":9.537,
     "t1_wab":0.042,
-    "t2_wab":-0.706
+    "t2_wab":-0.707
   },
   {
     "game_key":"2026-11-17_Concordia (TX)_Mary Hardin-Baylor",
@@ -10125,7 +10125,7 @@
     "pred_score_2":78.995,
     "error":10.26,
     "t1_wab":0.135,
-    "t2_wab":-0.98
+    "t2_wab":-0.982
   },
   {
     "game_key":"2026-11-18_Hunter_Washington Col.",
@@ -10268,7 +10268,7 @@
     "pred_score_1":79.467,
     "pred_score_2":68.679,
     "error":0.212,
-    "t1_wab":0.146,
+    "t1_wab":0.144,
     "t2_wab":-0.554
   },
   {
@@ -10380,7 +10380,7 @@
     "pred_score_1":74.275,
     "pred_score_2":72.319,
     "error":5.044,
-    "t1_wab":0.339,
+    "t1_wab":0.351,
     "t2_wab":-0.381
   },
   {
@@ -10397,7 +10397,7 @@
     "pred_score_2":73.137,
     "error":7.279,
     "t1_wab":0.036,
-    "t2_wab":-0.431
+    "t2_wab":-0.43
   },
   {
     "game_key":"2026-11-18_Hilbert_Houghton",
@@ -10492,7 +10492,7 @@
     "pred_score_1":67.168,
     "pred_score_2":64.435,
     "error":10.267,
-    "t1_wab":0.305,
+    "t1_wab":0.304,
     "t2_wab":-0.421
   },
   {
@@ -10541,7 +10541,7 @@
     "pred_score_2":67.686,
     "error":7.99,
     "t1_wab":0.266,
-    "t2_wab":-0.396
+    "t2_wab":-0.394
   },
   {
     "game_key":"2026-11-18_SUNY Brockport_SUNY Canton",
@@ -10812,7 +10812,7 @@
     "pred_score_1":84.332,
     "pred_score_2":75.243,
     "error":6.089,
-    "t1_wab":0.097,
+    "t1_wab":0.096,
     "t2_wab":-0.568
   },
   {
@@ -10828,7 +10828,7 @@
     "pred_score_1":85.127,
     "pred_score_2":78.97,
     "error":8.844,
-    "t1_wab":0.105,
+    "t1_wab":0.106,
     "t2_wab":-0.867
   },
   {
@@ -11212,7 +11212,7 @@
     "pred_score_1":71.059,
     "pred_score_2":79.843,
     "error":11.784,
-    "t1_wab":0.252,
+    "t1_wab":0.256,
     "t2_wab":-0.891
   },
   {
@@ -11228,7 +11228,7 @@
     "pred_score_1":87.097,
     "pred_score_2":79.714,
     "error":0.383,
-    "t1_wab":0.105,
+    "t1_wab":0.106,
     "t2_wab":-0.625
   },
   {
@@ -11277,7 +11277,7 @@
     "pred_score_2":69.435,
     "error":0.766,
     "t1_wab":0.013,
-    "t2_wab":-0.874
+    "t2_wab":-0.875
   },
   {
     "game_key":"2026-11-18_Delaware Valley_Rowan",
@@ -11324,7 +11324,7 @@
     "pred_score_1":80.674,
     "pred_score_2":67.402,
     "error":0.728,
-    "t1_wab":0.046,
+    "t1_wab":0.045,
     "t2_wab":-0.871
   },
   {
@@ -11341,7 +11341,7 @@
     "pred_score_2":64.305,
     "error":9.377,
     "t1_wab":0.109,
-    "t2_wab":-0.223
+    "t2_wab":-0.222
   },
   {
     "game_key":"2026-11-18_Chatham_Widener",
@@ -11548,7 +11548,7 @@
     "pred_score_1":88.001,
     "pred_score_2":70.152,
     "error":2.848,
-    "t1_wab":0.245,
+    "t1_wab":0.246,
     "t2_wab":-0.239
   },
   {
@@ -11580,8 +11580,8 @@
     "pred_score_1":66.052,
     "pred_score_2":70.519,
     "error":17.468,
-    "t1_wab":0.106,
-    "t2_wab":-0.896
+    "t1_wab":0.082,
+    "t2_wab":-0.897
   },
   {
     "game_key":"2026-11-19_Chapman_Whitman",
@@ -11613,7 +11613,7 @@
     "pred_score_2":68.512,
     "error":8.533,
     "t1_wab":0.169,
-    "t2_wab":-0.637
+    "t2_wab":-0.635
   },
   {
     "game_key":"2026-11-19_Amherst_Sarah Lawrence",
@@ -11628,7 +11628,7 @@
     "pred_score_1":69.26,
     "pred_score_2":59.608,
     "error":9.349,
-    "t1_wab":0.097,
+    "t1_wab":0.096,
     "t2_wab":-0.685
   },
   {
@@ -11709,7 +11709,7 @@
     "pred_score_2":83.928,
     "error":5.267,
     "t1_wab":0.165,
-    "t2_wab":-0.677
+    "t2_wab":-0.679
   },
   {
     "game_key":"2026-11-20_Martin Luther_Saint Mary's (MN)",
@@ -11805,7 +11805,7 @@
     "pred_score_2":65.502,
     "error":2.124,
     "t1_wab":0.049,
-    "t2_wab":-0.468
+    "t2_wab":-0.467
   },
   {
     "game_key":"2026-11-20_Pomona-Pitzer_Whitworth",
@@ -11900,7 +11900,7 @@
     "pred_score_1":72.262,
     "pred_score_2":61.773,
     "error":8.511,
-    "t1_wab":0.238,
+    "t1_wab":0.235,
     "t2_wab":-0.171
   },
   {
@@ -12060,8 +12060,8 @@
     "pred_score_1":68.494,
     "pred_score_2":74.802,
     "error":8.308,
-    "t1_wab":0.309,
-    "t2_wab":-0.857
+    "t1_wab":0.384,
+    "t2_wab":-0.855
   },
   {
     "game_key":"2026-11-20_Carlow_Wooster",
@@ -12172,7 +12172,7 @@
     "pred_score_1":66.607,
     "pred_score_2":73.706,
     "error":24.098,
-    "t1_wab":0.064,
+    "t1_wab":0.063,
     "t2_wab":-0.964
   },
   {
@@ -12285,7 +12285,7 @@
     "pred_score_2":74.291,
     "error":3.83,
     "t1_wab":0.07,
-    "t2_wab":-0.881
+    "t2_wab":-0.882
   },
   {
     "game_key":"2026-11-21_MCLA_Norwich",
@@ -12316,7 +12316,7 @@
     "pred_score_1":71.92,
     "pred_score_2":76.717,
     "error":18.797,
-    "t1_wab":0.076,
+    "t1_wab":0.075,
     "t2_wab":-0.949
   },
   {
@@ -12477,7 +12477,7 @@
     "pred_score_2":71.246,
     "error":8.95,
     "t1_wab":0.059,
-    "t2_wab":-0.867
+    "t2_wab":-0.866
   },
   {
     "game_key":"2026-11-21_Maranatha Baptist_Marian (WI)",
@@ -12508,7 +12508,7 @@
     "pred_score_1":71.813,
     "pred_score_2":75.84,
     "error":21.027,
-    "t1_wab":0.073,
+    "t1_wab":0.074,
     "t2_wab":-0.904
   },
   {
@@ -12621,7 +12621,7 @@
     "pred_score_2":73.383,
     "error":1.315,
     "t1_wab":0.102,
-    "t2_wab":-0.48
+    "t2_wab":-0.466
   },
   {
     "game_key":"2026-11-21_Hendrix_Rhodes",
@@ -12669,7 +12669,7 @@
     "pred_score_2":88.035,
     "error":28.485,
     "t1_wab":0.864,
-    "t2_wab":-0.46
+    "t2_wab":-0.461
   },
   {
     "game_key":"2026-11-21_Merchant Marine_NYU",
@@ -12685,7 +12685,7 @@
     "pred_score_2":59.661,
     "error":12.426,
     "t1_wab":0.028,
-    "t2_wab":-0.381
+    "t2_wab":-0.38
   },
   {
     "game_key":"2026-11-21_Ill. Wesleyan_St. Joseph's (ME)",
@@ -12701,7 +12701,7 @@
     "pred_score_2":79.31,
     "error":9.502,
     "t1_wab":0.497,
-    "t2_wab":-0.677
+    "t2_wab":-0.679
   },
   {
     "game_key":"2026-11-21_Illinois Col._Monmouth (IL)",
@@ -12828,8 +12828,8 @@
     "pred_score_1":78.745,
     "pred_score_2":60.43,
     "error":6.315,
-    "t1_wab":0.032,
-    "t2_wab":-0.762
+    "t1_wab":0.031,
+    "t2_wab":-0.765
   },
   {
     "game_key":"2026-11-21_Nazareth_Rochester (NY)",
@@ -12864,6 +12864,22 @@
     "t2_wab":-0.886
   },
   {
+    "game_key":"2026-11-21_Saint Elizabeth_Wm. Paterson",
+    "date":"2026-11-21",
+    "team_1":"William Paterson",
+    "team_1_id":"william-paterson",
+    "team_1_hfa":-1,
+    "team_2":"St. Elizabeth",
+    "team_2_id":"st-elizabeth",
+    "team_1_score":77,
+    "team_2_score":68,
+    "pred_score_1":74.349,
+    "pred_score_2":68.697,
+    "error":3.347,
+    "t1_wab":0.012,
+    "t2_wab":-0.969
+  },
+  {
     "game_key":"2026-11-21_Wash. & Jeff._Waynesburg",
     "date":"2026-11-21",
     "team_1":"Washington and Jefferson",
@@ -12880,22 +12896,6 @@
     "t2_wab":-0.896
   },
   {
-    "game_key":"2026-11-21_Saint Francis_Saint Vincent",
-    "date":"2026-11-21",
-    "team_1":"St. Vincent",
-    "team_1_id":"st-vincent",
-    "team_1_hfa":1,
-    "team_2":"St. Francis",
-    "team_2_id":"st-francis",
-    "team_1_score":106,
-    "team_2_score":77,
-    "pred_score_1":85.968,
-    "pred_score_2":72.608,
-    "error":15.639,
-    "t1_wab":null,
-    "t2_wab":null
-  },
-  {
     "game_key":"2026-11-21_Saint Joseph (CT)_Westfield St.",
     "date":"2026-11-21",
     "team_1":"St. Joseph (Conn.)",
@@ -12909,7 +12909,7 @@
     "pred_score_2":70.772,
     "error":2.786,
     "t1_wab":0.134,
-    "t2_wab":-0.801
+    "t2_wab":-0.8
   },
   {
     "game_key":"2026-11-21_Saint Mary's (MN)_Wis.-Superior",
@@ -12940,7 +12940,7 @@
     "pred_score_1":86.031,
     "pred_score_2":64.791,
     "error":9.24,
-    "t1_wab":0.088,
+    "t1_wab":0.089,
     "t2_wab":-0.248
   },
   {
@@ -13020,7 +13020,7 @@
     "pred_score_1":66.483,
     "pred_score_2":64.335,
     "error":3.852,
-    "t1_wab":0.153,
+    "t1_wab":0.154,
     "t2_wab":-0.804
   },
   {
@@ -13084,7 +13084,7 @@
     "pred_score_1":63.014,
     "pred_score_2":72.904,
     "error":16.891,
-    "t1_wab":0.1,
+    "t1_wab":0.101,
     "t2_wab":-0.925
   },
   {
@@ -13116,7 +13116,7 @@
     "pred_score_1":77.198,
     "pred_score_2":65.237,
     "error":14.039,
-    "t1_wab":0.377,
+    "t1_wab":0.376,
     "t2_wab":-0.169
   },
   {
@@ -13165,7 +13165,7 @@
     "pred_score_2":73.395,
     "error":19.861,
     "t1_wab":0.034,
-    "t2_wab":-0.91
+    "t2_wab":-0.911
   },
   {
     "game_key":"2026-11-21_North Central (IL)_Webster",
@@ -13325,7 +13325,7 @@
     "pred_score_2":63.621,
     "error":0.529,
     "t1_wab":0.023,
-    "t2_wab":-0.237
+    "t2_wab":-0.235
   },
   {
     "game_key":"2026-11-21_Pomona-Pitzer_Whitworth",
@@ -13408,20 +13408,20 @@
     "t2_wab":-0.93
   },
   {
-    "game_key":"2026-11-21_Saint Elizabeth_Wm. Paterson",
+    "game_key":"2026-11-21_Saint Francis_Saint Vincent",
     "date":"2026-11-21",
-    "team_1":"William Paterson",
-    "team_1_id":"william-paterson",
-    "team_1_hfa":-1,
-    "team_2":"St. Elizabeth",
-    "team_2_id":"st-elizabeth",
-    "team_1_score":77,
-    "team_2_score":68,
-    "pred_score_1":74.349,
-    "pred_score_2":68.697,
-    "error":3.347,
-    "t1_wab":0.012,
-    "t2_wab":-0.969
+    "team_1":"St. Vincent",
+    "team_1_id":"st-vincent",
+    "team_1_hfa":1,
+    "team_2":"St. Francis",
+    "team_2_id":"st-francis",
+    "team_1_score":106,
+    "team_2_score":77,
+    "pred_score_1":85.968,
+    "pred_score_2":72.608,
+    "error":15.639,
+    "t1_wab":null,
+    "t2_wab":null
   },
   {
     "game_key":"2026-11-21_Gordon_Trinity (CT)",
@@ -13516,7 +13516,7 @@
     "pred_score_1":80.345,
     "pred_score_2":92.805,
     "error":14.46,
-    "t1_wab":0.184,
+    "t1_wab":0.183,
     "t2_wab":-0.947
   },
   {
@@ -13629,7 +13629,7 @@
     "pred_score_2":61.78,
     "error":20.737,
     "t1_wab":0.009,
-    "t2_wab":-0.468
+    "t2_wab":-0.467
   },
   {
     "game_key":"2026-11-21_Carroll (WI)_Wis.-La Crosse",
@@ -13852,7 +13852,7 @@
     "pred_score_1":66.576,
     "pred_score_2":61.933,
     "error":11.357,
-    "t1_wab":0.277,
+    "t1_wab":0.276,
     "t2_wab":-0.599
   },
   {
@@ -13980,7 +13980,7 @@
     "pred_score_1":71.896,
     "pred_score_2":69.895,
     "error":3.999,
-    "t1_wab":0.041,
+    "t1_wab":0.038,
     "t2_wab":-0.952
   },
   {
@@ -14044,7 +14044,7 @@
     "pred_score_1":68.035,
     "pred_score_2":76.824,
     "error":17.789,
-    "t1_wab":0.252,
+    "t1_wab":0.256,
     "t2_wab":-0.895
   },
   {
@@ -14172,7 +14172,7 @@
     "pred_score_1":85.812,
     "pred_score_2":78.615,
     "error":5.804,
-    "t1_wab":0.105,
+    "t1_wab":0.106,
     "t2_wab":-0.568
   },
   {
@@ -14252,8 +14252,8 @@
     "pred_score_1":69.209,
     "pred_score_2":67.725,
     "error":4.516,
-    "t1_wab":0.434,
-    "t2_wab":-0.503
+    "t1_wab":0.435,
+    "t2_wab":-0.502
   },
   {
     "game_key":"2026-11-21_Dickinson_Wash. & Lee",
@@ -14556,7 +14556,7 @@
     "pred_score_1":64.615,
     "pred_score_2":60.225,
     "error":11.61,
-    "t1_wab":0.075,
+    "t1_wab":0.074,
     "t2_wab":-0.857
   },
   {
@@ -14828,7 +14828,7 @@
     "pred_score_1":77.036,
     "pred_score_2":66.016,
     "error":11.981,
-    "t1_wab":0.064,
+    "t1_wab":0.063,
     "t2_wab":-0.519
   },
   {
@@ -14845,7 +14845,7 @@
     "pred_score_2":72.342,
     "error":14.397,
     "t1_wab":0.022,
-    "t2_wab":-0.46
+    "t2_wab":-0.461
   },
   {
     "game_key":"2026-11-22_Hanover_La Roche",
@@ -14940,7 +14940,7 @@
     "pred_score_1":76.999,
     "pred_score_2":67.786,
     "error":6.787,
-    "t1_wab":0.363,
+    "t1_wab":0.365,
     "t2_wab":-0.129
   },
   {
@@ -15005,7 +15005,7 @@
     "pred_score_2":69.298,
     "error":10.911,
     "t1_wab":0.006,
-    "t2_wab":-0.723
+    "t2_wab":-0.724
   },
   {
     "game_key":"2026-11-22_Claremont-M-S_Schreiner",
@@ -15116,7 +15116,7 @@
     "pred_score_1":71.09,
     "pred_score_2":79.991,
     "error":11.901,
-    "t1_wab":0.199,
+    "t1_wab":0.2,
     "t2_wab":-0.932
   },
   {
@@ -15133,7 +15133,7 @@
     "pred_score_2":68.729,
     "error":16.403,
     "t1_wab":0.623,
-    "t2_wab":-0.237
+    "t2_wab":-0.235
   },
   {
     "game_key":"2026-11-23_DeSales_Moravian",
@@ -15196,7 +15196,7 @@
     "pred_score_1":72.716,
     "pred_score_2":80.324,
     "error":19.608,
-    "t1_wab":0.089,
+    "t1_wab":0.088,
     "t2_wab":-0.933
   },
   {
@@ -15260,7 +15260,7 @@
     "pred_score_1":68.003,
     "pred_score_2":74.367,
     "error":30.364,
-    "t1_wab":0.02,
+    "t1_wab":0.018,
     "t2_wab":-0.981
   },
   {
@@ -15404,8 +15404,8 @@
     "pred_score_1":83.951,
     "pred_score_2":69.63,
     "error":3.321,
-    "t1_wab":0.1,
-    "t2_wab":-0.48
+    "t1_wab":0.101,
+    "t2_wab":-0.466
   },
   {
     "game_key":"2026-11-24_Lasell_Middlebury",
@@ -15420,7 +15420,7 @@
     "pred_score_1":77.018,
     "pred_score_2":80.422,
     "error":4.404,
-    "t1_wab":0.245,
+    "t1_wab":0.246,
     "t2_wab":-0.919
   },
   {
@@ -15532,7 +15532,7 @@
     "pred_score_1":71.718,
     "pred_score_2":75.921,
     "error":6.203,
-    "t1_wab":0.097,
+    "t1_wab":0.096,
     "t2_wab":-0.94
   },
   {
@@ -15564,7 +15564,7 @@
     "pred_score_1":75.381,
     "pred_score_2":86.894,
     "error":20.513,
-    "t1_wab":0.073,
+    "t1_wab":0.074,
     "t2_wab":-0.971
   },
   {
@@ -15709,7 +15709,7 @@
     "pred_score_2":72.419,
     "error":6.686,
     "t1_wab":0.024,
-    "t2_wab":-0.831
+    "t2_wab":-0.829
   },
   {
     "game_key":"2026-11-24_Geneva_Pitt.-Bradford",
@@ -15869,7 +15869,7 @@
     "pred_score_2":67.161,
     "error":5.12,
     "t1_wab":0.169,
-    "t2_wab":-0.396
+    "t2_wab":-0.394
   },
   {
     "game_key":"2026-11-24_UMass Dartmouth_Wheaton (MA)",
@@ -16013,7 +16013,7 @@
     "pred_score_2":67.274,
     "error":14.319,
     "t1_wab":0.111,
-    "t2_wab":-0.503
+    "t2_wab":-0.502
   },
   {
     "game_key":"2026-11-24_Mary Baldwin_Randolph",
@@ -16173,7 +16173,7 @@
     "pred_score_2":77.079,
     "error":13.193,
     "t1_wab":0.051,
-    "t2_wab":-0.936
+    "t2_wab":-0.937
   },
   {
     "game_key":"2026-11-24_Muhlenberg_Neumann",
@@ -16189,7 +16189,7 @@
     "pred_score_2":56.97,
     "error":5.334,
     "t1_wab":0.074,
-    "t2_wab":-0.854
+    "t2_wab":-0.856
   },
   {
     "game_key":"2026-11-24_Mt. St. Mary (NY)_Russell Sage",
@@ -16269,7 +16269,7 @@
     "pred_score_2":60.245,
     "error":2.179,
     "t1_wab":0.048,
-    "t2_wab":-0.404
+    "t2_wab":-0.407
   },
   {
     "game_key":"2026-11-24_Wentworth_Westfield St.",
@@ -16316,8 +16316,8 @@
     "pred_score_1":69.041,
     "pred_score_2":66.079,
     "error":6.038,
-    "t1_wab":0.106,
-    "t2_wab":-0.825
+    "t1_wab":0.082,
+    "t2_wab":-0.773
   },
   {
     "game_key":"2026-11-24_Bowdoin_Saint Joseph (CT)",
@@ -16332,7 +16332,7 @@
     "pred_score_1":71.378,
     "pred_score_2":69.786,
     "error":20.407,
-    "t1_wab":0.143,
+    "t1_wab":0.145,
     "t2_wab":-0.734
   },
   {
@@ -16493,7 +16493,7 @@
     "pred_score_2":54.986,
     "error":18.371,
     "t1_wab":0.015,
-    "t2_wab":-0.454
+    "t2_wab":-0.451
   },
   {
     "game_key":"2026-11-24_Austin_McMurry",
@@ -16732,7 +16732,7 @@
     "pred_score_1":80.669,
     "pred_score_2":83.295,
     "error":7.627,
-    "t1_wab":0.247,
+    "t1_wab":0.245,
     "t2_wab":-0.727
   },
   {
@@ -16748,8 +16748,8 @@
     "pred_score_1":80.643,
     "pred_score_2":84.498,
     "error":18.855,
-    "t1_wab":0.104,
-    "t2_wab":-0.895
+    "t1_wab":0.103,
+    "t2_wab":-0.894
   },
   {
     "game_key":"2026-11-24_Brooklyn_Wm. Paterson",
@@ -16876,7 +16876,7 @@
     "pred_score_1":87.328,
     "pred_score_2":74.549,
     "error":36.221,
-    "t1_wab":0.137,
+    "t1_wab":0.14,
     "t2_wab":-0.225
   },
   {
@@ -16988,8 +16988,8 @@
     "pred_score_1":70.449,
     "pred_score_2":67.431,
     "error":2.018,
-    "t1_wab":0.198,
-    "t2_wab":-0.706
+    "t1_wab":0.197,
+    "t2_wab":-0.707
   },
   {
     "game_key":"2026-11-24_Concordia-M'head_North Central (MN)",
@@ -17197,7 +17197,7 @@
     "pred_score_2":71.962,
     "error":4.486,
     "t1_wab":0.033,
-    "t2_wab":-0.759
+    "t2_wab":-0.758
   },
   {
     "game_key":"2026-11-24_Colby-Sawyer_VTSU Castleton",
@@ -17292,7 +17292,7 @@
     "pred_score_1":74.66,
     "pred_score_2":79.39,
     "error":11.729,
-    "t1_wab":0.224,
+    "t1_wab":0.223,
     "t2_wab":-0.908
   },
   {
@@ -17420,7 +17420,7 @@
     "pred_score_1":68.274,
     "pred_score_2":78.403,
     "error":13.129,
-    "t1_wab":0.476,
+    "t1_wab":0.477,
     "t2_wab":-0.786
   },
   {
@@ -17661,7 +17661,7 @@
     "pred_score_2":71.377,
     "error":12.59,
     "t1_wab":0.25,
-    "t2_wab":-0.453
+    "t2_wab":-0.452
   },
   {
     "game_key":"2026-11-28_Asbury_Gallaudet",
@@ -17725,7 +17725,7 @@
     "pred_score_2":73.368,
     "error":16.414,
     "t1_wab":0.149,
-    "t2_wab":-0.739
+    "t2_wab":-0.737
   },
   {
     "game_key":"2026-11-28_CCNY_St. Joseph's (L.I.)",
@@ -17869,7 +17869,7 @@
     "pred_score_2":56.38,
     "error":13.523,
     "t1_wab":0.009,
-    "t2_wab":-0.223
+    "t2_wab":-0.222
   },
   {
     "game_key":"2026-11-29_UC Santa Cruz_WashU",
@@ -17916,7 +17916,7 @@
     "pred_score_1":74.926,
     "pred_score_2":61.215,
     "error":7.711,
-    "t1_wab":0.104,
+    "t1_wab":0.103,
     "t2_wab":-0.519
   },
   {
@@ -18045,7 +18045,7 @@
     "pred_score_2":88.298,
     "error":4.542,
     "t1_wab":0.221,
-    "t2_wab":-0.591
+    "t2_wab":-0.593
   },
   {
     "game_key":"2026-11-29_Hendrix_Southwestern (TX)",
@@ -18156,8 +18156,8 @@
     "pred_score_1":75.578,
     "pred_score_2":74.922,
     "error":4.344,
-    "t1_wab":0.199,
-    "t2_wab":-0.825
+    "t1_wab":0.201,
+    "t2_wab":-0.773
   },
   {
     "game_key":"2026-11-29_Berry_Piedmont",
@@ -18189,7 +18189,7 @@
     "pred_score_2":61.754,
     "error":5.342,
     "t1_wab":0.046,
-    "t2_wab":-0.223
+    "t2_wab":-0.222
   },
   {
     "game_key":"2026-11-29_Colorado Col._UChicago",
@@ -18220,7 +18220,7 @@
     "pred_score_1":76.47,
     "pred_score_2":71.097,
     "error":24.628,
-    "t1_wab":0.097,
+    "t1_wab":0.096,
     "t2_wab":-0.532
   },
   {
@@ -18333,7 +18333,7 @@
     "pred_score_2":63.603,
     "error":2.61,
     "t1_wab":0.062,
-    "t2_wab":-0.925
+    "t2_wab":-0.926
   },
   {
     "game_key":"2026-11-30_St. Olaf_Wis.-Eau Claire",
@@ -18477,7 +18477,7 @@
     "pred_score_2":75.647,
     "error":20.472,
     "t1_wab":0.146,
-    "t2_wab":-0.755
+    "t2_wab":-0.754
   },
   {
     "game_key":"2026-12-01_Luther_Ripon",
@@ -18512,22 +18512,6 @@
     "t2_wab":-0.306
   },
   {
-    "game_key":"2026-12-01_Medgar Evers_UMSV",
-    "date":"2026-12-01",
-    "team_1":"Mount St. Vincent",
-    "team_1_id":"mount-st-vincent",
-    "team_1_hfa":-1,
-    "team_2":"Medgar Evers",
-    "team_2_id":"medgar-evers",
-    "team_1_score":89,
-    "team_2_score":76,
-    "pred_score_1":84.442,
-    "pred_score_2":66.136,
-    "error":5.306,
-    "t1_wab":0.003,
-    "t2_wab":-0.987
-  },
-  {
     "game_key":"2026-12-01_Lake Forest_Monmouth (IL)",
     "date":"2026-12-01",
     "team_1":"Monmouth",
@@ -18542,6 +18526,22 @@
     "error":13.296,
     "t1_wab":0.036,
     "t2_wab":-0.588
+  },
+  {
+    "game_key":"2026-12-01_Medgar Evers_UMSV",
+    "date":"2026-12-01",
+    "team_1":"Mount St. Vincent",
+    "team_1_id":"mount-st-vincent",
+    "team_1_hfa":-1,
+    "team_2":"Medgar Evers",
+    "team_2_id":"medgar-evers",
+    "team_1_score":89,
+    "team_2_score":76,
+    "pred_score_1":84.442,
+    "pred_score_2":66.136,
+    "error":5.306,
+    "t1_wab":0.003,
+    "t2_wab":-0.987
   },
   {
     "game_key":"2026-12-01_Methodist_Warren Wilson",
@@ -18685,7 +18685,7 @@
     "pred_score_2":70.441,
     "error":6.211,
     "t1_wab":0.468,
-    "t2_wab":-0.695
+    "t2_wab":-0.696
   },
   {
     "game_key":"2026-12-01_SUNY Poly_St. Lawrence",
@@ -18768,20 +18768,20 @@
     "t2_wab":null
   },
   {
-    "game_key":"2026-12-01_George Fox_Willamette",
+    "game_key":"2026-12-01_Gordon_Western New Eng.",
     "date":"2026-12-01",
-    "team_1":"Willamette",
-    "team_1_id":"willamette",
+    "team_1":"Western New England",
+    "team_1_id":"western-new-england",
     "team_1_hfa":-1,
-    "team_2":"George Fox",
-    "team_2_id":"george-fox",
-    "team_1_score":104,
-    "team_2_score":62,
-    "pred_score_1":83.822,
-    "pred_score_2":85.423,
-    "error":43.601,
-    "t1_wab":0.133,
-    "t2_wab":-0.815
+    "team_2":"Gordon",
+    "team_2_id":"gordon",
+    "team_1_score":85,
+    "team_2_score":48,
+    "pred_score_1":83.096,
+    "pred_score_2":61.343,
+    "error":15.248,
+    "t1_wab":0.05,
+    "t2_wab":-0.394
   },
   {
     "game_key":"2026-12-01_Ithaca_Rochester (NY)",
@@ -18812,7 +18812,7 @@
     "pred_score_1":65.713,
     "pred_score_2":81.9,
     "error":22.187,
-    "t1_wab":0.126,
+    "t1_wab":0.125,
     "t2_wab":-0.985
   },
   {
@@ -18880,22 +18880,6 @@
     "t2_wab":-0.871
   },
   {
-    "game_key":"2026-12-01_Albertus Magnus_Emmanuel (MA)",
-    "date":"2026-12-01",
-    "team_1":"Albertus Magnus",
-    "team_1_id":"albertus-magnus",
-    "team_1_hfa":1,
-    "team_2":"Emmanuel",
-    "team_2_id":"emmanuel",
-    "team_1_score":94,
-    "team_2_score":80,
-    "pred_score_1":87.056,
-    "pred_score_2":75.807,
-    "error":2.751,
-    "t1_wab":0.105,
-    "t2_wab":-0.551
-  },
-  {
     "game_key":"2026-12-01_Bowdoin_Me.-Farmington",
     "date":"2026-12-01",
     "team_1":"Bowdoin",
@@ -18909,7 +18893,7 @@
     "pred_score_2":73.31,
     "error":7.991,
     "t1_wab":0.151,
-    "t2_wab":-0.739
+    "t2_wab":-0.737
   },
   {
     "game_key":"2026-12-01_Brevard_LaGrange",
@@ -18941,7 +18925,7 @@
     "pred_score_2":71.886,
     "error":10.228,
     "t1_wab":0.02,
-    "t2_wab":-0.753
+    "t2_wab":-0.755
   },
   {
     "game_key":"2026-12-01_Concordia (TX)_Schreiner",
@@ -18992,84 +18976,36 @@
     "t2_wab":-0.895
   },
   {
-    "game_key":"2026-12-01_East Tex. Baptist_LeTourneau",
+    "game_key":"2026-12-01_Dean_Regis (MA)",
     "date":"2026-12-01",
-    "team_1":"LeTourneau",
-    "team_1_id":"letourneau",
+    "team_1":"Dean",
+    "team_1_id":"dean",
     "team_1_hfa":1,
-    "team_2":"East Texas Baptist",
-    "team_2_id":"east-texas-baptist",
-    "team_1_score":86,
-    "team_2_score":74,
-    "pred_score_1":76.813,
-    "pred_score_2":70.446,
-    "error":5.633,
-    "t1_wab":0.083,
-    "t2_wab":-0.682
+    "team_2":"Regis (Mass.)",
+    "team_2_id":"regis-mass",
+    "team_1_score":82,
+    "team_2_score":68,
+    "pred_score_1":79.791,
+    "pred_score_2":72.873,
+    "error":7.081,
+    "t1_wab":0.032,
+    "t2_wab":-0.873
   },
   {
-    "game_key":"2026-12-01_Elms_MCLA",
+    "game_key":"2026-12-01_Hartford_Roger Williams",
     "date":"2026-12-01",
-    "team_1":"Elms",
-    "team_1_id":"elms",
+    "team_1":"Roger Williams",
+    "team_1_id":"roger-williams",
     "team_1_hfa":1,
-    "team_2":"Massachusetts College",
-    "team_2_id":"massachusetts-college",
-    "team_1_score":95,
-    "team_2_score":74,
-    "pred_score_1":74.061,
-    "pred_score_2":73.424,
-    "error":20.363,
-    "t1_wab":0.01,
-    "t2_wab":-0.969
-  },
-  {
-    "game_key":"2026-12-01_Framingham St._Lesley",
-    "date":"2026-12-01",
-    "team_1":"Framingham State",
-    "team_1_id":"framingham-state",
-    "team_1_hfa":-1,
-    "team_2":"Lesley",
-    "team_2_id":"lesley",
-    "team_1_score":64,
-    "team_2_score":58,
-    "pred_score_1":78.365,
-    "pred_score_2":77.322,
-    "error":4.958,
-    "t1_wab":0.02,
-    "t2_wab":-0.983
-  },
-  {
-    "game_key":"2026-12-01_Gordon_Western New Eng.",
-    "date":"2026-12-01",
-    "team_1":"Western New England",
-    "team_1_id":"western-new-england",
-    "team_1_hfa":-1,
-    "team_2":"Gordon",
-    "team_2_id":"gordon",
-    "team_1_score":85,
-    "team_2_score":48,
-    "pred_score_1":83.096,
-    "pred_score_2":61.343,
-    "error":15.248,
-    "t1_wab":0.05,
-    "t2_wab":-0.396
-  },
-  {
-    "game_key":"2026-12-01_Grinnell_Knox",
-    "date":"2026-12-01",
-    "team_1":"Grinnell",
-    "team_1_id":"grinnell",
-    "team_1_hfa":1,
-    "team_2":"Knox",
-    "team_2_id":"knox",
-    "team_1_score":93,
-    "team_2_score":87,
-    "pred_score_1":104.586,
-    "pred_score_2":86.659,
-    "error":11.927,
-    "t1_wab":0.037,
-    "t2_wab":-0.718
+    "team_2":"Hartford",
+    "team_2_id":"hartford",
+    "team_1_score":102,
+    "team_2_score":68,
+    "pred_score_1":78.811,
+    "pred_score_2":75.139,
+    "error":30.329,
+    "t1_wab":0.043,
+    "t2_wab":-0.817
   },
   {
     "game_key":"2026-12-01_Gwynedd Mercy_Swarthmore",
@@ -19088,20 +19024,20 @@
     "t2_wab":-0.643
   },
   {
-    "game_key":"2026-12-01_Hartford_Roger Williams",
+    "game_key":"2026-12-01_Grinnell_Knox",
     "date":"2026-12-01",
-    "team_1":"Roger Williams",
-    "team_1_id":"roger-williams",
+    "team_1":"Grinnell",
+    "team_1_id":"grinnell",
     "team_1_hfa":1,
-    "team_2":"Hartford",
-    "team_2_id":"hartford",
-    "team_1_score":102,
-    "team_2_score":68,
-    "pred_score_1":78.811,
-    "pred_score_2":75.139,
-    "error":30.329,
-    "t1_wab":0.043,
-    "t2_wab":-0.816
+    "team_2":"Knox",
+    "team_2_id":"knox",
+    "team_1_score":93,
+    "team_2_score":87,
+    "pred_score_1":104.586,
+    "pred_score_2":86.659,
+    "error":11.927,
+    "t1_wab":0.037,
+    "t2_wab":-0.718
   },
   {
     "game_key":"2026-12-01_Hood_Messiah",
@@ -19120,20 +19056,84 @@
     "t2_wab":-0.554
   },
   {
-    "game_key":"2026-12-01_Dean_Regis (MA)",
+    "game_key":"2026-12-01_Framingham St._Lesley",
     "date":"2026-12-01",
-    "team_1":"Dean",
-    "team_1_id":"dean",
+    "team_1":"Framingham State",
+    "team_1_id":"framingham-state",
+    "team_1_hfa":-1,
+    "team_2":"Lesley",
+    "team_2_id":"lesley",
+    "team_1_score":64,
+    "team_2_score":58,
+    "pred_score_1":78.365,
+    "pred_score_2":77.322,
+    "error":4.958,
+    "t1_wab":0.02,
+    "t2_wab":-0.983
+  },
+  {
+    "game_key":"2026-12-01_Elms_MCLA",
+    "date":"2026-12-01",
+    "team_1":"Elms",
+    "team_1_id":"elms",
     "team_1_hfa":1,
-    "team_2":"Regis (Mass.)",
-    "team_2_id":"regis-mass",
-    "team_1_score":82,
-    "team_2_score":68,
-    "pred_score_1":79.791,
-    "pred_score_2":72.873,
-    "error":7.081,
-    "t1_wab":0.032,
-    "t2_wab":-0.873
+    "team_2":"Massachusetts College",
+    "team_2_id":"massachusetts-college",
+    "team_1_score":95,
+    "team_2_score":74,
+    "pred_score_1":74.061,
+    "pred_score_2":73.424,
+    "error":20.363,
+    "t1_wab":0.01,
+    "t2_wab":-0.969
+  },
+  {
+    "game_key":"2026-12-01_East Tex. Baptist_LeTourneau",
+    "date":"2026-12-01",
+    "team_1":"LeTourneau",
+    "team_1_id":"letourneau",
+    "team_1_hfa":1,
+    "team_2":"East Texas Baptist",
+    "team_2_id":"east-texas-baptist",
+    "team_1_score":86,
+    "team_2_score":74,
+    "pred_score_1":76.813,
+    "pred_score_2":70.446,
+    "error":5.633,
+    "t1_wab":0.083,
+    "t2_wab":-0.682
+  },
+  {
+    "game_key":"2026-12-01_George Fox_Willamette",
+    "date":"2026-12-01",
+    "team_1":"Willamette",
+    "team_1_id":"willamette",
+    "team_1_hfa":-1,
+    "team_2":"George Fox",
+    "team_2_id":"george-fox",
+    "team_1_score":104,
+    "team_2_score":62,
+    "pred_score_1":83.822,
+    "pred_score_2":85.423,
+    "error":43.601,
+    "t1_wab":0.133,
+    "t2_wab":-0.815
+  },
+  {
+    "game_key":"2026-12-01_Albertus Magnus_Emmanuel (MA)",
+    "date":"2026-12-01",
+    "team_1":"Albertus Magnus",
+    "team_1_id":"albertus-magnus",
+    "team_1_hfa":1,
+    "team_2":"Emmanuel",
+    "team_2_id":"emmanuel",
+    "team_1_score":94,
+    "team_2_score":80,
+    "pred_score_1":87.056,
+    "pred_score_2":75.807,
+    "error":2.751,
+    "t1_wab":0.106,
+    "t2_wab":-0.551
   },
   {
     "game_key":"2026-12-02_Keene St._VTSU Castleton",
@@ -19152,54 +19152,6 @@
     "t2_wab":-0.652
   },
   {
-    "game_key":"2026-12-02_Kenyon_Oberlin",
-    "date":"2026-12-02",
-    "team_1":"Oberlin",
-    "team_1_id":"oberlin",
-    "team_1_hfa":1,
-    "team_2":"Kenyon",
-    "team_2_id":"kenyon",
-    "team_1_score":79,
-    "team_2_score":76,
-    "pred_score_1":65.903,
-    "pred_score_2":59.061,
-    "error":3.843,
-    "t1_wab":0.077,
-    "t2_wab":-0.773
-  },
-  {
-    "game_key":"2026-12-02_Keystone_Penn College",
-    "date":"2026-12-02",
-    "team_1":"Penn College",
-    "team_1_id":"penn-college",
-    "team_1_hfa":1,
-    "team_2":"Keystone",
-    "team_2_id":"keystone",
-    "team_1_score":71,
-    "team_2_score":66,
-    "pred_score_1":84.213,
-    "pred_score_2":75.953,
-    "error":3.26,
-    "t1_wab":0.016,
-    "t2_wab":-0.94
-  },
-  {
-    "game_key":"2026-12-02_La Roche_Wash. & Jeff.",
-    "date":"2026-12-02",
-    "team_1":"Washington and Jefferson",
-    "team_1_id":"washington-and-jefferson",
-    "team_1_hfa":1,
-    "team_2":"La Roche",
-    "team_2_id":"la-roche",
-    "team_1_score":84,
-    "team_2_score":77,
-    "pred_score_1":81.358,
-    "pred_score_2":73.632,
-    "error":0.726,
-    "t1_wab":0.044,
-    "t2_wab":-0.803
-  },
-  {
     "game_key":"2026-12-02_Montclair St._Wm. Paterson",
     "date":"2026-12-02",
     "team_1":"Montclair State",
@@ -19216,20 +19168,20 @@
     "t2_wab":-0.362
   },
   {
-    "game_key":"2026-12-02_Macalester_Saint Mary's (MN)",
+    "game_key":"2026-12-02_Millikin_Wheaton (IL)",
     "date":"2026-12-02",
-    "team_1":"Macalester",
-    "team_1_id":"macalester",
+    "team_1":"Wheaton (Ill.)",
+    "team_1_id":"wheaton-ill",
     "team_1_hfa":-1,
-    "team_2":"St. Mary's (Minn.)",
-    "team_2_id":"st-mary-s-minn",
-    "team_1_score":86,
-    "team_2_score":74,
-    "pred_score_1":83.854,
-    "pred_score_2":77.929,
-    "error":6.075,
-    "t1_wab":0.024,
-    "t2_wab":-0.954
+    "team_2":"Millikin",
+    "team_2_id":"millikin",
+    "team_1_score":84,
+    "team_2_score":73,
+    "pred_score_1":74.106,
+    "pred_score_2":69.661,
+    "error":6.556,
+    "t1_wab":0.428,
+    "t2_wab":-0.452
   },
   {
     "game_key":"2026-12-02_Martin Luther_Northwestern-St. Paul",
@@ -19248,20 +19200,20 @@
     "t2_wab":-0.964
   },
   {
-    "game_key":"2026-12-02_Millikin_Wheaton (IL)",
+    "game_key":"2026-12-02_Macalester_Saint Mary's (MN)",
     "date":"2026-12-02",
-    "team_1":"Wheaton (Ill.)",
-    "team_1_id":"wheaton-ill",
+    "team_1":"Macalester",
+    "team_1_id":"macalester",
     "team_1_hfa":-1,
-    "team_2":"Millikin",
-    "team_2_id":"millikin",
-    "team_1_score":84,
-    "team_2_score":73,
-    "pred_score_1":74.106,
-    "pred_score_2":69.661,
-    "error":6.556,
-    "t1_wab":0.428,
-    "t2_wab":-0.453
+    "team_2":"St. Mary's (Minn.)",
+    "team_2_id":"st-mary-s-minn",
+    "team_1_score":86,
+    "team_2_score":74,
+    "pred_score_1":83.854,
+    "pred_score_2":77.929,
+    "error":6.075,
+    "t1_wab":0.024,
+    "t2_wab":-0.954
   },
   {
     "game_key":"2026-12-02_La Verne_Pomona-Pitzer",
@@ -19280,20 +19232,52 @@
     "t2_wab":-0.895
   },
   {
-    "game_key":"2026-12-02_Kean_Rutgers-Newark",
+    "game_key":"2026-12-02_La Roche_Wash. & Jeff.",
     "date":"2026-12-02",
-    "team_1":"Rutgers-Newark",
-    "team_1_id":"rutgers-newark",
+    "team_1":"Washington and Jefferson",
+    "team_1_id":"washington-and-jefferson",
     "team_1_hfa":1,
-    "team_2":"Kean",
-    "team_2_id":"kean",
-    "team_1_score":66,
-    "team_2_score":59,
-    "pred_score_1":61.785,
-    "pred_score_2":66.002,
-    "error":11.217,
-    "t1_wab":0.178,
-    "t2_wab":-0.826
+    "team_2":"La Roche",
+    "team_2_id":"la-roche",
+    "team_1_score":84,
+    "team_2_score":77,
+    "pred_score_1":81.358,
+    "pred_score_2":73.632,
+    "error":0.726,
+    "t1_wab":0.044,
+    "t2_wab":-0.802
+  },
+  {
+    "game_key":"2026-12-02_Keystone_Penn College",
+    "date":"2026-12-02",
+    "team_1":"Penn College",
+    "team_1_id":"penn-college",
+    "team_1_hfa":1,
+    "team_2":"Keystone",
+    "team_2_id":"keystone",
+    "team_1_score":71,
+    "team_2_score":66,
+    "pred_score_1":84.213,
+    "pred_score_2":75.953,
+    "error":3.26,
+    "t1_wab":0.016,
+    "t2_wab":-0.94
+  },
+  {
+    "game_key":"2026-12-02_Kenyon_Oberlin",
+    "date":"2026-12-02",
+    "team_1":"Oberlin",
+    "team_1_id":"oberlin",
+    "team_1_hfa":1,
+    "team_2":"Kenyon",
+    "team_2_id":"kenyon",
+    "team_1_score":79,
+    "team_2_score":76,
+    "pred_score_1":65.903,
+    "pred_score_2":59.061,
+    "error":3.843,
+    "t1_wab":0.077,
+    "t2_wab":-0.773
   },
   {
     "game_key":"2026-12-02_Gettysburg_Mary Washington",
@@ -19308,8 +19292,24 @@
     "pred_score_1":68.797,
     "pred_score_2":58.664,
     "error":1.867,
-    "t1_wab":0.434,
+    "t1_wab":0.435,
     "t2_wab":-0.159
+  },
+  {
+    "game_key":"2026-12-02_Hunter_Merchant Marine",
+    "date":"2026-12-02",
+    "team_1":"Hunter",
+    "team_1_id":"hunter",
+    "team_1_hfa":-1,
+    "team_2":"Merchant Marine",
+    "team_2_id":"merchant-marine",
+    "team_1_score":70,
+    "team_2_score":66,
+    "pred_score_1":62.022,
+    "pred_score_2":69.63,
+    "error":11.608,
+    "t1_wab":0.028,
+    "t2_wab":-0.994
   },
   {
     "game_key":"2026-12-02_Hiram_Penn St.-Behrend",
@@ -19612,8 +19612,8 @@
     "pred_score_1":86.51,
     "pred_score_2":71.535,
     "error":11.975,
-    "t1_wab":0.089,
-    "t2_wab":-0.503
+    "t1_wab":0.088,
+    "t2_wab":-0.502
   },
   {
     "game_key":"2026-12-02_St. Olaf_St. Scholastica",
@@ -19644,7 +19644,7 @@
     "pred_score_1":68.378,
     "pred_score_2":68.355,
     "error":10.977,
-    "t1_wab":0.153,
+    "t1_wab":0.154,
     "t2_wab":-0.867
   },
   {
@@ -19676,7 +19676,7 @@
     "pred_score_1":72.833,
     "pred_score_2":68.218,
     "error":1.616,
-    "t1_wab":0.097,
+    "t1_wab":0.096,
     "t2_wab":-0.864
   },
   {
@@ -19725,7 +19725,7 @@
     "pred_score_2":77.617,
     "error":15.987,
     "t1_wab":0.113,
-    "t2_wab":-0.896
+    "t2_wab":-0.897
   },
   {
     "game_key":"2026-12-02_Geneva_Westminster (PA)",
@@ -19885,23 +19885,23 @@
     "pred_score_2":59.945,
     "error":7.463,
     "t1_wab":0.004,
-    "t2_wab":-0.48
+    "t2_wab":-0.466
   },
   {
-    "game_key":"2026-12-02_Hunter_Merchant Marine",
+    "game_key":"2026-12-02_Kean_Rutgers-Newark",
     "date":"2026-12-02",
-    "team_1":"Hunter",
-    "team_1_id":"hunter",
-    "team_1_hfa":-1,
-    "team_2":"Merchant Marine",
-    "team_2_id":"merchant-marine",
-    "team_1_score":70,
-    "team_2_score":66,
-    "pred_score_1":62.022,
-    "pred_score_2":69.63,
-    "error":11.608,
-    "t1_wab":0.028,
-    "t2_wab":-0.994
+    "team_1":"Rutgers-Newark",
+    "team_1_id":"rutgers-newark",
+    "team_1_hfa":1,
+    "team_2":"Kean",
+    "team_2_id":"kean",
+    "team_1_score":66,
+    "team_2_score":59,
+    "pred_score_1":61.785,
+    "pred_score_2":66.002,
+    "error":11.217,
+    "t1_wab":0.178,
+    "t2_wab":-0.826
   },
   {
     "game_key":"2026-12-02_Franciscan_Saint Francis",
@@ -19965,7 +19965,7 @@
     "pred_score_2":67.852,
     "error":6.074,
     "t1_wab":0.034,
-    "t2_wab":-0.98
+    "t2_wab":-0.982
   },
   {
     "game_key":"2026-12-02_Bridgewater (VA)_Randolph",
@@ -20108,8 +20108,8 @@
     "pred_score_1":66.066,
     "pred_score_2":69.154,
     "error":7.088,
-    "t1_wab":0.546,
-    "t2_wab":-0.59
+    "t1_wab":0.549,
+    "t2_wab":-0.592
   },
   {
     "game_key":"2026-12-02_Aurora_Wis. Lutheran",
@@ -20125,7 +20125,7 @@
     "pred_score_2":81.098,
     "error":11.217,
     "t1_wab":0.12,
-    "t2_wab":-0.745
+    "t2_wab":-0.744
   },
   {
     "game_key":"2026-12-02_Augustana (IL)_North Central (IL)",
@@ -20236,7 +20236,7 @@
     "pred_score_1":71.154,
     "pred_score_2":79.562,
     "error":16.408,
-    "t1_wab":0.623,
+    "t1_wab":0.624,
     "t2_wab":-0.733
   },
   {
@@ -20348,7 +20348,7 @@
     "pred_score_1":77.857,
     "pred_score_2":72.538,
     "error":2.319,
-    "t1_wab":0.119,
+    "t1_wab":0.118,
     "t2_wab":-0.852
   },
   {
@@ -20380,7 +20380,7 @@
     "pred_score_1":84.959,
     "pred_score_2":67.23,
     "error":3.729,
-    "t1_wab":0.264,
+    "t1_wab":0.265,
     "t2_wab":-0.129
   },
   {
@@ -20444,8 +20444,8 @@
     "pred_score_1":64.141,
     "pred_score_2":70.895,
     "error":26.754,
-    "t1_wab":0.176,
-    "t2_wab":-0.802
+    "t1_wab":0.175,
+    "t2_wab":-0.803
   },
   {
     "game_key":"2026-12-02_Drew_Elizabethtown",
@@ -20460,7 +20460,7 @@
     "pred_score_1":79.555,
     "pred_score_2":81.61,
     "error":10.055,
-    "t1_wab":0.137,
+    "t1_wab":0.14,
     "t2_wab":-0.857
   },
   {
@@ -20620,8 +20620,8 @@
     "pred_score_1":71.878,
     "pred_score_2":72.247,
     "error":14.369,
-    "t1_wab":0.244,
-    "t2_wab":-0.706
+    "t1_wab":0.243,
+    "t2_wab":-0.707
   },
   {
     "game_key":"2026-12-02_Concordia Wisconsin_Marian (WI)",
@@ -20685,7 +20685,7 @@
     "pred_score_2":59.944,
     "error":19.679,
     "t1_wab":0.15,
-    "t2_wab":-0.223
+    "t2_wab":-0.222
   },
   {
     "game_key":"2026-12-02_Clark (MA)_MIT",
@@ -20700,8 +20700,8 @@
     "pred_score_1":65.281,
     "pred_score_2":63.271,
     "error":14.99,
-    "t1_wab":0.053,
-    "t2_wab":-0.852
+    "t1_wab":0.04,
+    "t2_wab":-0.853
   },
   {
     "game_key":"2026-12-02_DePauw_Ohio Wesleyan",
@@ -20733,7 +20733,7 @@
     "pred_score_2":76.276,
     "error":5.674,
     "t1_wab":0.048,
-    "t2_wab":-0.816
+    "t2_wab":-0.817
   },
   {
     "game_key":"2026-12-03_Greenville_MUW",
@@ -21056,22 +21056,6 @@
     "t2_wab":-0.606
   },
   {
-    "game_key":"2026-12-04_Lewis & Clark_Whitworth",
-    "date":"2026-12-04",
-    "team_1":"Whitworth",
-    "team_1_id":"whitworth",
-    "team_1_hfa":1,
-    "team_2":"Lewis and Clark",
-    "team_2_id":"lewis-and-clark",
-    "team_1_score":76,
-    "team_2_score":71,
-    "pred_score_1":84.653,
-    "pred_score_2":75.621,
-    "error":4.031,
-    "t1_wab":0.096,
-    "t2_wab":-0.746
-  },
-  {
     "game_key":"2026-12-04_Austin_Texas Lutheran",
     "date":"2026-12-04",
     "team_1":"Austin",
@@ -21086,6 +21070,22 @@
     "error":0.701,
     "t1_wab":0.021,
     "t2_wab":-0.881
+  },
+  {
+    "game_key":"2026-12-04_Lewis & Clark_Whitworth",
+    "date":"2026-12-04",
+    "team_1":"Whitworth",
+    "team_1_id":"whitworth",
+    "team_1_hfa":1,
+    "team_2":"Lewis and Clark",
+    "team_2_id":"lewis-and-clark",
+    "team_1_score":76,
+    "team_2_score":71,
+    "pred_score_1":84.653,
+    "pred_score_2":75.621,
+    "error":4.031,
+    "t1_wab":0.096,
+    "t2_wab":-0.746
   },
   {
     "game_key":"2026-12-04_Bard_Hobart",
@@ -21120,20 +21120,20 @@
     "t2_wab":-0.969
   },
   {
-    "game_key":"2026-12-04_Berry_Maryville (TN)",
+    "game_key":"2026-12-04_Amherst_VTSU-Johnson",
     "date":"2026-12-04",
-    "team_1":"Maryville (Tenn.)",
-    "team_1_id":"maryville-tenn",
+    "team_1":"Amherst",
+    "team_1_id":"amherst",
     "team_1_hfa":1,
-    "team_2":"Berry",
-    "team_2_id":"berry",
-    "team_1_score":81,
-    "team_2_score":50,
-    "pred_score_1":71.396,
-    "pred_score_2":63.44,
-    "error":23.044,
-    "t1_wab":0.128,
-    "t2_wab":-0.316
+    "team_2":"NVU-Johnson",
+    "team_2_id":"nvu-johnson",
+    "team_1_score":75,
+    "team_2_score":48,
+    "pred_score_1":91.469,
+    "pred_score_2":53.238,
+    "error":11.231,
+    "t1_wab":0.002,
+    "t2_wab":-0.507
   },
   {
     "game_key":"2026-12-04_Brooklyn_CCNY",
@@ -21168,20 +21168,20 @@
     "t2_wab":-0.712
   },
   {
-    "game_key":"2026-12-04_Amherst_VTSU-Johnson",
+    "game_key":"2026-12-04_Berry_Maryville (TN)",
     "date":"2026-12-04",
-    "team_1":"Amherst",
-    "team_1_id":"amherst",
+    "team_1":"Maryville (Tenn.)",
+    "team_1_id":"maryville-tenn",
     "team_1_hfa":1,
-    "team_2":"NVU-Johnson",
-    "team_2_id":"nvu-johnson",
-    "team_1_score":75,
-    "team_2_score":48,
-    "pred_score_1":91.469,
-    "pred_score_2":53.238,
-    "error":11.231,
-    "t1_wab":0.002,
-    "t2_wab":-0.507
+    "team_2":"Berry",
+    "team_2_id":"berry",
+    "team_1_score":81,
+    "team_2_score":50,
+    "pred_score_1":71.396,
+    "pred_score_2":63.44,
+    "error":23.044,
+    "t1_wab":0.128,
+    "t2_wab":-0.316
   },
   {
     "game_key":"2026-12-04_Clarkson_Rensselaer",
@@ -21197,7 +21197,7 @@
     "pred_score_2":62.753,
     "error":12.892,
     "t1_wab":0.084,
-    "t2_wab":-0.759
+    "t2_wab":-0.758
   },
   {
     "game_key":"2026-12-04_Concordia (TX)_Dallas",
@@ -21248,22 +21248,6 @@
     "t2_wab":-0.796
   },
   {
-    "game_key":"2026-12-04_Hardin-Simmons_Trinity (TX)",
-    "date":"2026-12-04",
-    "team_1":"Hardin-Simmons",
-    "team_1_id":"hardin-simmons",
-    "team_1_hfa":1,
-    "team_2":"Trinity (Texas)",
-    "team_2_id":"trinity-texas",
-    "team_1_score":96,
-    "team_2_score":79,
-    "pred_score_1":80.812,
-    "pred_score_2":81.407,
-    "error":17.595,
-    "t1_wab":0.345,
-    "t2_wab":-0.489
-  },
-  {
     "game_key":"2026-12-04_George Fox_Puget Sound",
     "date":"2026-12-04",
     "team_1":"Puget Sound",
@@ -21280,6 +21264,22 @@
     "t2_wab":-0.683
   },
   {
+    "game_key":"2026-12-04_Hardin-Simmons_Trinity (TX)",
+    "date":"2026-12-04",
+    "team_1":"Hardin-Simmons",
+    "team_1_id":"hardin-simmons",
+    "team_1_hfa":1,
+    "team_2":"Trinity (Texas)",
+    "team_2_id":"trinity-texas",
+    "team_1_score":96,
+    "team_2_score":79,
+    "pred_score_1":80.812,
+    "pred_score_2":81.407,
+    "error":17.595,
+    "t1_wab":0.345,
+    "t2_wab":-0.489
+  },
+  {
     "game_key":"2026-12-04_Claremont-M-S_UC Santa Cruz",
     "date":"2026-12-04",
     "team_1":"Claremont-Mudd-Scripps",
@@ -21294,6 +21294,22 @@
     "error":9.439,
     "t1_wab":0.157,
     "t2_wab":-0.18
+  },
+  {
+    "game_key":"2026-12-05_Lawrence_Ripon",
+    "date":"2026-12-05",
+    "team_1":"Ripon",
+    "team_1_id":"ripon",
+    "team_1_hfa":-1,
+    "team_2":"Lawrence",
+    "team_2_id":"lawrence",
+    "team_1_score":60,
+    "team_2_score":57,
+    "pred_score_1":62.38,
+    "pred_score_2":69.972,
+    "error":10.592,
+    "t1_wab":0.238,
+    "t2_wab":-0.926
   },
   {
     "game_key":"2026-12-05_Kenyon_Wabash",
@@ -21372,24 +21388,8 @@
     "pred_score_1":88.728,
     "pred_score_2":83.963,
     "error":4.235,
-    "t1_wab":0.52,
-    "t2_wab":-0.381
-  },
-  {
-    "game_key":"2026-12-05_Lawrence_Ripon",
-    "date":"2026-12-05",
-    "team_1":"Ripon",
-    "team_1_id":"ripon",
-    "team_1_hfa":-1,
-    "team_2":"Lawrence",
-    "team_2_id":"lawrence",
-    "team_1_score":60,
-    "team_2_score":57,
-    "pred_score_1":62.38,
-    "pred_score_2":69.972,
-    "error":10.592,
-    "t1_wab":0.238,
-    "t2_wab":-0.926
+    "t1_wab":0.534,
+    "t2_wab":-0.38
   },
   {
     "game_key":"2026-12-05_Lesley_MCLA",
@@ -21408,20 +21408,20 @@
     "t2_wab":-0.98
   },
   {
-    "game_key":"2026-12-05_MIT_Salve Regina",
+    "game_key":"2026-12-05_Mary Baldwin_Shenandoah",
     "date":"2026-12-05",
-    "team_1":"Salve Regina",
-    "team_1_id":"salve-regina",
+    "team_1":"Mary Baldwin",
+    "team_1_id":"mary-baldwin",
     "team_1_hfa":1,
-    "team_2":"MIT",
-    "team_2_id":"mit",
-    "team_1_score":71,
-    "team_2_score":62,
-    "pred_score_1":73.433,
-    "pred_score_2":68.368,
-    "error":3.935,
-    "t1_wab":0.076,
-    "t2_wab":-0.756
+    "team_2":"Shenandoah",
+    "team_2_id":"shenandoah",
+    "team_1_score":81,
+    "team_2_score":76,
+    "pred_score_1":65.421,
+    "pred_score_2":72.026,
+    "error":11.605,
+    "t1_wab":0.101,
+    "t2_wab":-0.925
   },
   {
     "game_key":"2026-12-05_Linfield_Whitworth",
@@ -21438,6 +21438,22 @@
     "error":21.704,
     "t1_wab":0.254,
     "t2_wab":-0.899
+  },
+  {
+    "game_key":"2026-12-05_MIT_Salve Regina",
+    "date":"2026-12-05",
+    "team_1":"Salve Regina",
+    "team_1_id":"salve-regina",
+    "team_1_hfa":1,
+    "team_2":"MIT",
+    "team_2_id":"mit",
+    "team_1_score":71,
+    "team_2_score":62,
+    "pred_score_1":73.433,
+    "pred_score_2":68.368,
+    "error":3.935,
+    "t1_wab":0.075,
+    "t2_wab":-0.757
   },
   {
     "game_key":"2026-12-05_Manchester_Mt. St. Joseph",
@@ -21472,20 +21488,20 @@
     "t2_wab":-0.92
   },
   {
-    "game_key":"2026-12-05_Mary Baldwin_Shenandoah",
+    "game_key":"2026-12-05_Keene St._UMass Boston",
     "date":"2026-12-05",
-    "team_1":"Mary Baldwin",
-    "team_1_id":"mary-baldwin",
+    "team_1":"Mass-Boston",
+    "team_1_id":"mass-boston",
     "team_1_hfa":1,
-    "team_2":"Shenandoah",
-    "team_2_id":"shenandoah",
-    "team_1_score":81,
-    "team_2_score":76,
-    "pred_score_1":65.421,
-    "pred_score_2":72.026,
-    "error":11.605,
-    "t1_wab":0.1,
-    "t2_wab":-0.925
+    "team_2":"Keene State",
+    "team_2_id":"keene-state",
+    "team_1_score":83,
+    "team_2_score":82,
+    "pred_score_1":75.141,
+    "pred_score_2":82.992,
+    "error":8.852,
+    "t1_wab":0.202,
+    "t2_wab":-0.863
   },
   {
     "game_key":"2026-12-05_Mary Hardin-Baylor_St. Thomas (TX)",
@@ -21504,22 +21520,6 @@
     "t2_wab":-0.306
   },
   {
-    "game_key":"2026-12-05_Marywood_Stevens",
-    "date":"2026-12-05",
-    "team_1":"Stevens",
-    "team_1_id":"stevens",
-    "team_1_hfa":-1,
-    "team_2":"Marywood",
-    "team_2_id":"marywood",
-    "team_1_score":91,
-    "team_2_score":82,
-    "pred_score_1":78.863,
-    "pred_score_2":72.569,
-    "error":2.705,
-    "t1_wab":0.135,
-    "t2_wab":-0.764
-  },
-  {
     "game_key":"2026-12-05_Lewis & Clark_Whitman",
     "date":"2026-12-05",
     "team_1":"Lewis and Clark",
@@ -21536,20 +21536,36 @@
     "t2_wab":-0.904
   },
   {
-    "game_key":"2026-12-05_Keene St._UMass Boston",
+    "game_key":"2026-12-05_Kean_Montclair St.",
     "date":"2026-12-05",
-    "team_1":"Mass-Boston",
-    "team_1_id":"mass-boston",
+    "team_1":"Montclair State",
+    "team_1_id":"montclair-state",
+    "team_1_hfa":-1,
+    "team_2":"Kean",
+    "team_2_id":"kean",
+    "team_1_score":90,
+    "team_2_score":85,
+    "pred_score_1":84.996,
+    "pred_score_2":77.432,
+    "error":2.564,
+    "t1_wab":0.314,
+    "t2_wab":-0.546
+  },
+  {
+    "game_key":"2026-12-05_Immaculata_McDaniel",
+    "date":"2026-12-05",
+    "team_1":"McDaniel",
+    "team_1_id":"mcdaniel",
     "team_1_hfa":1,
-    "team_2":"Keene State",
-    "team_2_id":"keene-state",
-    "team_1_score":83,
+    "team_2":"Immaculata",
+    "team_2_id":"immaculata",
+    "team_1_score":88,
     "team_2_score":82,
-    "pred_score_1":75.141,
-    "pred_score_2":82.992,
-    "error":8.852,
-    "t1_wab":0.202,
-    "t2_wab":-0.863
+    "pred_score_1":76.761,
+    "pred_score_2":69.379,
+    "error":1.381,
+    "t1_wab":0.017,
+    "t2_wab":-0.931
   },
   {
     "game_key":"2026-12-05_Johns Hopkins_Swarthmore",
@@ -21566,22 +21582,6 @@
     "error":2.134,
     "t1_wab":0.357,
     "t2_wab":-0.413
-  },
-  {
-    "game_key":"2026-12-05_Juniata_Scranton",
-    "date":"2026-12-05",
-    "team_1":"Scranton",
-    "team_1_id":"scranton",
-    "team_1_hfa":1,
-    "team_2":"Juniata",
-    "team_2_id":"juniata",
-    "team_1_score":78,
-    "team_2_score":62,
-    "pred_score_1":61.919,
-    "pred_score_2":62.25,
-    "error":16.331,
-    "t1_wab":0.105,
-    "t2_wab":-0.795
   },
   {
     "game_key":"2026-12-05_Greenville_Lyon",
@@ -21696,20 +21696,20 @@
     "t2_wab":-0.431
   },
   {
-    "game_key":"2026-12-05_Kean_Montclair St.",
+    "game_key":"2026-12-05_Juniata_Scranton",
     "date":"2026-12-05",
-    "team_1":"Montclair State",
-    "team_1_id":"montclair-state",
-    "team_1_hfa":-1,
-    "team_2":"Kean",
-    "team_2_id":"kean",
-    "team_1_score":90,
-    "team_2_score":85,
-    "pred_score_1":84.996,
-    "pred_score_2":77.432,
-    "error":2.564,
-    "t1_wab":0.314,
-    "t2_wab":-0.546
+    "team_1":"Scranton",
+    "team_1_id":"scranton",
+    "team_1_hfa":1,
+    "team_2":"Juniata",
+    "team_2_id":"juniata",
+    "team_1_score":78,
+    "team_2_score":62,
+    "pred_score_1":61.919,
+    "pred_score_2":62.25,
+    "error":16.331,
+    "t1_wab":0.105,
+    "t2_wab":-0.795
   },
   {
     "game_key":"2026-12-05_Heidelberg_Wilmington (OH)",
@@ -21760,20 +21760,20 @@
     "t2_wab":-0.692
   },
   {
-    "game_key":"2026-12-05_Messiah_York (PA)",
+    "game_key":"2026-12-05_Marywood_Stevens",
     "date":"2026-12-05",
-    "team_1":"York (Pa.)",
-    "team_1_id":"york-pa",
-    "team_1_hfa":1,
-    "team_2":"Messiah",
-    "team_2_id":"messiah",
-    "team_1_score":84,
-    "team_2_score":76,
-    "pred_score_1":88.365,
-    "pred_score_2":69.949,
-    "error":10.416,
-    "t1_wab":0.024,
-    "t2_wab":-0.697
+    "team_1":"Stevens",
+    "team_1_id":"stevens",
+    "team_1_hfa":-1,
+    "team_2":"Marywood",
+    "team_2_id":"marywood",
+    "team_1_score":91,
+    "team_2_score":82,
+    "pred_score_1":78.863,
+    "pred_score_2":72.569,
+    "error":2.705,
+    "t1_wab":0.135,
+    "t2_wab":-0.764
   },
   {
     "game_key":"2026-12-05_Ithaca_Skidmore",
@@ -21856,20 +21856,20 @@
     "t2_wab":-0.606
   },
   {
-    "game_key":"2026-12-05_Immaculata_McDaniel",
+    "game_key":"2026-12-05_Messiah_York (PA)",
     "date":"2026-12-05",
-    "team_1":"McDaniel",
-    "team_1_id":"mcdaniel",
+    "team_1":"York (Pa.)",
+    "team_1_id":"york-pa",
     "team_1_hfa":1,
-    "team_2":"Immaculata",
-    "team_2_id":"immaculata",
-    "team_1_score":88,
-    "team_2_score":82,
-    "pred_score_1":76.761,
-    "pred_score_2":69.379,
-    "error":1.381,
-    "t1_wab":0.017,
-    "t2_wab":-0.931
+    "team_2":"Messiah",
+    "team_2_id":"messiah",
+    "team_1_score":84,
+    "team_2_score":76,
+    "pred_score_1":88.365,
+    "pred_score_2":69.949,
+    "error":10.416,
+    "t1_wab":0.024,
+    "t2_wab":-0.697
   },
   {
     "game_key":"2026-12-05_Notre Dame (MD)_Penn College",
@@ -22061,7 +22061,7 @@
     "pred_score_2":61.312,
     "error":10.519,
     "t1_wab":0.196,
-    "t2_wab":-0.237
+    "t2_wab":-0.235
   },
   {
     "game_key":"2026-12-05_Trine_Wis.-Stevens Point",
@@ -22205,7 +22205,7 @@
     "pred_score_2":64.135,
     "error":11.639,
     "t1_wab":0.048,
-    "t2_wab":-0.936
+    "t2_wab":-0.937
   },
   {
     "game_key":"2026-12-05_Ramapo_Rowan",
@@ -22252,7 +22252,7 @@
     "pred_score_1":81.181,
     "pred_score_2":84.551,
     "error":27.37,
-    "t1_wab":0.139,
+    "t1_wab":0.138,
     "t2_wab":-0.883
   },
   {
@@ -22285,7 +22285,7 @@
     "pred_score_2":69.791,
     "error":10.905,
     "t1_wab":0.018,
-    "t2_wab":-0.936
+    "t2_wab":-0.937
   },
   {
     "game_key":"2026-12-05_North Central (IL)_Wheaton (IL)",
@@ -22461,7 +22461,7 @@
     "pred_score_2":69.748,
     "error":0.746,
     "t1_wab":0.058,
-    "t2_wab":-0.803
+    "t2_wab":-0.805
   },
   {
     "game_key":"2026-12-05_Pomona-Pitzer_Whittier",
@@ -22509,23 +22509,23 @@
     "pred_score_2":60.33,
     "error":12.811,
     "t1_wab":0.271,
-    "t2_wab":-0.566
+    "t2_wab":-0.565
   },
   {
-    "game_key":"2026-12-05_Chatham_Wash. & Jeff.",
+    "game_key":"2026-12-05_Clark (MA)_WPI",
     "date":"2026-12-05",
-    "team_1":"Washington and Jefferson",
-    "team_1_id":"washington-and-jefferson",
+    "team_1":"WPI",
+    "team_1_id":"wpi",
     "team_1_hfa":-1,
-    "team_2":"Chatham",
-    "team_2_id":"chatham",
-    "team_1_score":102,
-    "team_2_score":79,
-    "pred_score_1":80.217,
-    "pred_score_2":79.433,
-    "error":22.216,
-    "t1_wab":0.086,
-    "t2_wab":-0.896
+    "team_2":"Clark",
+    "team_2_id":"clark",
+    "team_1_score":68,
+    "team_2_score":53,
+    "pred_score_1":67.804,
+    "pred_score_2":56.0,
+    "error":3.196,
+    "t1_wab":0.082,
+    "t2_wab":-0.592
   },
   {
     "game_key":"2026-12-05_Geneva_Hiram",
@@ -22573,7 +22573,7 @@
     "pred_score_2":71.443,
     "error":0.942,
     "t1_wab":0.027,
-    "t2_wab":-0.927
+    "t2_wab":-0.926
   },
   {
     "game_key":"2026-12-05_Benedictine (IL)_Dominican (IL)",
@@ -22700,8 +22700,8 @@
     "pred_score_1":80.928,
     "pred_score_2":72.247,
     "error":6.681,
-    "t1_wab":0.088,
-    "t2_wab":-0.691
+    "t1_wab":0.089,
+    "t2_wab":-0.616
   },
   {
     "game_key":"2026-12-05_Bridgewater (VA)_Lynchburg",
@@ -22720,20 +22720,20 @@
     "t2_wab":-0.81
   },
   {
-    "game_key":"2026-12-05_Buffalo St._SUNY Delhi",
+    "game_key":"2026-12-05_George Fox_Pacific Lutheran",
     "date":"2026-12-05",
-    "team_1":"SUNY Delhi",
-    "team_1_id":"suny-delhi",
+    "team_1":"George Fox",
+    "team_1_id":"george-fox",
     "team_1_hfa":-1,
-    "team_2":"Buffalo State",
-    "team_2_id":"buffalo-state",
-    "team_1_score":71,
-    "team_2_score":66,
-    "pred_score_1":72.25,
-    "pred_score_2":75.431,
-    "error":8.18,
-    "t1_wab":0.039,
-    "t2_wab":-0.979
+    "team_2":"Pacific Lutheran",
+    "team_2_id":"pacific-lutheran",
+    "team_1_score":86,
+    "team_2_score":76,
+    "pred_score_1":77.046,
+    "pred_score_2":87.518,
+    "error":20.472,
+    "t1_wab":0.214,
+    "t2_wab":-0.932
   },
   {
     "game_key":"2026-12-05_Cairn_Gallaudet",
@@ -22752,20 +22752,20 @@
     "t2_wab":-0.992
   },
   {
-    "game_key":"2026-12-05_George Fox_Pacific Lutheran",
+    "game_key":"2026-12-05_Cal Lutheran_Caltech",
     "date":"2026-12-05",
-    "team_1":"George Fox",
-    "team_1_id":"george-fox",
-    "team_1_hfa":-1,
-    "team_2":"Pacific Lutheran",
-    "team_2_id":"pacific-lutheran",
-    "team_1_score":86,
-    "team_2_score":76,
-    "pred_score_1":77.046,
-    "pred_score_2":87.518,
-    "error":20.472,
-    "t1_wab":0.214,
-    "t2_wab":-0.932
+    "team_1":"Cal Lutheran",
+    "team_1_id":"cal-lutheran",
+    "team_1_hfa":1,
+    "team_2":"Caltech",
+    "team_2_id":"caltech",
+    "team_1_score":87,
+    "team_2_score":50,
+    "pred_score_1":83.372,
+    "pred_score_2":61.913,
+    "error":15.541,
+    "t1_wab":0.005,
+    "t2_wab":-0.768
   },
   {
     "game_key":"2026-12-05_Calvin_Wis.-La Crosse",
@@ -22813,7 +22813,7 @@
     "pred_score_2":75.776,
     "error":6.527,
     "t1_wab":0.254,
-    "t2_wab":-0.857
+    "t2_wab":-0.855
   },
   {
     "game_key":"2026-12-05_Bard_RIT",
@@ -22928,6 +22928,22 @@
     "t2_wab":-0.859
   },
   {
+    "game_key":"2026-12-05_Allegheny_Westminster (PA)",
+    "date":"2026-12-05",
+    "team_1":"Westminster (Pa.)",
+    "team_1_id":"westminster-pa",
+    "team_1_hfa":1,
+    "team_2":"Allegheny",
+    "team_2_id":"allegheny",
+    "team_1_score":62,
+    "team_2_score":58,
+    "pred_score_1":79.582,
+    "pred_score_2":70.429,
+    "error":5.153,
+    "t1_wab":0.056,
+    "t2_wab":-0.758
+  },
+  {
     "game_key":"2026-12-05_Alma_Ohio Northern",
     "date":"2026-12-05",
     "team_1":"Ohio Northern",
@@ -22944,22 +22960,6 @@
     "t2_wab":-0.706
   },
   {
-    "game_key":"2026-12-05_Alvernia_Hood",
-    "date":"2026-12-05",
-    "team_1":"Hood",
-    "team_1_id":"hood",
-    "team_1_hfa":1,
-    "team_2":"Alvernia",
-    "team_2_id":"alvernia",
-    "team_1_score":88,
-    "team_2_score":84,
-    "pred_score_1":102.386,
-    "pred_score_2":82.077,
-    "error":16.309,
-    "t1_wab":0.082,
-    "t2_wab":-0.37
-  },
-  {
     "game_key":"2026-12-05_Capital_Marietta",
     "date":"2026-12-05",
     "team_1":"Marietta",
@@ -22973,7 +22973,7 @@
     "pred_score_2":84.438,
     "error":5.783,
     "t1_wab":0.185,
-    "t2_wab":-0.776
+    "t2_wab":-0.777
   },
   {
     "game_key":"2026-12-05_Anderson (IN)_Transylvania",
@@ -23100,7 +23100,7 @@
     "pred_score_1":70.242,
     "pred_score_2":62.874,
     "error":5.632,
-    "t1_wab":0.546,
+    "t1_wab":0.549,
     "t2_wab":-0.231
   },
   {
@@ -23136,20 +23136,20 @@
     "t2_wab":-0.747
   },
   {
-    "game_key":"2026-12-05_Cal Lutheran_Caltech",
+    "game_key":"2026-12-05_Buffalo St._SUNY Delhi",
     "date":"2026-12-05",
-    "team_1":"Cal Lutheran",
-    "team_1_id":"cal-lutheran",
-    "team_1_hfa":1,
-    "team_2":"Caltech",
-    "team_2_id":"caltech",
-    "team_1_score":87,
-    "team_2_score":50,
-    "pred_score_1":83.372,
-    "pred_score_2":61.913,
-    "error":15.541,
-    "t1_wab":0.005,
-    "t2_wab":-0.768
+    "team_1":"SUNY Delhi",
+    "team_1_id":"suny-delhi",
+    "team_1_hfa":-1,
+    "team_2":"Buffalo State",
+    "team_2_id":"buffalo-state",
+    "team_1_score":71,
+    "team_2_score":66,
+    "pred_score_1":72.25,
+    "pred_score_2":75.431,
+    "error":8.18,
+    "t1_wab":0.039,
+    "t2_wab":-0.979
   },
   {
     "game_key":"2026-12-05_Catholic_Wilkes",
@@ -23200,6 +23200,22 @@
     "t2_wab":-0.873
   },
   {
+    "game_key":"2026-12-05_Eastern_Gwynedd Mercy",
+    "date":"2026-12-05",
+    "team_1":"Eastern",
+    "team_1_id":"eastern",
+    "team_1_hfa":1,
+    "team_2":"Gwynedd Mercy",
+    "team_2_id":"gwynedd-mercy",
+    "team_1_score":87,
+    "team_2_score":71,
+    "pred_score_1":80.86,
+    "pred_score_2":70.251,
+    "error":5.391,
+    "t1_wab":0.033,
+    "t2_wab":-0.809
+  },
+  {
     "game_key":"2026-12-05_Carroll (WI)_Ill. Wesleyan",
     "date":"2026-12-05",
     "team_1":"Illinois Wesleyan",
@@ -23214,22 +23230,6 @@
     "error":2.805,
     "t1_wab":0.153,
     "t2_wab":-0.596
-  },
-  {
-    "game_key":"2026-12-05_Edgewood_Marian (WI)",
-    "date":"2026-12-05",
-    "team_1":"Edgewood",
-    "team_1_id":"edgewood",
-    "team_1_hfa":-1,
-    "team_2":"Marian",
-    "team_2_id":"marian",
-    "team_1_score":61,
-    "team_2_score":59,
-    "pred_score_1":66.411,
-    "pred_score_2":71.44,
-    "error":7.029,
-    "t1_wab":0.152,
-    "t2_wab":-0.937
   },
   {
     "game_key":"2026-12-05_Elizabethtown_Goucher",
@@ -23293,7 +23293,7 @@
     "pred_score_2":72.44,
     "error":19.988,
     "t1_wab":0.057,
-    "t2_wab":-0.863
+    "t2_wab":-0.86
   },
   {
     "game_key":"2026-12-05_Elms_Lasell",
@@ -23309,7 +23309,7 @@
     "pred_score_2":64.447,
     "error":12.001,
     "t1_wab":0.031,
-    "t2_wab":-0.867
+    "t2_wab":-0.866
   },
   {
     "game_key":"2026-12-05_Emmanuel (MA)_Rivier",
@@ -23325,7 +23325,7 @@
     "pred_score_2":72.31,
     "error":1.669,
     "t1_wab":0.025,
-    "t2_wab":-0.801
+    "t2_wab":-0.799
   },
   {
     "game_key":"2026-12-05_Endicott_Hartford",
@@ -23341,7 +23341,7 @@
     "pred_score_2":70.418,
     "error":9.135,
     "t1_wab":0.086,
-    "t2_wab":-0.736
+    "t2_wab":-0.735
   },
   {
     "game_key":"2026-12-05_Eureka_MUW",
@@ -23456,20 +23456,20 @@
     "t2_wab":-0.286
   },
   {
-    "game_key":"2026-12-05_Eastern_Gwynedd Mercy",
+    "game_key":"2026-12-05_Edgewood_Marian (WI)",
     "date":"2026-12-05",
-    "team_1":"Eastern",
-    "team_1_id":"eastern",
-    "team_1_hfa":1,
-    "team_2":"Gwynedd Mercy",
-    "team_2_id":"gwynedd-mercy",
-    "team_1_score":87,
-    "team_2_score":71,
-    "pred_score_1":80.86,
-    "pred_score_2":70.251,
-    "error":5.391,
-    "t1_wab":0.033,
-    "t2_wab":-0.809
+    "team_1":"Edgewood",
+    "team_1_id":"edgewood",
+    "team_1_hfa":-1,
+    "team_2":"Marian",
+    "team_2_id":"marian",
+    "team_1_score":61,
+    "team_2_score":59,
+    "pred_score_1":66.411,
+    "pred_score_2":71.44,
+    "error":7.029,
+    "t1_wab":0.152,
+    "t2_wab":-0.937
   },
   {
     "game_key":"2026-12-05_Dean_St. Joseph's (ME)",
@@ -23485,7 +23485,23 @@
     "pred_score_2":74.109,
     "error":1.265,
     "t1_wab":0.064,
-    "t2_wab":-0.591
+    "t2_wab":-0.593
+  },
+  {
+    "game_key":"2026-12-05_Chatham_Wash. & Jeff.",
+    "date":"2026-12-05",
+    "team_1":"Washington and Jefferson",
+    "team_1_id":"washington-and-jefferson",
+    "team_1_hfa":-1,
+    "team_2":"Chatham",
+    "team_2_id":"chatham",
+    "team_1_score":102,
+    "team_2_score":79,
+    "pred_score_1":80.217,
+    "pred_score_2":79.433,
+    "error":22.216,
+    "t1_wab":0.086,
+    "t2_wab":-0.896
   },
   {
     "game_key":"2026-12-05_Chris. Newport_Southern Va.",
@@ -23501,39 +23517,7 @@
     "pred_score_2":63.284,
     "error":8.454,
     "t1_wab":0.092,
-    "t2_wab":-0.223
-  },
-  {
-    "game_key":"2026-12-05_Clark (MA)_WPI",
-    "date":"2026-12-05",
-    "team_1":"WPI",
-    "team_1_id":"wpi",
-    "team_1_hfa":-1,
-    "team_2":"Clark",
-    "team_2_id":"clark",
-    "team_1_score":68,
-    "team_2_score":53,
-    "pred_score_1":67.804,
-    "pred_score_2":56.0,
-    "error":3.196,
-    "t1_wab":0.106,
-    "t2_wab":-0.59
-  },
-  {
-    "game_key":"2026-12-05_Clarkson_Union (NY)",
-    "date":"2026-12-05",
-    "team_1":"Union",
-    "team_1_id":"union",
-    "team_1_hfa":-1,
-    "team_2":"Clarkson",
-    "team_2_id":"clarkson",
-    "team_1_score":78,
-    "team_2_score":58,
-    "pred_score_1":81.089,
-    "pred_score_2":78.644,
-    "error":17.555,
-    "t1_wab":0.241,
-    "t2_wab":-0.654
+    "t2_wab":-0.222
   },
   {
     "game_key":"2026-12-05_Denison_John Carroll",
@@ -23550,6 +23534,22 @@
     "error":1.499,
     "t1_wab":0.443,
     "t2_wab":-0.369
+  },
+  {
+    "game_key":"2026-12-05_Coast Guard_Merchant Marine",
+    "date":"2026-12-05",
+    "team_1":"Merchant Marine",
+    "team_1_id":"merchant-marine",
+    "team_1_hfa":-1,
+    "team_2":"Coast Guard",
+    "team_2_id":"coast-guard",
+    "team_1_score":88,
+    "team_2_score":81,
+    "pred_score_1":67.529,
+    "pred_score_2":75.338,
+    "error":14.809,
+    "t1_wab":0.042,
+    "t2_wab":-0.986
   },
   {
     "game_key":"2026-12-05_Colby-Sawyer_Regis (MA)",
@@ -23616,20 +23616,20 @@
     "t2_wab":-0.895
   },
   {
-    "game_key":"2026-12-05_Coast Guard_Merchant Marine",
+    "game_key":"2026-12-05_Clarkson_Union (NY)",
     "date":"2026-12-05",
-    "team_1":"Merchant Marine",
-    "team_1_id":"merchant-marine",
+    "team_1":"Union",
+    "team_1_id":"union",
     "team_1_hfa":-1,
-    "team_2":"Coast Guard",
-    "team_2_id":"coast-guard",
-    "team_1_score":88,
-    "team_2_score":81,
-    "pred_score_1":67.529,
-    "pred_score_2":75.338,
-    "error":14.809,
-    "t1_wab":0.042,
-    "t2_wab":-0.986
+    "team_2":"Clarkson",
+    "team_2_id":"clarkson",
+    "team_1_score":78,
+    "team_2_score":58,
+    "pred_score_1":81.089,
+    "pred_score_2":78.644,
+    "error":17.555,
+    "t1_wab":0.242,
+    "t2_wab":-0.654
   },
   {
     "game_key":"2026-12-05_Cornell College_Knox",
@@ -23696,20 +23696,20 @@
     "t2_wab":-0.848
   },
   {
-    "game_key":"2026-12-05_Allegheny_Westminster (PA)",
+    "game_key":"2026-12-05_Alvernia_Hood",
     "date":"2026-12-05",
-    "team_1":"Westminster (Pa.)",
-    "team_1_id":"westminster-pa",
+    "team_1":"Hood",
+    "team_1_id":"hood",
     "team_1_hfa":1,
-    "team_2":"Allegheny",
-    "team_2_id":"allegheny",
-    "team_1_score":62,
-    "team_2_score":58,
-    "pred_score_1":79.582,
-    "pred_score_2":70.429,
-    "error":5.153,
-    "t1_wab":0.056,
-    "t2_wab":-0.758
+    "team_2":"Alvernia",
+    "team_2_id":"alvernia",
+    "team_1_score":88,
+    "team_2_score":84,
+    "pred_score_1":102.386,
+    "pred_score_2":82.077,
+    "error":16.309,
+    "t1_wab":0.082,
+    "t2_wab":-0.37
   },
   {
     "game_key":"2026-12-05_Crown (MN)_Martin Luther",
@@ -23808,20 +23808,20 @@
     "t2_wab":-0.561
   },
   {
-    "game_key":"2026-12-06_Hunter_Sarah Lawrence",
+    "game_key":"2026-12-06_Connecticut Col._SUNY New Paltz",
     "date":"2026-12-06",
-    "team_1":"Sarah Lawrence",
-    "team_1_id":"sarah-lawrence",
-    "team_1_hfa":1,
-    "team_2":"Hunter",
-    "team_2_id":"hunter",
-    "team_1_score":87,
-    "team_2_score":45,
-    "pred_score_1":76.716,
-    "pred_score_2":63.812,
-    "error":29.096,
-    "t1_wab":0.006,
-    "t2_wab":-0.903
+    "team_1":"Connecticut College",
+    "team_1_id":"connecticut-college",
+    "team_1_hfa":-1,
+    "team_2":"SUNY New Paltz",
+    "team_2_id":"suny-new-paltz",
+    "team_1_score":79,
+    "team_2_score":53,
+    "pred_score_1":75.131,
+    "pred_score_2":73.734,
+    "error":24.603,
+    "t1_wab":0.225,
+    "t2_wab":-0.707
   },
   {
     "game_key":"2026-12-06_Maryville (TN)_Sewanee",
@@ -23834,7 +23834,7 @@
     "team_1_score":88,
     "team_2_score":57,
     "pred_score_1":81.325,
-    "pred_score_2":64.337,
+    "pred_score_2":64.336,
     "error":14.011,
     "t1_wab":0.065,
     "t2_wab":-0.316
@@ -23888,19 +23888,67 @@
     "t2_wab":-0.712
   },
   {
-    "game_key":"2026-12-06_Connecticut Col._SUNY New Paltz",
+    "game_key":"2026-12-06_Hunter_Sarah Lawrence",
     "date":"2026-12-06",
-    "team_1":"Connecticut College",
-    "team_1_id":"connecticut-college",
-    "team_1_hfa":-1,
-    "team_2":"SUNY New Paltz",
-    "team_2_id":"suny-new-paltz",
-    "team_1_score":79,
-    "team_2_score":53,
-    "pred_score_1":75.131,
-    "pred_score_2":73.734,
-    "error":24.603,
-    "t1_wab":0.225,
-    "t2_wab":-0.706
+    "team_1":"Sarah Lawrence",
+    "team_1_id":"sarah-lawrence",
+    "team_1_hfa":1,
+    "team_2":"Hunter",
+    "team_2_id":"hunter",
+    "team_1_score":87,
+    "team_2_score":45,
+    "pred_score_1":76.716,
+    "pred_score_2":63.812,
+    "error":29.096,
+    "t1_wab":0.006,
+    "t2_wab":-0.904
+  },
+  {
+    "game_key":"2026-12-07_Brandeis_Clark (MA)",
+    "date":"2026-12-07",
+    "team_1":"Brandeis",
+    "team_1_id":"brandeis",
+    "team_1_hfa":1,
+    "team_2":"Clark",
+    "team_2_id":"clark",
+    "team_1_score":86,
+    "team_2_score":45,
+    "pred_score_1":70.074,
+    "pred_score_2":60.166,
+    "error":31.092,
+    "t1_wab":0.04,
+    "t2_wab":-0.616
+  },
+  {
+    "game_key":"2026-12-07_Centenary (NJ)_Lancaster Bible",
+    "date":"2026-12-07",
+    "team_1":"Lancaster Bible",
+    "team_1_id":"lancaster-bible",
+    "team_1_hfa":1,
+    "team_2":"Centenary (N.J.)",
+    "team_2_id":"centenary-n-j",
+    "team_1_score":90,
+    "team_2_score":55,
+    "pred_score_1":96.323,
+    "pred_score_2":69.313,
+    "error":7.99,
+    "t1_wab":0.018,
+    "t2_wab":-0.466
+  },
+  {
+    "game_key":"2026-12-07_Drew_Muhlenberg",
+    "date":"2026-12-07",
+    "team_1":"Drew",
+    "team_1_id":"drew",
+    "team_1_hfa":1,
+    "team_2":"Muhlenberg",
+    "team_2_id":"muhlenberg",
+    "team_1_score":73,
+    "team_2_score":65,
+    "pred_score_1":71.785,
+    "pred_score_2":65.017,
+    "error":1.233,
+    "t1_wab":0.074,
+    "t2_wab":-0.744
   }
 ]
