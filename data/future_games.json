@@ -1,57 +1,5 @@
 [
   {
-    "date":"2026-12-09",
-    "team_1":"Southern Maine",
-    "team_1_pred_score":83.8,
-    "hfa":"@",
-    "team_2":"Maine-Farmington",
-    "team_2_pred_score":83.0,
-    "spread":0.8,
-    "team_1_win_prob":0.528,
-    "team_2_win_prob":0.472,
-    "team_1_id":"southern-maine",
-    "team_2_id":"maine-farmington"
-  },
-  {
-    "date":"2026-12-09",
-    "team_1":"McMurry",
-    "team_1_pred_score":73.2,
-    "hfa":"@",
-    "team_2":"University of Dallas",
-    "team_2_pred_score":75.6,
-    "spread":-2.4,
-    "team_1_win_prob":0.404,
-    "team_2_win_prob":0.596,
-    "team_1_id":"mcmurry",
-    "team_2_id":"university-of-dallas"
-  },
-  {
-    "date":"2026-12-09",
-    "team_1":"St. Mary's (Md.)",
-    "team_1_pred_score":71.1,
-    "hfa":"@",
-    "team_2":"Regent",
-    "team_2_pred_score":71.3,
-    "spread":-0.2,
-    "team_1_win_prob":0.491,
-    "team_2_win_prob":0.509,
-    "team_1_id":"st-mary-s-md",
-    "team_2_id":"regent"
-  },
-  {
-    "date":"2026-12-09",
-    "team_1":"Wentworth",
-    "team_1_pred_score":72.4,
-    "hfa":"@",
-    "team_2":"Fitchburg State",
-    "team_2_pred_score":78.5,
-    "spread":-6.2,
-    "team_1_win_prob":0.285,
-    "team_2_win_prob":0.715,
-    "team_1_id":"wentworth",
-    "team_2_id":"fitchburg-state"
-  },
-  {
     "date":"2026-12-10",
     "team_1":"Westfield State",
     "team_1_pred_score":71.1,
