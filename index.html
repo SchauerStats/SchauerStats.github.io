@@ -1073,6 +1073,21 @@ function TeamPage({ teamId, nav }) {
     const idx = sorted.findIndex(t => t.team_id === teamId);
     return idx >= 0 ? idx + 1 : null;
   }, [data, teamId]);
+  // WAB rank (higher is better) and SOR rank (lower is better), among teams that have a value
+  const wabRank = useMemo(() => {
+    if (!data) return null;
+    const all = (data[0] || []).filter(t => t.wab != null && isFinite(+t.wab));
+    const sorted = [...all].sort((a,b) => +b.wab - +a.wab);
+    const idx = sorted.findIndex(t => t.team_id === teamId);
+    return idx >= 0 ? idx + 1 : null;
+  }, [data, teamId]);
+  const sorRank = useMemo(() => {
+    if (!data) return null;
+    const all = (data[0] || []).filter(t => t.sor != null && isFinite(+t.sor));
+    const sorted = [...all].sort((a,b) => +a.sor - +b.sor);
+    const idx = sorted.findIndex(t => t.team_id === teamId);
+    return idx >= 0 ? idx + 1 : null;
+  }, [data, teamId]);
 
   if (loading) return <Spin />;
   if (error)   return <ErrMsg m={error} />;
@@ -1149,6 +1164,7 @@ function TeamPage({ teamId, nav }) {
   }
 
   const statItems = [
+    { val: (+team.rating).toFixed(1), lbl: 'Rating' },
     { val: (+team.off).toFixed(1),  lbl: 'Off Rating' },
     { val: (+team.def).toFixed(1),  lbl: 'Def Rating' },
     { val: (+team.pace).toFixed(1), lbl: 'Tempo' },
@@ -1164,11 +1180,12 @@ function TeamPage({ teamId, nav }) {
         <span className="conf-link" onClick={() => nav(`#/conference/${team.conference_id}`)}>{team.conference} &rarr;</span>
         <div className="banner-stats">
           <div className="bstat"><div className="val">{team.record}</div><div className="lbl">Record</div></div>
-          <div className="bstat"><div className="val">{(+team.rating).toFixed(1)}</div><div className="lbl">Rating</div></div>
           <div className="bstat"><div className="val">#{team.rank}</div><div className="lbl">Rating Rank</div></div>
           {offRank != null && <div className="bstat"><div className="val">#{offRank}</div><div className="lbl">Off Rank</div></div>}
           {defRank != null && <div className="bstat"><div className="val">#{defRank}</div><div className="lbl">Def Rank</div></div>}
           {team.resume_rank != null && <div className="bstat"><div className="val">#{team.resume_rank}</div><div className="lbl">Resume Rank</div></div>}
+          {wabRank != null && <div className="bstat"><div className="val">#{wabRank}</div><div className="lbl">WAB Rank</div></div>}
+          {sorRank != null && <div className="bstat"><div className="val">#{sorRank}</div><div className="lbl">SOR Rank</div></div>}
         </div>
       </div>
       <div className="stat-row">
