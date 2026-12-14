@@ -143,11 +143,11 @@
     "team_id":"adrian",
     "full_team":"Adrian",
     "season":2027,
-    "off":101.54,
-    "def":109.08,
-    "rating":-7.54,
-    "pace":71.64,
-    "wab":-4.923
+    "off":101.5,
+    "def":109.11,
+    "rating":-7.61,
+    "pace":71.67,
+    "wab":-4.965
   },
   {
     "team_id":"albertus-magnus",
@@ -294,10 +294,10 @@
     "full_team":"Albertus Magnus",
     "season":2027,
     "off":106.73,
-    "def":97.22,
+    "def":97.23,
     "rating":9.51,
     "pace":75.64,
-    "wab":-0.441
+    "wab":-0.442
   },
   {
     "team_id":"albion",
@@ -443,11 +443,11 @@
     "team_id":"albion",
     "full_team":"Albion",
     "season":2027,
-    "off":104.28,
-    "def":103.25,
-    "rating":1.03,
+    "off":104.3,
+    "def":103.24,
+    "rating":1.06,
     "pace":69.97,
-    "wab":-1.804
+    "wab":-1.797
   },
   {
     "team_id":"albright",
@@ -594,10 +594,10 @@
     "full_team":"Albright",
     "season":2027,
     "off":100.75,
-    "def":108.35,
-    "rating":-7.6,
+    "def":108.34,
+    "rating":-7.59,
     "pace":73.17,
-    "wab":-4.672
+    "wab":-4.67
   },
   {
     "team_id":"alfred",
@@ -873,10 +873,10 @@
     "team_id":"alfred-state",
     "full_team":"Alfred State",
     "season":2027,
-    "off":95.26,
-    "def":106.06,
+    "off":95.33,
+    "def":106.13,
     "rating":-10.8,
-    "pace":71.57,
+    "pace":71.54,
     "wab":-4.078
   },
   {
@@ -1173,11 +1173,11 @@
     "team_id":"alma",
     "full_team":"Alma",
     "season":2027,
-    "off":102.55,
+    "off":102.57,
     "def":106.44,
-    "rating":-3.89,
+    "rating":-3.87,
     "pace":72.18,
-    "wab":-3.499
+    "wab":-3.498
   },
   {
     "team_id":"alvernia",
@@ -1323,11 +1323,11 @@
     "team_id":"alvernia",
     "full_team":"Alvernia",
     "season":2027,
-    "off":107.13,
-    "def":107.16,
-    "rating":-0.03,
-    "pace":72.41,
-    "wab":-3.34
+    "off":107.1,
+    "def":107.12,
+    "rating":-0.02,
+    "pace":72.4,
+    "wab":-3.362
   },
   {
     "team_id":"amherst",
@@ -1475,9 +1475,9 @@
     "season":2027,
     "off":107.42,
     "def":93.64,
-    "rating":13.78,
+    "rating":13.79,
     "pace":66.44,
-    "wab":-0.999
+    "wab":-0.998
   },
   {
     "team_id":"anderson",
@@ -1623,11 +1623,11 @@
     "team_id":"anderson",
     "full_team":"Anderson",
     "season":2027,
-    "off":107.52,
+    "off":107.56,
     "def":98.32,
-    "rating":9.2,
-    "pace":74.68,
-    "wab":-3.157
+    "rating":9.24,
+    "pace":74.67,
+    "wab":-3.134
   },
   {
     "team_id":"anna-maria",
@@ -1913,11 +1913,11 @@
     "team_id":"arcadia",
     "full_team":"Arcadia",
     "season":2027,
-    "off":102.27,
-    "def":96.28,
-    "rating":5.99,
-    "pace":71.41,
-    "wab":-1.611
+    "off":102.28,
+    "def":96.3,
+    "rating":5.98,
+    "pace":71.42,
+    "wab":-1.614
   },
   {
     "team_id":"asbury",
@@ -1973,11 +1973,11 @@
     "team_id":"asbury",
     "full_team":"Asbury",
     "season":2027,
-    "off":99.26,
-    "def":107.14,
-    "rating":-7.87,
+    "off":99.28,
+    "def":107.11,
+    "rating":-7.83,
     "pace":71.96,
-    "wab":-3.459
+    "wab":-3.458
   },
   {
     "team_id":"augsburg",
@@ -2123,11 +2123,11 @@
     "team_id":"augsburg",
     "full_team":"Augsburg",
     "season":2027,
-    "off":112.74,
-    "def":101.21,
-    "rating":11.54,
-    "pace":73.82,
-    "wab":-0.632
+    "off":112.78,
+    "def":101.22,
+    "rating":11.55,
+    "pace":73.83,
+    "wab":-0.63
   },
   {
     "team_id":"augustana",
@@ -2273,11 +2273,11 @@
     "team_id":"augustana",
     "full_team":"Augustana",
     "season":2027,
-    "off":104.95,
-    "def":98.63,
-    "rating":6.32,
-    "pace":70.43,
-    "wab":-2.714
+    "off":104.99,
+    "def":98.62,
+    "rating":6.36,
+    "pace":70.45,
+    "wab":-2.696
   },
   {
     "team_id":"aurora",
@@ -2423,11 +2423,11 @@
     "team_id":"aurora",
     "full_team":"Aurora",
     "season":2027,
-    "off":108.18,
-    "def":105.73,
-    "rating":2.45,
-    "pace":72.05,
-    "wab":-3.825
+    "off":108.17,
+    "def":105.74,
+    "rating":2.43,
+    "pace":72.04,
+    "wab":-3.829
   },
   {
     "team_id":"austin",
@@ -2573,11 +2573,11 @@
     "team_id":"austin",
     "full_team":"Austin",
     "season":2027,
-    "off":94.15,
-    "def":98.07,
-    "rating":-3.93,
-    "pace":72.42,
-    "wab":-2.653
+    "off":94.13,
+    "def":98.14,
+    "rating":-4.01,
+    "pace":72.43,
+    "wab":-2.7
   },
   {
     "team_id":"averett",
@@ -2723,11 +2723,11 @@
     "team_id":"averett",
     "full_team":"Averett",
     "season":2027,
-    "off":98.72,
-    "def":100.14,
-    "rating":-1.43,
+    "off":98.68,
+    "def":100.16,
+    "rating":-1.48,
     "pace":67.03,
-    "wab":-3.846
+    "wab":-3.878
   },
   {
     "team_id":"azusa-pacific",
@@ -2883,11 +2883,11 @@
     "team_id":"babson",
     "full_team":"Babson",
     "season":2027,
-    "off":114.34,
-    "def":97.94,
-    "rating":16.4,
-    "pace":66.97,
-    "wab":-0.208
+    "off":114.28,
+    "def":97.92,
+    "rating":16.35,
+    "pace":66.96,
+    "wab":-0.24
   },
   {
     "team_id":"baldwin-wallace",
@@ -3034,10 +3034,10 @@
     "full_team":"Baldwin Wallace",
     "season":2027,
     "off":114.92,
-    "def":103.74,
-    "rating":11.17,
+    "def":103.73,
+    "rating":11.19,
     "pace":68.32,
-    "wab":-1.523
+    "wab":-1.52
   },
   {
     "team_id":"bard",
@@ -3186,7 +3186,7 @@
     "off":93.57,
     "def":115.06,
     "rating":-21.49,
-    "pace":69.95,
+    "pace":69.94,
     "wab":-6.921
   },
   {
@@ -3333,11 +3333,11 @@
     "team_id":"baruch",
     "full_team":"Baruch",
     "season":2027,
-    "off":94.85,
-    "def":105.54,
-    "rating":-10.69,
-    "pace":70.23,
-    "wab":-6.295
+    "off":94.88,
+    "def":105.52,
+    "rating":-10.64,
+    "pace":70.25,
+    "wab":-6.281
   },
   {
     "team_id":"bates",
@@ -3483,11 +3483,11 @@
     "team_id":"bates",
     "full_team":"Bates",
     "season":2027,
-    "off":105.18,
-    "def":100.28,
-    "rating":4.9,
-    "pace":73.29,
-    "wab":-2.898
+    "off":105.19,
+    "def":100.31,
+    "rating":4.88,
+    "pace":73.3,
+    "wab":-2.901
   },
   {
     "team_id":"batten",
@@ -3633,11 +3633,11 @@
     "team_id":"batten",
     "full_team":"Batten",
     "season":2027,
-    "off":111.22,
-    "def":97.21,
-    "rating":14.01,
-    "pace":67.48,
-    "wab":-1.02
+    "off":111.17,
+    "def":97.7,
+    "rating":13.47,
+    "pace":67.17,
+    "wab":-1.6
   },
   {
     "team_id":"becker",
@@ -3833,11 +3833,11 @@
     "team_id":"belhaven",
     "full_team":"Belhaven",
     "season":2027,
-    "off":104.58,
-    "def":95.57,
-    "rating":9.02,
+    "off":104.57,
+    "def":95.58,
+    "rating":8.99,
     "pace":83.9,
-    "wab":0.004
+    "wab":0.001
   },
   {
     "team_id":"beloit",
@@ -3983,11 +3983,11 @@
     "team_id":"beloit",
     "full_team":"Beloit",
     "season":2027,
-    "off":94.57,
-    "def":105.01,
-    "rating":-10.45,
+    "off":94.56,
+    "def":105.03,
+    "rating":-10.47,
     "pace":68.79,
-    "wab":-6.904
+    "wab":-6.908
   },
   {
     "team_id":"benedictine",
@@ -4133,11 +4133,11 @@
     "team_id":"benedictine",
     "full_team":"Benedictine",
     "season":2027,
-    "off":108.64,
-    "def":103.1,
-    "rating":5.55,
-    "pace":69.52,
-    "wab":-0.182
+    "off":108.63,
+    "def":103.13,
+    "rating":5.51,
+    "pace":69.57,
+    "wab":-0.223
   },
   {
     "team_id":"berea",
@@ -4223,11 +4223,11 @@
     "team_id":"berea",
     "full_team":"Berea",
     "season":2027,
-    "off":102.78,
+    "off":102.87,
     "def":107.12,
-    "rating":-4.33,
-    "pace":71.26,
-    "wab":-4.552
+    "rating":-4.25,
+    "pace":71.27,
+    "wab":-4.506
   },
   {
     "team_id":"berry",
@@ -4373,11 +4373,11 @@
     "team_id":"berry",
     "full_team":"Berry",
     "season":2027,
-    "off":104.99,
-    "def":100.88,
-    "rating":4.11,
-    "pace":68.81,
-    "wab":-1.911
+    "off":105.1,
+    "def":100.91,
+    "rating":4.19,
+    "pace":68.82,
+    "wab":-1.865
   },
   {
     "team_id":"bethany",
@@ -4524,10 +4524,10 @@
     "full_team":"Bethany",
     "season":2027,
     "off":105.05,
-    "def":103.58,
-    "rating":1.47,
+    "def":103.57,
+    "rating":1.48,
     "pace":74.78,
-    "wab":-1.01
+    "wab":-1.007
   },
   {
     "team_id":"bethany-lutheran",
@@ -4673,11 +4673,11 @@
     "team_id":"bethany-lutheran",
     "full_team":"Bethany Lutheran",
     "season":2027,
-    "off":103.09,
+    "off":103.08,
     "def":103.59,
-    "rating":-0.49,
+    "rating":-0.51,
     "pace":76.28,
-    "wab":-5.531
+    "wab":-5.532
   },
   {
     "team_id":"bethel",
@@ -4824,10 +4824,10 @@
     "full_team":"Bethel",
     "season":2027,
     "off":105.21,
-    "def":108.72,
-    "rating":-3.51,
-    "pace":68.87,
-    "wab":-5.064
+    "def":108.79,
+    "rating":-3.58,
+    "pace":68.88,
+    "wab":-5.071
   },
   {
     "team_id":"birmingham-so",
@@ -5093,11 +5093,11 @@
     "team_id":"blackburn",
     "full_team":"Blackburn",
     "season":2027,
-    "off":104.47,
-    "def":114.66,
-    "rating":-10.19,
-    "pace":72.69,
-    "wab":-3.827
+    "off":104.31,
+    "def":114.69,
+    "rating":-10.38,
+    "pace":72.68,
+    "wab":-3.931
   },
   {
     "team_id":"bluffton",
@@ -5243,11 +5243,11 @@
     "team_id":"bluffton",
     "full_team":"Bluffton",
     "season":2027,
-    "off":102.41,
-    "def":110.21,
-    "rating":-7.8,
+    "off":102.43,
+    "def":110.2,
+    "rating":-7.77,
     "pace":74.91,
-    "wab":-3.519
+    "wab":-3.516
   },
   {
     "team_id":"bob-jones",
@@ -5413,11 +5413,11 @@
     "team_id":"bowdoin",
     "full_team":"Bowdoin",
     "season":2027,
-    "off":105.0,
-    "def":97.83,
-    "rating":7.18,
-    "pace":72.64,
-    "wab":-1.278
+    "off":104.93,
+    "def":97.81,
+    "rating":7.12,
+    "pace":72.63,
+    "wab":-1.315
   },
   {
     "team_id":"brandeis",
@@ -5563,11 +5563,11 @@
     "team_id":"brandeis",
     "full_team":"Brandeis",
     "season":2027,
-    "off":109.15,
-    "def":98.72,
-    "rating":10.43,
-    "pace":67.98,
-    "wab":-1.349
+    "off":109.47,
+    "def":100.41,
+    "rating":9.06,
+    "pace":68.08,
+    "wab":-1.98
   },
   {
     "team_id":"brevard",
@@ -5653,11 +5653,11 @@
     "team_id":"brevard",
     "full_team":"Brevard",
     "season":2027,
-    "off":98.96,
-    "def":109.07,
-    "rating":-10.11,
+    "off":98.98,
+    "def":109.1,
+    "rating":-10.12,
     "pace":68.43,
-    "wab":-1.63
+    "wab":-1.632
   },
   {
     "team_id":"bridgewater-state",
@@ -5803,11 +5803,11 @@
     "team_id":"bridgewater-state",
     "full_team":"Bridgewater State",
     "season":2027,
-    "off":100.72,
-    "def":106.79,
-    "rating":-6.07,
-    "pace":79.78,
-    "wab":-2.93
+    "off":100.63,
+    "def":106.8,
+    "rating":-6.16,
+    "pace":79.77,
+    "wab":-2.975
   },
   {
     "team_id":"bridgewater-va",
@@ -5953,11 +5953,11 @@
     "team_id":"bridgewater-va",
     "full_team":"Bridgewater (Va.)",
     "season":2027,
-    "off":105.86,
-    "def":97.58,
-    "rating":8.28,
-    "pace":67.58,
-    "wab":0.693
+    "off":105.81,
+    "def":97.6,
+    "rating":8.2,
+    "pace":67.57,
+    "wab":0.657
   },
   {
     "team_id":"brockport",
@@ -6103,11 +6103,11 @@
     "team_id":"brockport",
     "full_team":"Brockport",
     "season":2027,
-    "off":100.1,
-    "def":97.94,
+    "off":100.09,
+    "def":97.93,
     "rating":2.16,
     "pace":73.73,
-    "wab":-0.455
+    "wab":-0.454
   },
   {
     "team_id":"brooklyn",
@@ -6254,9 +6254,9 @@
     "full_team":"Brooklyn",
     "season":2027,
     "off":88.18,
-    "def":102.59,
+    "def":102.58,
     "rating":-14.4,
-    "pace":70.88,
+    "pace":70.87,
     "wab":-4.151
   },
   {
@@ -6513,11 +6513,11 @@
     "team_id":"buena-vista",
     "full_team":"Buena Vista",
     "season":2027,
-    "off":105.36,
-    "def":106.98,
-    "rating":-1.62,
-    "pace":70.86,
-    "wab":-2.924
+    "off":104.93,
+    "def":105.94,
+    "rating":-1.02,
+    "pace":70.65,
+    "wab":-2.899
   },
   {
     "team_id":"buffalo-state",
@@ -6665,9 +6665,9 @@
     "season":2027,
     "off":92.07,
     "def":106.61,
-    "rating":-14.54,
-    "pace":68.21,
-    "wab":-5.904
+    "rating":-14.55,
+    "pace":68.2,
+    "wab":-5.903
   },
   {
     "team_id":"cabrini",
@@ -6933,11 +6933,11 @@
     "team_id":"cairn",
     "full_team":"Cairn",
     "season":2027,
-    "off":89.05,
-    "def":120.88,
+    "off":89.06,
+    "def":120.89,
     "rating":-31.83,
-    "pace":75.86,
-    "wab":-8.578
+    "pace":75.85,
+    "wab":-8.576
   },
   {
     "team_id":"cal-lutheran",
@@ -7084,10 +7084,10 @@
     "full_team":"Cal Lutheran",
     "season":2027,
     "off":101.52,
-    "def":97.76,
+    "def":97.77,
     "rating":3.76,
     "pace":73.05,
-    "wab":-3.22
+    "wab":-3.221
   },
   {
     "team_id":"caltech",
@@ -7384,10 +7384,10 @@
     "full_team":"Calvin",
     "season":2027,
     "off":105.94,
-    "def":94.72,
-    "rating":11.22,
-    "pace":69.84,
-    "wab":-1.181
+    "def":94.71,
+    "rating":11.23,
+    "pace":69.83,
+    "wab":-1.182
   },
   {
     "team_id":"capital",
@@ -7533,11 +7533,11 @@
     "team_id":"capital",
     "full_team":"Capital",
     "season":2027,
-    "off":111.72,
-    "def":104.14,
-    "rating":7.58,
+    "off":111.74,
+    "def":104.02,
+    "rating":7.72,
     "pace":70.49,
-    "wab":-0.887
+    "wab":-0.863
   },
   {
     "team_id":"carleton",
@@ -7683,11 +7683,11 @@
     "team_id":"carleton",
     "full_team":"Carleton",
     "season":2027,
-    "off":102.6,
+    "off":102.59,
     "def":95.45,
-    "rating":7.15,
+    "rating":7.14,
     "pace":71.03,
-    "wab":-2.258
+    "wab":-2.259
   },
   {
     "team_id":"carlow",
@@ -7724,10 +7724,10 @@
     "full_team":"Carlow",
     "season":2027,
     "off":89.68,
-    "def":115.24,
-    "rating":-25.56,
+    "def":115.23,
+    "rating":-25.55,
     "pace":72.76,
-    "wab":-5.82
+    "wab":-5.819
   },
   {
     "team_id":"carnegie-mellon",
@@ -7873,11 +7873,11 @@
     "team_id":"carnegie-mellon",
     "full_team":"Carnegie Mellon",
     "season":2027,
-    "off":106.87,
+    "off":106.88,
     "def":91.16,
-    "rating":15.7,
+    "rating":15.72,
     "pace":70.84,
-    "wab":-0.936
+    "wab":-0.933
   },
   {
     "team_id":"carroll",
@@ -8023,11 +8023,11 @@
     "team_id":"carroll",
     "full_team":"Carroll",
     "season":2027,
-    "off":101.38,
-    "def":100.45,
-    "rating":0.93,
-    "pace":70.83,
-    "wab":-4.06
+    "off":101.26,
+    "def":100.47,
+    "rating":0.79,
+    "pace":70.82,
+    "wab":-4.158
   },
   {
     "team_id":"carthage",
@@ -8175,9 +8175,9 @@
     "season":2027,
     "off":117.77,
     "def":93.28,
-    "rating":24.5,
+    "rating":24.49,
     "pace":70.3,
-    "wab":2.004
+    "wab":2.003
   },
   {
     "team_id":"case-western-reserve",
@@ -8323,11 +8323,11 @@
     "team_id":"case-western-reserve",
     "full_team":"Case Western Reserve",
     "season":2027,
-    "off":111.1,
-    "def":97.8,
-    "rating":13.31,
+    "off":111.13,
+    "def":97.66,
+    "rating":13.46,
     "pace":70.46,
-    "wab":-0.533
+    "wab":-0.495
   },
   {
     "team_id":"castleton",
@@ -8473,11 +8473,11 @@
     "team_id":"castleton",
     "full_team":"Castleton",
     "season":2027,
-    "off":100.97,
-    "def":114.95,
-    "rating":-13.99,
-    "pace":76.71,
-    "wab":-4.32
+    "off":100.95,
+    "def":114.89,
+    "rating":-13.94,
+    "pace":76.7,
+    "wab":-4.28
   },
   {
     "team_id":"catholic",
@@ -8623,11 +8623,11 @@
     "team_id":"catholic",
     "full_team":"Catholic",
     "season":2027,
-    "off":112.19,
-    "def":94.28,
-    "rating":17.91,
-    "pace":64.78,
-    "wab":1.073
+    "off":112.21,
+    "def":94.29,
+    "rating":17.92,
+    "pace":64.77,
+    "wab":1.072
   },
   {
     "team_id":"cazenovia",
@@ -8883,11 +8883,11 @@
     "team_id":"ccny",
     "full_team":"CCNY",
     "season":2027,
-    "off":89.78,
-    "def":101.66,
-    "rating":-11.88,
-    "pace":73.54,
-    "wab":-2.167
+    "off":89.76,
+    "def":101.68,
+    "rating":-11.92,
+    "pace":73.56,
+    "wab":-2.175
   },
   {
     "team_id":"centenary-la",
@@ -9033,11 +9033,11 @@
     "team_id":"centenary-la",
     "full_team":"Centenary (La.)",
     "season":2027,
-    "off":97.05,
-    "def":93.48,
-    "rating":3.57,
+    "off":97.04,
+    "def":93.52,
+    "rating":3.52,
     "pace":68.76,
-    "wab":-2.853
+    "wab":-2.863
   },
   {
     "team_id":"centenary-n-j",
@@ -9183,11 +9183,11 @@
     "team_id":"centenary-n-j",
     "full_team":"Centenary (N.J.)",
     "season":2027,
-    "off":92.8,
-    "def":106.53,
-    "rating":-13.73,
-    "pace":73.07,
-    "wab":-4.943
+    "off":92.78,
+    "def":106.52,
+    "rating":-13.74,
+    "pace":73.08,
+    "wab":-4.951
   },
   {
     "team_id":"central",
@@ -9333,11 +9333,11 @@
     "team_id":"central",
     "full_team":"Central",
     "season":2027,
-    "off":108.76,
+    "off":108.75,
     "def":100.85,
-    "rating":7.91,
+    "rating":7.9,
     "pace":72.55,
-    "wab":-1.498
+    "wab":-1.5
   },
   {
     "team_id":"centre",
@@ -9483,11 +9483,11 @@
     "team_id":"centre",
     "full_team":"Centre",
     "season":2027,
-    "off":109.59,
-    "def":101.48,
-    "rating":8.11,
-    "pace":70.69,
-    "wab":-2.27
+    "off":109.17,
+    "def":99.38,
+    "rating":9.79,
+    "pace":70.59,
+    "wab":-1.81
   },
   {
     "team_id":"chapman",
@@ -9634,10 +9634,10 @@
     "full_team":"Chapman",
     "season":2027,
     "off":113.28,
-    "def":98.35,
+    "def":98.36,
     "rating":14.92,
     "pace":66.96,
-    "wab":-0.511
+    "wab":-0.512
   },
   {
     "team_id":"chatham",
@@ -9743,11 +9743,11 @@
     "team_id":"chatham",
     "full_team":"Chatham",
     "season":2027,
-    "off":103.94,
-    "def":109.17,
-    "rating":-5.23,
+    "off":103.97,
+    "def":109.15,
+    "rating":-5.19,
     "pace":71.46,
-    "wab":-4.519
+    "wab":-4.512
   },
   {
     "team_id":"chicago",
@@ -9894,10 +9894,10 @@
     "full_team":"Chicago",
     "season":2027,
     "off":116.24,
-    "def":99.27,
-    "rating":16.97,
+    "def":99.28,
+    "rating":16.96,
     "pace":66.39,
-    "wab":-1.639
+    "wab":-1.642
   },
   {
     "team_id":"christopher-newport",
@@ -10043,11 +10043,11 @@
     "team_id":"christopher-newport",
     "full_team":"Christopher Newport",
     "season":2027,
-    "off":110.67,
-    "def":84.71,
-    "rating":25.95,
-    "pace":70.33,
-    "wab":0.705
+    "off":110.66,
+    "def":84.68,
+    "rating":25.97,
+    "pace":70.34,
+    "wab":0.711
   },
   {
     "team_id":"claremont-mudd-scripps",
@@ -10193,7 +10193,7 @@
     "team_id":"claremont-mudd-scripps",
     "full_team":"Claremont-Mudd-Scripps",
     "season":2027,
-    "off":114.84,
+    "off":114.85,
     "def":86.6,
     "rating":28.24,
     "pace":69.87,
@@ -10343,11 +10343,11 @@
     "team_id":"clark",
     "full_team":"Clark",
     "season":2027,
-    "off":96.38,
-    "def":103.74,
-    "rating":-7.35,
-    "pace":67.66,
-    "wab":-4.802
+    "off":96.29,
+    "def":103.69,
+    "rating":-7.39,
+    "pace":67.65,
+    "wab":-4.824
   },
   {
     "team_id":"clarks-summit",
@@ -10613,11 +10613,11 @@
     "team_id":"clarkson",
     "full_team":"Clarkson",
     "season":2027,
-    "off":111.58,
+    "off":111.57,
     "def":107.37,
-    "rating":4.21,
-    "pace":69.81,
-    "wab":-1.896
+    "rating":4.2,
+    "pace":69.82,
+    "wab":-1.899
   },
   {
     "team_id":"coast-guard",
@@ -10764,10 +10764,10 @@
     "full_team":"Coast Guard",
     "season":2027,
     "off":98.11,
-    "def":112.4,
-    "rating":-14.29,
+    "def":112.39,
+    "rating":-14.28,
     "pace":73.08,
-    "wab":-5.858
+    "wab":-5.857
   },
   {
     "team_id":"coe",
@@ -10913,11 +10913,11 @@
     "team_id":"coe",
     "full_team":"Coe",
     "season":2027,
-    "off":105.56,
+    "off":105.55,
     "def":96.98,
     "rating":8.58,
     "pace":71.0,
-    "wab":-1.546
+    "wab":-1.545
   },
   {
     "team_id":"colby",
@@ -11063,11 +11063,11 @@
     "team_id":"colby",
     "full_team":"Colby",
     "season":2027,
-    "off":108.95,
-    "def":104.01,
-    "rating":4.94,
-    "pace":72.18,
-    "wab":-2.261
+    "off":108.94,
+    "def":104.09,
+    "rating":4.86,
+    "pace":72.19,
+    "wab":-2.302
   },
   {
     "team_id":"colby-sawyer",
@@ -11217,7 +11217,7 @@
     "def":114.55,
     "rating":-17.5,
     "pace":72.29,
-    "wab":-6.53
+    "wab":-6.531
   },
   {
     "team_id":"colorado-college",
@@ -11363,9 +11363,9 @@
     "team_id":"colorado-college",
     "full_team":"Colorado College",
     "season":2027,
-    "off":98.34,
+    "off":98.33,
     "def":101.06,
-    "rating":-2.71,
+    "rating":-2.73,
     "pace":74.73,
     "wab":-3.062
   },
@@ -11513,11 +11513,11 @@
     "team_id":"concordia-chicago",
     "full_team":"Concordia-Chicago",
     "season":2027,
-    "off":97.72,
-    "def":104.78,
-    "rating":-7.06,
+    "off":97.63,
+    "def":104.81,
+    "rating":-7.18,
     "pace":75.98,
-    "wab":-3.83
+    "wab":-3.933
   },
   {
     "team_id":"concordia-moorhead",
@@ -11663,11 +11663,11 @@
     "team_id":"concordia-moorhead",
     "full_team":"Concordia-Moorhead",
     "season":2027,
-    "off":106.28,
+    "off":106.27,
     "def":101.8,
-    "rating":4.48,
+    "rating":4.47,
     "pace":69.76,
-    "wab":-0.626
+    "wab":-0.627
   },
   {
     "team_id":"concordia-texas",
@@ -11813,11 +11813,11 @@
     "team_id":"concordia-texas",
     "full_team":"Concordia (Texas)",
     "season":2027,
-    "off":110.1,
-    "def":97.71,
+    "off":110.11,
+    "def":97.72,
     "rating":12.39,
     "pace":83.41,
-    "wab":-0.016
+    "wab":-0.017
   },
   {
     "team_id":"concordia-wis",
@@ -11964,10 +11964,10 @@
     "full_team":"Concordia (Wis.)",
     "season":2027,
     "off":100.69,
-    "def":104.85,
-    "rating":-4.17,
-    "pace":73.5,
-    "wab":-2.918
+    "def":104.83,
+    "rating":-4.14,
+    "pace":73.51,
+    "wab":-2.901
   },
   {
     "team_id":"connecticut-college",
@@ -12113,11 +12113,11 @@
     "team_id":"connecticut-college",
     "full_team":"Connecticut College",
     "season":2027,
-    "off":111.61,
+    "off":111.6,
     "def":97.49,
     "rating":14.11,
     "pace":69.26,
-    "wab":-0.399
+    "wab":-0.4
   },
   {
     "team_id":"cornell",
@@ -12263,11 +12263,11 @@
     "team_id":"cornell",
     "full_team":"Cornell",
     "season":2027,
-    "off":107.85,
-    "def":110.66,
-    "rating":-2.81,
-    "pace":71.79,
-    "wab":-4.25
+    "off":107.81,
+    "def":110.7,
+    "rating":-2.9,
+    "pace":71.82,
+    "wab":-4.303
   },
   {
     "team_id":"cortland",
@@ -12413,11 +12413,11 @@
     "team_id":"cortland",
     "full_team":"Cortland",
     "season":2027,
-    "off":103.59,
+    "off":103.6,
     "def":99.91,
-    "rating":3.68,
+    "rating":3.69,
     "pace":67.38,
-    "wab":-2.401
+    "wab":-2.397
   },
   {
     "team_id":"covenant",
@@ -12563,11 +12563,11 @@
     "team_id":"covenant",
     "full_team":"Covenant",
     "season":2027,
-    "off":101.87,
+    "off":101.8,
     "def":108.38,
-    "rating":-6.51,
-    "pace":80.67,
-    "wab":-4.656
+    "rating":-6.58,
+    "pace":80.68,
+    "wab":-4.692
   },
   {
     "team_id":"crown",
@@ -12713,11 +12713,11 @@
     "team_id":"crown",
     "full_team":"Crown",
     "season":2027,
-    "off":96.29,
-    "def":104.62,
-    "rating":-8.33,
-    "pace":71.79,
-    "wab":-3.217
+    "off":96.3,
+    "def":104.66,
+    "rating":-8.36,
+    "pace":71.8,
+    "wab":-3.223
   },
   {
     "team_id":"curry",
@@ -12863,11 +12863,11 @@
     "team_id":"curry",
     "full_team":"Curry",
     "season":2027,
-    "off":93.63,
-    "def":114.22,
-    "rating":-20.59,
+    "off":93.6,
+    "def":114.25,
+    "rating":-20.65,
     "pace":74.87,
-    "wab":-6.514
+    "wab":-6.526
   },
   {
     "team_id":"d-youville",
@@ -13113,11 +13113,11 @@
     "team_id":"dean",
     "full_team":"Dean",
     "season":2027,
-    "off":100.99,
-    "def":104.21,
-    "rating":-3.23,
+    "off":101.0,
+    "def":104.18,
+    "rating":-3.17,
     "pace":74.26,
-    "wab":-1.448
+    "wab":-1.442
   },
   {
     "team_id":"defiance",
@@ -13383,11 +13383,11 @@
     "team_id":"delaware-valley",
     "full_team":"Delaware Valley",
     "season":2027,
-    "off":101.6,
-    "def":99.57,
-    "rating":2.03,
-    "pace":72.54,
-    "wab":-2.702
+    "off":101.51,
+    "def":99.56,
+    "rating":1.95,
+    "pace":72.56,
+    "wab":-2.709
   },
   {
     "team_id":"denison",
@@ -13533,11 +13533,11 @@
     "team_id":"denison",
     "full_team":"Denison",
     "season":2027,
-    "off":115.33,
-    "def":96.23,
-    "rating":19.1,
+    "off":115.34,
+    "def":96.22,
+    "rating":19.12,
     "pace":68.05,
-    "wab":-0.376
+    "wab":-0.372
   },
   {
     "team_id":"depauw",
@@ -13684,10 +13684,10 @@
     "full_team":"DePauw",
     "season":2027,
     "off":112.17,
-    "def":99.89,
-    "rating":12.28,
+    "def":99.88,
+    "rating":12.29,
     "pace":69.24,
-    "wab":0.122
+    "wab":0.124
   },
   {
     "team_id":"desales",
@@ -13833,11 +13833,11 @@
     "team_id":"desales",
     "full_team":"DeSales",
     "season":2027,
-    "off":99.37,
-    "def":103.4,
-    "rating":-4.03,
-    "pace":65.29,
-    "wab":-3.584
+    "off":99.35,
+    "def":103.5,
+    "rating":-4.15,
+    "pace":65.26,
+    "wab":-3.599
   },
   {
     "team_id":"dickinson",
@@ -13983,11 +13983,11 @@
     "team_id":"dickinson",
     "full_team":"Dickinson",
     "season":2027,
-    "off":102.57,
-    "def":99.74,
-    "rating":2.83,
-    "pace":70.17,
-    "wab":-2.415
+    "off":102.49,
+    "def":99.72,
+    "rating":2.77,
+    "pace":70.18,
+    "wab":-2.418
   },
   {
     "team_id":"dominican",
@@ -14133,11 +14133,11 @@
     "team_id":"dominican",
     "full_team":"Dominican",
     "season":2027,
-    "off":92.88,
-    "def":111.01,
-    "rating":-18.13,
-    "pace":71.71,
-    "wab":-6.32
+    "off":92.89,
+    "def":110.9,
+    "rating":-18.01,
+    "pace":71.7,
+    "wab":-6.303
   },
   {
     "team_id":"drew",
@@ -14283,11 +14283,11 @@
     "team_id":"drew",
     "full_team":"Drew",
     "season":2027,
-    "off":105.79,
-    "def":100.92,
-    "rating":4.87,
-    "pace":76.26,
-    "wab":-3.195
+    "off":105.84,
+    "def":100.82,
+    "rating":5.02,
+    "pace":76.25,
+    "wab":-3.139
   },
   {
     "team_id":"dubuque",
@@ -14433,11 +14433,11 @@
     "team_id":"dubuque",
     "full_team":"Dubuque",
     "season":2027,
-    "off":107.33,
-    "def":96.3,
-    "rating":11.04,
-    "pace":72.19,
-    "wab":-2.406
+    "off":106.48,
+    "def":97.26,
+    "rating":9.22,
+    "pace":71.58,
+    "wab":-2.63
   },
   {
     "team_id":"earlham",
@@ -14583,11 +14583,11 @@
     "team_id":"earlham",
     "full_team":"Earlham",
     "season":2027,
-    "off":92.91,
-    "def":113.27,
-    "rating":-20.36,
-    "pace":69.09,
-    "wab":-6.573
+    "off":92.94,
+    "def":113.1,
+    "rating":-20.16,
+    "pace":69.08,
+    "wab":-6.549
   },
   {
     "team_id":"east-texas-baptist",
@@ -14733,11 +14733,11 @@
     "team_id":"east-texas-baptist",
     "full_team":"East Texas Baptist",
     "season":2027,
-    "off":101.84,
-    "def":104.05,
-    "rating":-2.21,
-    "pace":68.5,
-    "wab":-3.812
+    "off":101.8,
+    "def":104.04,
+    "rating":-2.24,
+    "pace":68.51,
+    "wab":-3.815
   },
   {
     "team_id":"eastern",
@@ -14883,11 +14883,11 @@
     "team_id":"eastern",
     "full_team":"Eastern",
     "season":2027,
-    "off":101.55,
-    "def":100.94,
-    "rating":0.61,
+    "off":101.59,
+    "def":100.96,
+    "rating":0.63,
     "pace":73.01,
-    "wab":-2.649
+    "wab":-2.647
   },
   {
     "team_id":"eastern-connecticut",
@@ -15033,11 +15033,11 @@
     "team_id":"eastern-connecticut",
     "full_team":"Eastern Connecticut",
     "season":2027,
-    "off":103.27,
-    "def":97.95,
-    "rating":5.33,
+    "off":103.33,
+    "def":97.91,
+    "rating":5.42,
     "pace":68.86,
-    "wab":-2.304
+    "wab":-2.264
   },
   {
     "team_id":"eastern-mennonite",
@@ -15183,11 +15183,11 @@
     "team_id":"eastern-mennonite",
     "full_team":"Eastern Mennonite",
     "season":2027,
-    "off":104.82,
-    "def":101.38,
-    "rating":3.44,
-    "pace":70.21,
-    "wab":-1.519
+    "off":104.83,
+    "def":101.35,
+    "rating":3.48,
+    "pace":70.22,
+    "wab":-1.524
   },
   {
     "team_id":"eastern-nazarene",
@@ -15453,11 +15453,11 @@
     "team_id":"edgewood",
     "full_team":"Edgewood",
     "season":2027,
-    "off":100.89,
-    "def":103.93,
-    "rating":-3.04,
-    "pace":71.35,
-    "wab":-2.809
+    "off":100.88,
+    "def":103.9,
+    "rating":-3.02,
+    "pace":71.42,
+    "wab":-2.776
   },
   {
     "team_id":"elizabethtown",
@@ -15603,11 +15603,11 @@
     "team_id":"elizabethtown",
     "full_team":"Elizabethtown",
     "season":2027,
-    "off":105.08,
-    "def":106.89,
-    "rating":-1.82,
-    "pace":72.46,
-    "wab":-1.501
+    "off":105.42,
+    "def":105.24,
+    "rating":0.18,
+    "pace":72.88,
+    "wab":-1.382
   },
   {
     "team_id":"elmhurst",
@@ -15755,9 +15755,9 @@
     "season":2027,
     "off":110.33,
     "def":89.52,
-    "rating":20.81,
-    "pace":70.03,
-    "wab":0.531
+    "rating":20.8,
+    "pace":70.02,
+    "wab":0.529
   },
   {
     "team_id":"elmira",
@@ -15905,9 +15905,9 @@
     "season":2027,
     "off":92.99,
     "def":113.95,
-    "rating":-20.96,
+    "rating":-20.97,
     "pace":75.11,
-    "wab":-5.396
+    "wab":-5.397
   },
   {
     "team_id":"elms",
@@ -16053,11 +16053,11 @@
     "team_id":"elms",
     "full_team":"Elms",
     "season":2027,
-    "off":93.49,
+    "off":93.48,
     "def":108.58,
-    "rating":-15.09,
+    "rating":-15.1,
     "pace":72.01,
-    "wab":-3.705
+    "wab":-3.706
   },
   {
     "team_id":"emerson",
@@ -16203,11 +16203,11 @@
     "team_id":"emerson",
     "full_team":"Emerson",
     "season":2027,
-    "off":107.52,
-    "def":102.3,
-    "rating":5.22,
-    "pace":71.89,
-    "wab":0.14
+    "off":107.53,
+    "def":102.31,
+    "rating":5.21,
+    "pace":71.9,
+    "wab":0.138
   },
   {
     "team_id":"emmanuel",
@@ -16353,11 +16353,11 @@
     "team_id":"emmanuel",
     "full_team":"Emmanuel",
     "season":2027,
-    "off":107.42,
-    "def":104.05,
-    "rating":3.37,
+    "off":107.32,
+    "def":104.09,
+    "rating":3.24,
     "pace":73.73,
-    "wab":-2.218
+    "wab":-2.296
   },
   {
     "team_id":"emory",
@@ -16503,11 +16503,11 @@
     "team_id":"emory",
     "full_team":"Emory",
     "season":2027,
-    "off":114.74,
-    "def":94.26,
-    "rating":20.48,
-    "pace":76.6,
-    "wab":0.202
+    "off":114.71,
+    "def":94.32,
+    "rating":20.39,
+    "pace":76.61,
+    "wab":0.161
   },
   {
     "team_id":"emory-henry",
@@ -16744,10 +16744,10 @@
     "full_team":"Endicott",
     "season":2027,
     "off":111.45,
-    "def":99.47,
-    "rating":11.97,
+    "def":99.49,
+    "rating":11.95,
     "pace":70.57,
-    "wab":0.992
+    "wab":0.989
   },
   {
     "team_id":"eureka",
@@ -16894,10 +16894,10 @@
     "full_team":"Eureka",
     "season":2027,
     "off":85.26,
-    "def":113.65,
-    "rating":-28.4,
+    "def":113.75,
+    "rating":-28.49,
     "pace":74.47,
-    "wab":-7.108
+    "wab":-7.157
   },
   {
     "team_id":"farmingdale-state",
@@ -17043,11 +17043,11 @@
     "team_id":"farmingdale-state",
     "full_team":"Farmingdale State",
     "season":2027,
-    "off":109.93,
-    "def":104.56,
-    "rating":5.38,
+    "off":109.96,
+    "def":104.52,
+    "rating":5.44,
     "pace":70.71,
-    "wab":-0.402
+    "wab":-0.392
   },
   {
     "team_id":"fdu-florham",
@@ -17194,10 +17194,10 @@
     "full_team":"FDU-Florham",
     "season":2027,
     "off":97.16,
-    "def":104.4,
-    "rating":-7.23,
+    "def":104.39,
+    "rating":-7.22,
     "pace":72.36,
-    "wab":-5.706
+    "wab":-5.704
   },
   {
     "team_id":"ferrum",
@@ -17583,11 +17583,11 @@
     "team_id":"fitchburg-state",
     "full_team":"Fitchburg State",
     "season":2027,
-    "off":99.59,
-    "def":105.54,
-    "rating":-5.96,
-    "pace":73.42,
-    "wab":-3.693
+    "off":100.64,
+    "def":104.94,
+    "rating":-4.3,
+    "pace":73.4,
+    "wab":-3.616
   },
   {
     "team_id":"fontbonne",
@@ -17863,11 +17863,11 @@
     "team_id":"framingham-state",
     "full_team":"Framingham State",
     "season":2027,
-    "off":93.91,
-    "def":107.99,
+    "off":93.9,
+    "def":107.98,
     "rating":-14.08,
     "pace":69.5,
-    "wab":-5.019
+    "wab":-5.017
   },
   {
     "team_id":"franciscan-ohio",
@@ -18014,10 +18014,10 @@
     "full_team":"Franciscan (Ohio)",
     "season":2027,
     "off":105.72,
-    "def":100.51,
-    "rating":5.21,
+    "def":100.5,
+    "rating":5.22,
     "pace":71.05,
-    "wab":-2.537
+    "wab":-2.535
   },
   {
     "team_id":"franklin",
@@ -18167,7 +18167,7 @@
     "def":93.76,
     "rating":13.02,
     "pace":73.9,
-    "wab":0.48
+    "wab":0.479
   },
   {
     "team_id":"franklin-and-marshall",
@@ -18313,11 +18313,11 @@
     "team_id":"franklin-and-marshall",
     "full_team":"Franklin and Marshall",
     "season":2027,
-    "off":103.79,
-    "def":95.0,
-    "rating":8.78,
-    "pace":67.32,
-    "wab":-3.036
+    "off":103.85,
+    "def":94.98,
+    "rating":8.87,
+    "pace":67.3,
+    "wab":-3.018
   },
   {
     "team_id":"fredonia",
@@ -18464,7 +18464,7 @@
     "full_team":"Fredonia",
     "season":2027,
     "off":90.15,
-    "def":113.2,
+    "def":113.21,
     "rating":-23.06,
     "pace":72.49,
     "wab":-6.657
@@ -18694,10 +18694,10 @@
     "full_team":"Gallaudet",
     "season":2027,
     "off":88.71,
-    "def":114.59,
-    "rating":-25.88,
+    "def":114.57,
+    "rating":-25.87,
     "pace":73.53,
-    "wab":-6.701
+    "wab":-6.707
   },
   {
     "team_id":"geneva",
@@ -18843,11 +18843,11 @@
     "team_id":"geneva",
     "full_team":"Geneva",
     "season":2027,
-    "off":98.55,
-    "def":109.83,
-    "rating":-11.27,
-    "pace":73.64,
-    "wab":-2.014
+    "off":98.53,
+    "def":109.81,
+    "rating":-11.28,
+    "pace":73.65,
+    "wab":-2.023
   },
   {
     "team_id":"george-fox",
@@ -18995,9 +18995,9 @@
     "season":2027,
     "off":104.32,
     "def":106.77,
-    "rating":-2.46,
+    "rating":-2.45,
     "pace":76.93,
-    "wab":-1.955
+    "wab":-1.954
   },
   {
     "team_id":"gettysburg",
@@ -19143,11 +19143,11 @@
     "team_id":"gettysburg",
     "full_team":"Gettysburg",
     "season":2027,
-    "off":111.41,
-    "def":92.5,
-    "rating":18.91,
+    "off":111.39,
+    "def":92.48,
+    "rating":18.9,
     "pace":67.33,
-    "wab":-0.453
+    "wab":-0.459
   },
   {
     "team_id":"gordon",
@@ -19293,11 +19293,11 @@
     "team_id":"gordon",
     "full_team":"Gordon",
     "season":2027,
-    "off":97.01,
-    "def":107.99,
-    "rating":-10.98,
+    "off":97.03,
+    "def":107.96,
+    "rating":-10.93,
     "pace":71.85,
-    "wab":-2.101
+    "wab":-2.083
   },
   {
     "team_id":"goucher",
@@ -19443,11 +19443,11 @@
     "team_id":"goucher",
     "full_team":"Goucher",
     "season":2027,
-    "off":93.8,
-    "def":103.47,
-    "rating":-9.67,
+    "off":93.85,
+    "def":103.38,
+    "rating":-9.52,
     "pace":72.9,
-    "wab":-3.924
+    "wab":-3.87
   },
   {
     "team_id":"green-mountain",
@@ -19667,7 +19667,7 @@
     "def":107.18,
     "rating":-7.42,
     "pace":72.56,
-    "wab":-1.949
+    "wab":-1.948
   },
   {
     "team_id":"greenville",
@@ -19813,11 +19813,11 @@
     "team_id":"greenville",
     "full_team":"Greenville",
     "season":2027,
-    "off":105.34,
-    "def":114.61,
-    "rating":-9.27,
-    "pace":100.68,
-    "wab":-4.937
+    "off":105.2,
+    "def":114.64,
+    "rating":-9.44,
+    "pace":100.67,
+    "wab":-5.035
   },
   {
     "team_id":"grinnell",
@@ -19963,11 +19963,11 @@
     "team_id":"grinnell",
     "full_team":"Grinnell",
     "season":2027,
-    "off":111.03,
-    "def":104.32,
-    "rating":6.71,
-    "pace":87.4,
-    "wab":-0.894
+    "off":111.02,
+    "def":104.36,
+    "rating":6.67,
+    "pace":87.39,
+    "wab":-0.899
   },
   {
     "team_id":"grove-city",
@@ -20113,11 +20113,11 @@
     "team_id":"grove-city",
     "full_team":"Grove City",
     "season":2027,
-    "off":96.69,
-    "def":102.84,
-    "rating":-6.15,
+    "off":96.66,
+    "def":102.83,
+    "rating":-6.16,
     "pace":68.56,
-    "wab":-3.822
+    "wab":-3.831
   },
   {
     "team_id":"guilford",
@@ -20263,11 +20263,11 @@
     "team_id":"guilford",
     "full_team":"Guilford",
     "season":2027,
-    "off":111.3,
-    "def":95.67,
-    "rating":15.63,
+    "off":111.28,
+    "def":95.64,
+    "rating":15.64,
     "pace":86.0,
-    "wab":0.395
+    "wab":0.398
   },
   {
     "team_id":"gustavus-adolphus",
@@ -20413,11 +20413,11 @@
     "team_id":"gustavus-adolphus",
     "full_team":"Gustavus Adolphus",
     "season":2027,
-    "off":122.64,
-    "def":90.45,
-    "rating":32.19,
-    "pace":70.17,
-    "wab":1.871
+    "off":122.67,
+    "def":90.46,
+    "rating":32.21,
+    "pace":70.18,
+    "wab":1.876
   },
   {
     "team_id":"gwynedd-mercy",
@@ -20563,11 +20563,11 @@
     "team_id":"gwynedd-mercy",
     "full_team":"Gwynedd Mercy",
     "season":2027,
-    "off":93.95,
-    "def":103.32,
+    "off":93.96,
+    "def":103.33,
     "rating":-9.37,
     "pace":75.39,
-    "wab":-4.744
+    "wab":-4.742
   },
   {
     "team_id":"hamilton",
@@ -20714,10 +20714,10 @@
     "full_team":"Hamilton",
     "season":2027,
     "off":104.98,
-    "def":102.17,
-    "rating":2.81,
+    "def":102.16,
+    "rating":2.82,
     "pace":71.38,
-    "wab":-2.917
+    "wab":-2.915
   },
   {
     "team_id":"hamline",
@@ -20864,10 +20864,10 @@
     "full_team":"Hamline",
     "season":2027,
     "off":111.62,
-    "def":95.52,
-    "rating":16.1,
+    "def":95.54,
+    "rating":16.08,
     "pace":71.84,
-    "wab":0.391
+    "wab":0.381
   },
   {
     "team_id":"hampden-sydney",
@@ -21013,11 +21013,11 @@
     "team_id":"hampden-sydney",
     "full_team":"Hampden-Sydney",
     "season":2027,
-    "off":113.65,
-    "def":93.12,
-    "rating":20.53,
+    "off":113.63,
+    "def":93.09,
+    "rating":20.54,
     "pace":69.65,
-    "wab":-0.137
+    "wab":-0.13
   },
   {
     "team_id":"hanover",
@@ -21163,11 +21163,11 @@
     "team_id":"hanover",
     "full_team":"Hanover",
     "season":2027,
-    "off":110.99,
-    "def":100.85,
-    "rating":10.14,
+    "off":111.03,
+    "def":100.84,
+    "rating":10.19,
     "pace":69.72,
-    "wab":-2.454
+    "wab":-2.438
   },
   {
     "team_id":"hardin-simmons",
@@ -21313,11 +21313,11 @@
     "team_id":"hardin-simmons",
     "full_team":"Hardin-Simmons",
     "season":2027,
-    "off":112.85,
-    "def":97.7,
-    "rating":15.15,
-    "pace":74.05,
-    "wab":1.058
+    "off":112.82,
+    "def":97.69,
+    "rating":15.13,
+    "pace":74.06,
+    "wab":1.053
   },
   {
     "team_id":"hartford",
@@ -21353,11 +21353,11 @@
     "team_id":"hartford",
     "full_team":"Hartford",
     "season":2027,
-    "off":97.08,
-    "def":104.67,
-    "rating":-7.59,
+    "off":97.05,
+    "def":104.69,
+    "rating":-7.64,
     "pace":71.42,
-    "wab":-4.61
+    "wab":-4.625
   },
   {
     "team_id":"hartwick",
@@ -21503,11 +21503,11 @@
     "team_id":"hartwick",
     "full_team":"Hartwick",
     "season":2027,
-    "off":98.48,
-    "def":114.82,
-    "rating":-16.34,
-    "pace":73.02,
-    "wab":-4.169
+    "off":98.46,
+    "def":114.73,
+    "rating":-16.27,
+    "pace":73.04,
+    "wab":-4.129
   },
   {
     "team_id":"haverford",
@@ -21653,11 +21653,11 @@
     "team_id":"haverford",
     "full_team":"Haverford",
     "season":2027,
-    "off":102.36,
-    "def":101.62,
-    "rating":0.75,
+    "off":102.34,
+    "def":101.61,
+    "rating":0.74,
     "pace":69.97,
-    "wab":-1.543
+    "wab":-1.55
   },
   {
     "team_id":"heidelberg",
@@ -21806,8 +21806,8 @@
     "off":107.17,
     "def":104.3,
     "rating":2.87,
-    "pace":70.14,
-    "wab":-0.807
+    "pace":70.13,
+    "wab":-0.805
   },
   {
     "team_id":"hendrix",
@@ -21953,11 +21953,11 @@
     "team_id":"hendrix",
     "full_team":"Hendrix",
     "season":2027,
-    "off":86.55,
-    "def":106.17,
-    "rating":-19.62,
-    "pace":75.1,
-    "wab":-4.905
+    "off":86.54,
+    "def":106.29,
+    "rating":-19.75,
+    "pace":75.12,
+    "wab":-4.981
   },
   {
     "team_id":"hilbert",
@@ -22104,10 +22104,10 @@
     "full_team":"Hilbert",
     "season":2027,
     "off":109.98,
-    "def":106.77,
-    "rating":3.21,
+    "def":106.78,
+    "rating":3.2,
     "pace":72.61,
-    "wab":-0.325
+    "wab":-0.326
   },
   {
     "team_id":"hiram",
@@ -22253,11 +22253,11 @@
     "team_id":"hiram",
     "full_team":"Hiram",
     "season":2027,
-    "off":95.59,
+    "off":95.61,
     "def":107.88,
-    "rating":-12.29,
+    "rating":-12.27,
     "pace":68.78,
-    "wab":-5.333
+    "wab":-5.328
   },
   {
     "team_id":"hobart",
@@ -22403,7 +22403,7 @@
     "team_id":"hobart",
     "full_team":"Hobart",
     "season":2027,
-    "off":106.37,
+    "off":106.38,
     "def":96.29,
     "rating":10.09,
     "pace":69.8,
@@ -22553,11 +22553,11 @@
     "team_id":"hood",
     "full_team":"Hood",
     "season":2027,
-    "off":123.09,
-    "def":104.91,
-    "rating":18.18,
-    "pace":74.76,
-    "wab":0.739
+    "off":123.19,
+    "def":104.92,
+    "rating":18.27,
+    "pace":74.75,
+    "wab":0.757
   },
   {
     "team_id":"hope",
@@ -22703,11 +22703,11 @@
     "team_id":"hope",
     "full_team":"Hope",
     "season":2027,
-    "off":111.86,
-    "def":87.05,
+    "off":111.85,
+    "def":87.04,
     "rating":24.81,
     "pace":70.85,
-    "wab":0.97
+    "wab":0.971
   },
   {
     "team_id":"houghton",
@@ -22993,11 +22993,11 @@
     "team_id":"howard-payne",
     "full_team":"Howard Payne",
     "season":2027,
-    "off":104.44,
-    "def":104.31,
-    "rating":0.12,
-    "pace":82.01,
-    "wab":-0.706
+    "off":104.49,
+    "def":104.35,
+    "rating":0.14,
+    "pace":82.03,
+    "wab":-0.702
   },
   {
     "team_id":"hunter",
@@ -23143,7 +23143,7 @@
     "team_id":"hunter",
     "full_team":"Hunter",
     "season":2027,
-    "off":85.44,
+    "off":85.45,
     "def":110.66,
     "rating":-25.22,
     "pace":71.65,
@@ -23293,9 +23293,9 @@
     "team_id":"huntingdon",
     "full_team":"Huntingdon",
     "season":2027,
-    "off":94.94,
-    "def":103.2,
-    "rating":-8.26,
+    "off":94.92,
+    "def":103.19,
+    "rating":-8.27,
     "pace":73.38,
     "wab":-2.038
   },
@@ -23443,11 +23443,11 @@
     "team_id":"husson",
     "full_team":"Husson",
     "season":2027,
-    "off":100.12,
-    "def":106.43,
-    "rating":-6.32,
+    "off":100.11,
+    "def":106.44,
+    "rating":-6.33,
     "pace":74.4,
-    "wab":-3.969
+    "wab":-3.972
   },
   {
     "team_id":"illinois-college",
@@ -23593,11 +23593,11 @@
     "team_id":"illinois-college",
     "full_team":"Illinois College",
     "season":2027,
-    "off":104.13,
-    "def":95.92,
-    "rating":8.21,
+    "off":104.12,
+    "def":95.95,
+    "rating":8.17,
     "pace":74.45,
-    "wab":-1.146
+    "wab":-1.152
   },
   {
     "team_id":"illinois-tech",
@@ -23703,11 +23703,11 @@
     "team_id":"illinois-tech",
     "full_team":"Illinois Tech",
     "season":2027,
-    "off":94.19,
-    "def":107.44,
-    "rating":-13.26,
+    "off":94.18,
+    "def":107.45,
+    "rating":-13.27,
     "pace":73.3,
-    "wab":-2.509
+    "wab":-2.512
   },
   {
     "team_id":"illinois-wesleyan",
@@ -23853,11 +23853,11 @@
     "team_id":"illinois-wesleyan",
     "full_team":"Illinois Wesleyan",
     "season":2027,
-    "off":105.54,
-    "def":89.09,
-    "rating":16.45,
-    "pace":68.23,
-    "wab":-2.048
+    "off":105.56,
+    "def":89.1,
+    "rating":16.46,
+    "pace":68.25,
+    "wab":-2.047
   },
   {
     "team_id":"immaculata",
@@ -24003,11 +24003,11 @@
     "team_id":"immaculata",
     "full_team":"Immaculata",
     "season":2027,
-    "off":93.63,
-    "def":109.65,
-    "rating":-16.02,
-    "pace":74.91,
-    "wab":-5.118
+    "off":93.65,
+    "def":109.66,
+    "rating":-16.01,
+    "pace":74.92,
+    "wab":-5.117
   },
   {
     "team_id":"iowa-wesleyan",
@@ -24374,10 +24374,10 @@
     "full_team":"John Carroll",
     "season":2027,
     "off":112.91,
-    "def":94.21,
-    "rating":18.7,
+    "def":94.2,
+    "rating":18.72,
     "pace":77.45,
-    "wab":0.403
+    "wab":0.406
   },
   {
     "team_id":"john-jay",
@@ -24525,9 +24525,9 @@
     "season":2027,
     "off":89.36,
     "def":110.89,
-    "rating":-21.54,
+    "rating":-21.53,
     "pace":70.98,
-    "wab":-7.449
+    "wab":-7.448
   },
   {
     "team_id":"johns-hopkins",
@@ -24673,11 +24673,11 @@
     "team_id":"johns-hopkins",
     "full_team":"Johns Hopkins",
     "season":2027,
-    "off":119.99,
+    "off":120.01,
     "def":94.11,
-    "rating":25.88,
+    "rating":25.91,
     "pace":69.01,
-    "wab":0.103
+    "wab":0.107
   },
   {
     "team_id":"johnson-and-wales",
@@ -24823,11 +24823,11 @@
     "team_id":"johnson-and-wales",
     "full_team":"Johnson and Wales",
     "season":2027,
-    "off":94.54,
-    "def":109.35,
-    "rating":-14.81,
+    "off":94.5,
+    "def":109.37,
+    "rating":-14.87,
     "pace":70.55,
-    "wab":-5.019
+    "wab":-5.025
   },
   {
     "team_id":"johnson-and-wales-n-c",
@@ -24843,10 +24843,10 @@
     "team_id":"johnson-and-wales-n-c",
     "full_team":"Johnson and Wales (N.C.)",
     "season":2027,
-    "off":95.85,
-    "def":109.22,
-    "rating":-13.37,
-    "pace":71.46,
+    "off":95.82,
+    "def":109.15,
+    "rating":-13.33,
+    "pace":71.47,
     "wab":null
   },
   {
@@ -24993,11 +24993,11 @@
     "team_id":"juniata",
     "full_team":"Juniata",
     "season":2027,
-    "off":95.72,
-    "def":93.68,
-    "rating":2.05,
-    "pace":70.26,
-    "wab":-1.793
+    "off":95.69,
+    "def":93.53,
+    "rating":2.16,
+    "pace":70.29,
+    "wab":-1.75
   },
   {
     "team_id":"jwu-denver",
@@ -25163,11 +25163,11 @@
     "team_id":"kalamazoo",
     "full_team":"Kalamazoo",
     "season":2027,
-    "off":100.93,
-    "def":109.88,
-    "rating":-8.94,
-    "pace":71.12,
-    "wab":-1.848
+    "off":104.42,
+    "def":109.27,
+    "rating":-4.85,
+    "pace":71.24,
+    "wab":-1.605
   },
   {
     "team_id":"kean",
@@ -25313,11 +25313,11 @@
     "team_id":"kean",
     "full_team":"Kean",
     "season":2027,
-    "off":105.95,
-    "def":97.34,
-    "rating":8.61,
-    "pace":71.09,
-    "wab":-2.168
+    "off":105.94,
+    "def":97.35,
+    "rating":8.59,
+    "pace":71.11,
+    "wab":-2.171
   },
   {
     "team_id":"keene-state",
@@ -25463,11 +25463,11 @@
     "team_id":"keene-state",
     "full_team":"Keene State",
     "season":2027,
-    "off":108.01,
-    "def":99.71,
-    "rating":8.29,
-    "pace":75.88,
-    "wab":-1.967
+    "off":109.85,
+    "def":99.93,
+    "rating":9.91,
+    "pace":75.95,
+    "wab":-1.751
   },
   {
     "team_id":"kenyon",
@@ -25613,11 +25613,11 @@
     "team_id":"kenyon",
     "full_team":"Kenyon",
     "season":2027,
-    "off":100.14,
-    "def":101.87,
-    "rating":-1.73,
+    "off":100.2,
+    "def":101.86,
+    "rating":-1.66,
     "pace":68.73,
-    "wab":-5.372
+    "wab":-5.34
   },
   {
     "team_id":"keuka",
@@ -25764,9 +25764,9 @@
     "full_team":"Keuka",
     "season":2027,
     "off":92.39,
-    "def":101.7,
+    "def":101.69,
     "rating":-9.31,
-    "pace":72.85,
+    "pace":72.86,
     "wab":-5.353
   },
   {
@@ -25913,11 +25913,11 @@
     "team_id":"keystone",
     "full_team":"Keystone",
     "season":2027,
-    "off":95.34,
-    "def":110.97,
-    "rating":-15.63,
+    "off":95.33,
+    "def":110.98,
+    "rating":-15.64,
     "pace":73.32,
-    "wab":-5.177
+    "wab":-5.179
   },
   {
     "team_id":"king-s",
@@ -26063,11 +26063,11 @@
     "team_id":"king-s",
     "full_team":"King's",
     "season":2027,
-    "off":99.57,
-    "def":109.7,
-    "rating":-10.13,
-    "pace":71.1,
-    "wab":-5.837
+    "off":100.16,
+    "def":112.14,
+    "rating":-11.98,
+    "pace":70.76,
+    "wab":-6.614
   },
   {
     "team_id":"knox",
@@ -26213,11 +26213,11 @@
     "team_id":"knox",
     "full_team":"Knox",
     "season":2027,
-    "off":94.01,
-    "def":104.46,
-    "rating":-10.44,
+    "off":93.88,
+    "def":104.48,
+    "rating":-10.6,
     "pace":73.77,
-    "wab":-4.412
+    "wab":-4.516
   },
   {
     "team_id":"la-roche",
@@ -26363,11 +26363,11 @@
     "team_id":"la-roche",
     "full_team":"La Roche",
     "season":2027,
-    "off":100.88,
-    "def":106.62,
-    "rating":-5.75,
-    "pace":71.73,
-    "wab":-5.547
+    "off":100.9,
+    "def":106.59,
+    "rating":-5.68,
+    "pace":71.74,
+    "wab":-5.516
   },
   {
     "team_id":"la-verne",
@@ -26663,11 +26663,11 @@
     "team_id":"lagrange",
     "full_team":"LaGrange",
     "season":2027,
-    "off":100.14,
-    "def":102.98,
-    "rating":-2.84,
-    "pace":75.44,
-    "wab":-2.179
+    "off":100.03,
+    "def":102.95,
+    "rating":-2.91,
+    "pace":75.45,
+    "wab":-2.213
   },
   {
     "team_id":"lake-forest",
@@ -26814,10 +26814,10 @@
     "full_team":"Lake Forest",
     "season":2027,
     "off":104.47,
-    "def":113.16,
-    "rating":-8.68,
+    "def":113.17,
+    "rating":-8.71,
     "pace":71.49,
-    "wab":-4.636
+    "wab":-4.641
   },
   {
     "team_id":"lakeland",
@@ -26963,11 +26963,11 @@
     "team_id":"lakeland",
     "full_team":"Lakeland",
     "season":2027,
-    "off":101.03,
-    "def":117.97,
-    "rating":-16.95,
+    "off":101.04,
+    "def":117.98,
+    "rating":-16.94,
     "pace":73.16,
-    "wab":-5.929
+    "wab":-5.928
   },
   {
     "team_id":"lancaster-bible",
@@ -27113,11 +27113,11 @@
     "team_id":"lancaster-bible",
     "full_team":"Lancaster Bible",
     "season":2027,
-    "off":108.74,
-    "def":93.8,
-    "rating":14.94,
-    "pace":80.57,
-    "wab":-0.804
+    "off":109.07,
+    "def":94.46,
+    "rating":14.61,
+    "pace":80.47,
+    "wab":-0.647
   },
   {
     "team_id":"lasell",
@@ -27263,11 +27263,11 @@
     "team_id":"lasell",
     "full_team":"Lasell",
     "season":2027,
-    "off":107.02,
-    "def":102.5,
-    "rating":4.52,
+    "off":107.0,
+    "def":102.53,
+    "rating":4.47,
     "pace":73.45,
-    "wab":-2.913
+    "wab":-2.923
   },
   {
     "team_id":"lawrence",
@@ -27413,11 +27413,11 @@
     "team_id":"lawrence",
     "full_team":"Lawrence",
     "season":2027,
-    "off":102.52,
-    "def":96.2,
-    "rating":6.31,
+    "off":102.51,
+    "def":96.21,
+    "rating":6.3,
     "pace":67.75,
-    "wab":-1.842
+    "wab":-1.844
   },
   {
     "team_id":"lebanon-valley",
@@ -27563,11 +27563,11 @@
     "team_id":"lebanon-valley",
     "full_team":"Lebanon Valley",
     "season":2027,
-    "off":100.67,
-    "def":104.64,
-    "rating":-3.98,
-    "pace":72.69,
-    "wab":-2.358
+    "off":100.75,
+    "def":104.62,
+    "rating":-3.87,
+    "pace":72.67,
+    "wab":-2.341
   },
   {
     "team_id":"lehman",
@@ -27714,10 +27714,10 @@
     "full_team":"Lehman",
     "season":2027,
     "off":95.11,
-    "def":102.4,
-    "rating":-7.29,
+    "def":102.35,
+    "rating":-7.24,
     "pace":72.58,
-    "wab":-3.168
+    "wab":-3.126
   },
   {
     "team_id":"lesley",
@@ -27863,11 +27863,11 @@
     "team_id":"lesley",
     "full_team":"Lesley",
     "season":2027,
-    "off":91.28,
-    "def":111.99,
-    "rating":-20.72,
+    "off":91.27,
+    "def":112.0,
+    "rating":-20.73,
     "pace":75.5,
-    "wab":-4.26
+    "wab":-4.261
   },
   {
     "team_id":"letourneau",
@@ -28013,11 +28013,11 @@
     "team_id":"letourneau",
     "full_team":"LeTourneau",
     "season":2027,
-    "off":111.49,
-    "def":103.21,
-    "rating":8.28,
-    "pace":71.42,
-    "wab":-1.445
+    "off":111.48,
+    "def":103.24,
+    "rating":8.25,
+    "pace":71.41,
+    "wab":-1.452
   },
   {
     "team_id":"lewis-and-clark",
@@ -28463,11 +28463,11 @@
     "team_id":"loras",
     "full_team":"Loras",
     "season":2027,
-    "off":114.68,
-    "def":100.53,
-    "rating":14.15,
-    "pace":70.77,
-    "wab":0.034
+    "off":114.08,
+    "def":103.69,
+    "rating":10.39,
+    "pace":70.89,
+    "wab":-0.869
   },
   {
     "team_id":"louisiana-col",
@@ -28703,11 +28703,11 @@
     "team_id":"luther",
     "full_team":"Luther",
     "season":2027,
-    "off":102.59,
-    "def":103.14,
-    "rating":-0.55,
+    "off":102.58,
+    "def":103.15,
+    "rating":-0.57,
     "pace":65.72,
-    "wab":-3.588
+    "wab":-3.59
   },
   {
     "team_id":"lycoming",
@@ -28853,9 +28853,9 @@
     "team_id":"lycoming",
     "full_team":"Lycoming",
     "season":2027,
-    "off":98.96,
+    "off":98.98,
     "def":110.72,
-    "rating":-11.75,
+    "rating":-11.74,
     "pace":69.18,
     "wab":-5.671
   },
@@ -29003,11 +29003,11 @@
     "team_id":"lynchburg",
     "full_team":"Lynchburg",
     "season":2027,
-    "off":111.7,
-    "def":95.38,
-    "rating":16.32,
-    "pace":74.47,
-    "wab":-0.213
+    "off":111.26,
+    "def":96.28,
+    "rating":14.99,
+    "pace":74.56,
+    "wab":-0.173
   },
   {
     "team_id":"lyon",
@@ -29043,11 +29043,11 @@
     "team_id":"lyon",
     "full_team":"Lyon",
     "season":2027,
-    "off":97.17,
-    "def":105.82,
-    "rating":-8.64,
-    "pace":74.81,
-    "wab":-4.128
+    "off":97.14,
+    "def":105.83,
+    "rating":-8.69,
+    "pace":74.8,
+    "wab":-4.132
   },
   {
     "team_id":"macalester",
@@ -29193,11 +29193,11 @@
     "team_id":"macalester",
     "full_team":"Macalester",
     "season":2027,
-    "off":105.66,
+    "off":105.65,
     "def":111.61,
-    "rating":-5.95,
+    "rating":-5.96,
     "pace":75.55,
-    "wab":-3.396
+    "wab":-3.395
   },
   {
     "team_id":"macmurray",
@@ -29433,11 +29433,11 @@
     "team_id":"maine-farmington",
     "full_team":"Maine-Farmington",
     "season":2027,
-    "off":103.09,
-    "def":99.49,
-    "rating":3.61,
-    "pace":72.09,
-    "wab":-2.788
+    "off":103.03,
+    "def":99.62,
+    "rating":3.41,
+    "pace":72.1,
+    "wab":-2.829
   },
   {
     "team_id":"maine-maritime",
@@ -29583,11 +29583,11 @@
     "team_id":"maine-maritime",
     "full_team":"Maine Maritime",
     "season":2027,
-    "off":93.24,
+    "off":93.23,
     "def":106.45,
-    "rating":-13.21,
-    "pace":70.06,
-    "wab":-2.693
+    "rating":-13.23,
+    "pace":70.05,
+    "wab":-2.694
   },
   {
     "team_id":"maine-presque-isle",
@@ -29733,11 +29733,11 @@
     "team_id":"maine-presque-isle",
     "full_team":"Maine-Presque Isle",
     "season":2027,
-    "off":95.64,
-    "def":102.73,
-    "rating":-7.09,
-    "pace":74.28,
-    "wab":-2.088
+    "off":95.6,
+    "def":102.79,
+    "rating":-7.19,
+    "pace":74.29,
+    "wab":-2.142
   },
   {
     "team_id":"manchester",
@@ -29883,11 +29883,11 @@
     "team_id":"manchester",
     "full_team":"Manchester",
     "season":2027,
-    "off":99.86,
-    "def":114.96,
-    "rating":-15.1,
+    "off":99.87,
+    "def":114.93,
+    "rating":-15.06,
     "pace":69.17,
-    "wab":-5.193
+    "wab":-5.183
   },
   {
     "team_id":"manhattanville",
@@ -30033,11 +30033,11 @@
     "team_id":"manhattanville",
     "full_team":"Manhattanville",
     "season":2027,
-    "off":94.38,
-    "def":108.25,
-    "rating":-13.87,
+    "off":94.42,
+    "def":108.22,
+    "rating":-13.8,
     "pace":71.07,
-    "wab":-5.583
+    "wab":-5.529
   },
   {
     "team_id":"maranatha-baptist",
@@ -30183,11 +30183,11 @@
     "team_id":"maranatha-baptist",
     "full_team":"Maranatha Baptist",
     "season":2027,
-    "off":75.38,
+    "off":75.36,
     "def":116.96,
-    "rating":-41.58,
+    "rating":-41.6,
     "pace":76.29,
-    "wab":-5.267
+    "wab":-5.268
   },
   {
     "team_id":"marian",
@@ -30333,11 +30333,11 @@
     "team_id":"marian",
     "full_team":"Marian",
     "season":2027,
-    "off":97.34,
-    "def":99.34,
-    "rating":-1.99,
+    "off":97.36,
+    "def":99.38,
+    "rating":-2.02,
     "pace":69.03,
-    "wab":-3.751
+    "wab":-3.756
   },
   {
     "team_id":"marietta",
@@ -30483,11 +30483,11 @@
     "team_id":"marietta",
     "full_team":"Marietta",
     "season":2027,
-    "off":109.53,
-    "def":104.64,
-    "rating":4.89,
+    "off":109.54,
+    "def":104.63,
+    "rating":4.91,
     "pace":77.05,
-    "wab":-1.831
+    "wab":-1.828
   },
   {
     "team_id":"martin-luther",
@@ -30637,7 +30637,7 @@
     "def":110.58,
     "rating":-7.07,
     "pace":74.89,
-    "wab":-1.998
+    "wab":-1.999
   },
   {
     "team_id":"mary-baldwin",
@@ -30693,11 +30693,11 @@
     "team_id":"mary-baldwin",
     "full_team":"Mary Baldwin",
     "season":2027,
-    "off":98.26,
-    "def":106.62,
-    "rating":-8.35,
+    "off":98.27,
+    "def":106.63,
+    "rating":-8.36,
     "pace":70.74,
-    "wab":-4.041
+    "wab":-4.043
   },
   {
     "team_id":"mary-hardin-baylor",
@@ -30843,11 +30843,11 @@
     "team_id":"mary-hardin-baylor",
     "full_team":"Mary Hardin-Baylor",
     "season":2027,
-    "off":109.8,
-    "def":101.7,
-    "rating":8.11,
-    "pace":72.55,
-    "wab":-0.25
+    "off":109.82,
+    "def":101.65,
+    "rating":8.16,
+    "pace":72.58,
+    "wab":-0.21
   },
   {
     "team_id":"mary-washington",
@@ -30993,11 +30993,11 @@
     "team_id":"mary-washington",
     "full_team":"Mary Washington",
     "season":2027,
-    "off":117.13,
-    "def":87.38,
-    "rating":29.74,
-    "pace":68.69,
-    "wab":1.447
+    "off":117.09,
+    "def":87.27,
+    "rating":29.82,
+    "pace":68.7,
+    "wab":1.496
   },
   {
     "team_id":"marymount",
@@ -31144,10 +31144,10 @@
     "full_team":"Marymount",
     "season":2027,
     "off":107.07,
-    "def":101.63,
-    "rating":5.44,
-    "pace":66.66,
-    "wab":-1.31
+    "def":101.62,
+    "rating":5.45,
+    "pace":66.67,
+    "wab":-1.305
   },
   {
     "team_id":"maryville-tenn",
@@ -31293,11 +31293,11 @@
     "team_id":"maryville-tenn",
     "full_team":"Maryville (Tenn.)",
     "season":2027,
-    "off":115.53,
-    "def":93.29,
-    "rating":22.24,
-    "pace":66.64,
-    "wab":1.915
+    "off":115.48,
+    "def":92.95,
+    "rating":22.53,
+    "pace":66.55,
+    "wab":1.983
   },
   {
     "team_id":"marywood",
@@ -31443,11 +31443,11 @@
     "team_id":"marywood",
     "full_team":"Marywood",
     "season":2027,
-    "off":106.57,
-    "def":110.51,
-    "rating":-3.94,
+    "off":106.6,
+    "def":110.52,
+    "rating":-3.93,
     "pace":70.08,
-    "wab":-3.36
+    "wab":-3.358
   },
   {
     "team_id":"mass-boston",
@@ -31593,11 +31593,11 @@
     "team_id":"mass-boston",
     "full_team":"Mass-Boston",
     "season":2027,
-    "off":97.72,
-    "def":104.07,
-    "rating":-6.35,
+    "off":97.68,
+    "def":104.04,
+    "rating":-6.36,
     "pace":73.63,
-    "wab":-4.578
+    "wab":-4.595
   },
   {
     "team_id":"mass-dartmouth",
@@ -31744,10 +31744,10 @@
     "full_team":"Mass-Dartmouth",
     "season":2027,
     "off":104.8,
-    "def":110.01,
+    "def":110.02,
     "rating":-5.22,
     "pace":74.71,
-    "wab":-4.237
+    "wab":-4.24
   },
   {
     "team_id":"massachusetts-college",
@@ -31893,11 +31893,11 @@
     "team_id":"massachusetts-college",
     "full_team":"Massachusetts College",
     "season":2027,
-    "off":93.53,
-    "def":112.81,
-    "rating":-19.28,
+    "off":93.5,
+    "def":112.83,
+    "rating":-19.33,
     "pace":75.28,
-    "wab":-8.816
+    "wab":-8.822
   },
   {
     "team_id":"mcdaniel",
@@ -32043,11 +32043,11 @@
     "team_id":"mcdaniel",
     "full_team":"McDaniel",
     "season":2027,
-    "off":103.21,
-    "def":112.45,
-    "rating":-9.24,
-    "pace":67.58,
-    "wab":-2.65
+    "off":103.29,
+    "def":112.43,
+    "rating":-9.13,
+    "pace":67.55,
+    "wab":-2.627
   },
   {
     "team_id":"mcmurry",
@@ -32163,11 +32163,11 @@
     "team_id":"mcmurry",
     "full_team":"McMurry",
     "season":2027,
-    "off":101.17,
-    "def":103.86,
-    "rating":-2.69,
-    "pace":71.7,
-    "wab":-5.291
+    "off":101.13,
+    "def":103.84,
+    "rating":-2.71,
+    "pace":71.71,
+    "wab":-5.294
   },
   {
     "team_id":"medaille",
@@ -32426,8 +32426,8 @@
     "off":75.25,
     "def":112.76,
     "rating":-37.51,
-    "pace":76.65,
-    "wab":-5.873
+    "pace":76.64,
+    "wab":-5.872
   },
   {
     "team_id":"merchant-marine",
@@ -32573,11 +32573,11 @@
     "team_id":"merchant-marine",
     "full_team":"Merchant Marine",
     "season":2027,
-    "off":89.73,
-    "def":108.32,
-    "rating":-18.6,
-    "pace":71.66,
-    "wab":-4.188
+    "off":89.79,
+    "def":108.36,
+    "rating":-18.57,
+    "pace":71.67,
+    "wab":-4.187
   },
   {
     "team_id":"messiah",
@@ -32723,11 +32723,11 @@
     "team_id":"messiah",
     "full_team":"Messiah",
     "season":2027,
-    "off":100.6,
-    "def":110.87,
-    "rating":-10.27,
+    "off":100.62,
+    "def":110.74,
+    "rating":-10.12,
     "pace":75.67,
-    "wab":-4.384
+    "wab":-4.345
   },
   {
     "team_id":"methodist",
@@ -32873,11 +32873,11 @@
     "team_id":"methodist",
     "full_team":"Methodist",
     "season":2027,
-    "off":95.73,
-    "def":98.67,
-    "rating":-2.93,
-    "pace":68.43,
-    "wab":0.236
+    "off":95.76,
+    "def":98.64,
+    "rating":-2.88,
+    "pace":68.42,
+    "wab":0.243
   },
   {
     "team_id":"middlebury",
@@ -33023,11 +33023,11 @@
     "team_id":"middlebury",
     "full_team":"Middlebury",
     "season":2027,
-    "off":107.15,
-    "def":107.71,
-    "rating":-0.56,
-    "pace":70.47,
-    "wab":-4.661
+    "off":107.14,
+    "def":107.64,
+    "rating":-0.5,
+    "pace":70.46,
+    "wab":-4.621
   },
   {
     "team_id":"millikin",
@@ -33173,11 +33173,11 @@
     "team_id":"millikin",
     "full_team":"Millikin",
     "season":2027,
-    "off":108.47,
-    "def":95.79,
-    "rating":12.67,
-    "pace":70.05,
-    "wab":-0.671
+    "off":108.43,
+    "def":95.83,
+    "rating":12.6,
+    "pace":70.07,
+    "wab":-0.713
   },
   {
     "team_id":"millsaps",
@@ -33323,11 +33323,11 @@
     "team_id":"millsaps",
     "full_team":"Millsaps",
     "season":2027,
-    "off":95.47,
-    "def":98.38,
-    "rating":-2.91,
-    "pace":71.1,
-    "wab":-3.174
+    "off":95.07,
+    "def":98.41,
+    "rating":-3.34,
+    "pace":71.02,
+    "wab":-3.662
   },
   {
     "team_id":"minnesota-morris",
@@ -33473,11 +33473,11 @@
     "team_id":"minnesota-morris",
     "full_team":"Minnesota-Morris",
     "season":2027,
-    "off":107.53,
-    "def":108.03,
-    "rating":-0.5,
+    "off":107.43,
+    "def":108.08,
+    "rating":-0.65,
     "pace":73.04,
-    "wab":-2.721
+    "wab":-2.827
   },
   {
     "team_id":"misericordia",
@@ -33803,11 +33803,11 @@
     "team_id":"mit",
     "full_team":"MIT",
     "season":2027,
-    "off":99.71,
-    "def":102.39,
-    "rating":-2.67,
+    "off":99.73,
+    "def":102.4,
+    "rating":-2.68,
     "pace":69.31,
-    "wab":-3.223
+    "wab":-3.224
   },
   {
     "team_id":"mitchell",
@@ -33954,9 +33954,9 @@
     "full_team":"Mitchell",
     "season":2027,
     "off":89.99,
-    "def":111.95,
-    "rating":-21.96,
-    "pace":72.3,
+    "def":111.97,
+    "rating":-21.97,
+    "pace":72.31,
     "wab":-7.267
   },
   {
@@ -34103,11 +34103,11 @@
     "team_id":"monmouth",
     "full_team":"Monmouth",
     "season":2027,
-    "off":109.23,
-    "def":100.08,
-    "rating":9.15,
-    "pace":70.41,
-    "wab":0.127
+    "off":109.18,
+    "def":100.14,
+    "rating":9.04,
+    "pace":70.44,
+    "wab":0.088
   },
   {
     "team_id":"montclair-state",
@@ -34253,11 +34253,11 @@
     "team_id":"montclair-state",
     "full_team":"Montclair State",
     "season":2027,
-    "off":115.49,
-    "def":97.56,
-    "rating":17.93,
+    "off":115.51,
+    "def":97.52,
+    "rating":17.99,
     "pace":79.2,
-    "wab":0.023
+    "wab":0.035
   },
   {
     "team_id":"moravian",
@@ -34403,11 +34403,11 @@
     "team_id":"moravian",
     "full_team":"Moravian",
     "season":2027,
-    "off":100.34,
-    "def":102.67,
-    "rating":-2.33,
-    "pace":75.31,
-    "wab":-2.176
+    "off":98.5,
+    "def":102.93,
+    "rating":-4.43,
+    "pace":75.78,
+    "wab":-3.064
   },
   {
     "team_id":"morrisville-state",
@@ -34557,7 +34557,7 @@
     "def":107.34,
     "rating":-12.95,
     "pace":80.79,
-    "wab":-6.427
+    "wab":-6.426
   },
   {
     "team_id":"mount-aloysius",
@@ -34703,11 +34703,11 @@
     "team_id":"mount-aloysius",
     "full_team":"Mount Aloysius",
     "season":2027,
-    "off":98.07,
+    "off":98.08,
     "def":114.35,
-    "rating":-16.28,
+    "rating":-16.27,
     "pace":75.63,
-    "wab":-4.307
+    "wab":-4.306
   },
   {
     "team_id":"mount-ida",
@@ -34923,11 +34923,11 @@
     "team_id":"mount-st-joseph",
     "full_team":"Mount St. Joseph",
     "season":2027,
-    "off":104.81,
+    "off":104.91,
     "def":95.84,
-    "rating":8.98,
-    "pace":67.57,
-    "wab":-1.773
+    "rating":9.07,
+    "pace":67.58,
+    "wab":-1.739
   },
   {
     "team_id":"mount-st-mary",
@@ -35223,10 +35223,10 @@
     "team_id":"mount-st-vincent",
     "full_team":"Mount St. Vincent",
     "season":2027,
-    "off":92.08,
-    "def":108.87,
+    "off":92.1,
+    "def":108.89,
     "rating":-16.79,
-    "pace":77.72,
+    "pace":77.73,
     "wab":-1.834
   },
   {
@@ -35374,10 +35374,10 @@
     "full_team":"Mount Union",
     "season":2027,
     "off":117.93,
-    "def":96.35,
-    "rating":21.58,
+    "def":96.34,
+    "rating":21.6,
     "pace":68.59,
-    "wab":0.435
+    "wab":0.44
   },
   {
     "team_id":"msoe",
@@ -35524,10 +35524,10 @@
     "full_team":"MSOE",
     "season":2027,
     "off":107.57,
-    "def":103.12,
-    "rating":4.44,
+    "def":103.14,
+    "rating":4.43,
     "pace":71.35,
-    "wab":-1.23
+    "wab":-1.235
   },
   {
     "team_id":"muhlenberg",
@@ -35673,11 +35673,11 @@
     "team_id":"muhlenberg",
     "full_team":"Muhlenberg",
     "season":2027,
-    "off":96.18,
-    "def":98.2,
-    "rating":-2.02,
+    "off":96.08,
+    "def":98.23,
+    "rating":-2.15,
     "pace":65.43,
-    "wab":-4.507
+    "wab":-4.54
   },
   {
     "team_id":"muskingum",
@@ -35823,11 +35823,11 @@
     "team_id":"muskingum",
     "full_team":"Muskingum",
     "season":2027,
-    "off":109.65,
-    "def":96.78,
-    "rating":12.86,
+    "off":109.67,
+    "def":96.77,
+    "rating":12.9,
     "pace":71.7,
-    "wab":0.141
+    "wab":0.147
   },
   {
     "team_id":"muw",
@@ -35884,10 +35884,10 @@
     "full_team":"MUW",
     "season":2027,
     "off":102.18,
-    "def":104.94,
-    "rating":-2.76,
-    "pace":69.16,
-    "wab":-3.319
+    "def":105.06,
+    "rating":-2.88,
+    "pace":69.17,
+    "wab":-3.366
   },
   {
     "team_id":"n-c-wesleyan",
@@ -36033,11 +36033,11 @@
     "team_id":"n-c-wesleyan",
     "full_team":"N.C. Wesleyan",
     "season":2027,
-    "off":108.46,
-    "def":105.39,
-    "rating":3.07,
-    "pace":70.02,
-    "wab":-1.858
+    "off":109.33,
+    "def":105.75,
+    "rating":3.58,
+    "pace":69.93,
+    "wab":-2.43
   },
   {
     "team_id":"nazareth",
@@ -36187,7 +36187,7 @@
     "def":104.24,
     "rating":-0.8,
     "pace":70.01,
-    "wab":-1.907
+    "wab":-1.906
   },
   {
     "team_id":"nebraska-wesleyan",
@@ -36323,9 +36323,9 @@
     "team_id":"nebraska-wesleyan",
     "full_team":"Nebraska Wesleyan",
     "season":2027,
-    "off":117.59,
-    "def":102.22,
-    "rating":15.37,
+    "off":117.58,
+    "def":102.21,
+    "rating":15.38,
     "pace":70.88,
     "wab":-1.519
   },
@@ -36473,7 +36473,7 @@
     "team_id":"neumann",
     "full_team":"Neumann",
     "season":2027,
-    "off":102.19,
+    "off":102.21,
     "def":105.87,
     "rating":-3.67,
     "pace":70.48,
@@ -36623,11 +36623,11 @@
     "team_id":"new-england-college",
     "full_team":"New England College",
     "season":2027,
-    "off":91.49,
-    "def":105.28,
-    "rating":-13.8,
+    "off":91.48,
+    "def":105.29,
+    "rating":-13.81,
     "pace":68.67,
-    "wab":-2.624
+    "wab":-2.625
   },
   {
     "team_id":"new-jersey-city",
@@ -36944,10 +36944,10 @@
     "full_team":"New York University",
     "season":2027,
     "off":123.97,
-    "def":98.15,
-    "rating":25.82,
-    "pace":70.25,
-    "wab":1.839
+    "def":98.11,
+    "rating":25.86,
+    "pace":70.27,
+    "wab":1.84
   },
   {
     "team_id":"newbury",
@@ -37174,8 +37174,8 @@
     "full_team":"Nichols",
     "season":2027,
     "off":100.78,
-    "def":102.9,
-    "rating":-2.12,
+    "def":102.92,
+    "rating":-2.14,
     "pace":72.54,
     "wab":-2.661
   },
@@ -37323,11 +37323,11 @@
     "team_id":"north-central-ill",
     "full_team":"North Central (Ill.)",
     "season":2027,
-    "off":109.92,
+    "off":109.91,
     "def":95.57,
-    "rating":14.36,
+    "rating":14.34,
     "pace":66.47,
-    "wab":-0.391
+    "wab":-0.394
   },
   {
     "team_id":"north-central-minn",
@@ -37473,11 +37473,11 @@
     "team_id":"north-central-minn",
     "full_team":"North Central (Minn.)",
     "season":2027,
-    "off":91.88,
-    "def":108.04,
-    "rating":-16.16,
-    "pace":74.15,
-    "wab":-6.16
+    "off":91.93,
+    "def":108.02,
+    "rating":-16.09,
+    "pace":74.18,
+    "wab":-6.102
   },
   {
     "team_id":"north-park",
@@ -37624,10 +37624,10 @@
     "full_team":"North Park",
     "season":2027,
     "off":106.34,
-    "def":103.24,
-    "rating":3.1,
+    "def":103.25,
+    "rating":3.09,
     "pace":74.14,
-    "wab":-4.779
+    "wab":-4.78
   },
   {
     "team_id":"northland",
@@ -37903,11 +37903,11 @@
     "team_id":"northwestern-minn",
     "full_team":"Northwestern (Minn.)",
     "season":2027,
-    "off":96.08,
+    "off":96.07,
     "def":107.42,
-    "rating":-11.33,
-    "pace":71.59,
-    "wab":-4.771
+    "rating":-11.34,
+    "pace":71.58,
+    "wab":-4.774
   },
   {
     "team_id":"norwich",
@@ -38053,9 +38053,9 @@
     "team_id":"norwich",
     "full_team":"Norwich",
     "season":2027,
-    "off":95.86,
+    "off":95.84,
     "def":103.29,
-    "rating":-7.43,
+    "rating":-7.45,
     "pace":70.62,
     "wab":-2.575
   },
@@ -38093,11 +38093,11 @@
     "team_id":"notre-dame-md",
     "full_team":"Notre Dame (Md.)",
     "season":2027,
-    "off":97.35,
-    "def":107.91,
-    "rating":-10.56,
+    "off":97.37,
+    "def":107.87,
+    "rating":-10.5,
     "pace":76.34,
-    "wab":-5.922
+    "wab":-5.914
   },
   {
     "team_id":"nvu-johnson",
@@ -38245,7 +38245,7 @@
     "season":2027,
     "off":82.89,
     "def":121.79,
-    "rating":-38.89,
+    "rating":-38.9,
     "pace":73.5,
     "wab":-5.397
   },
@@ -38395,9 +38395,9 @@
     "season":2027,
     "off":93.95,
     "def":121.77,
-    "rating":-27.82,
+    "rating":-27.83,
     "pace":78.74,
-    "wab":-5.374
+    "wab":-5.375
   },
   {
     "team_id":"oberlin",
@@ -38543,11 +38543,11 @@
     "team_id":"oberlin",
     "full_team":"Oberlin",
     "season":2027,
-    "off":102.79,
-    "def":99.55,
-    "rating":3.25,
+    "off":102.8,
+    "def":99.53,
+    "rating":3.27,
     "pace":68.18,
-    "wab":-1.879
+    "wab":-1.874
   },
   {
     "team_id":"occidental",
@@ -38694,7 +38694,7 @@
     "full_team":"Occidental",
     "season":2027,
     "off":106.63,
-    "def":106.08,
+    "def":106.09,
     "rating":0.55,
     "pace":71.38,
     "wab":-1.452
@@ -38843,11 +38843,11 @@
     "team_id":"oglethorpe",
     "full_team":"Oglethorpe",
     "season":2027,
-    "off":101.33,
-    "def":110.52,
-    "rating":-9.19,
-    "pace":73.98,
-    "wab":-4.141
+    "off":102.08,
+    "def":111.3,
+    "rating":-9.22,
+    "pace":73.84,
+    "wab":-5.032
   },
   {
     "team_id":"ohio-northern",
@@ -38993,11 +38993,11 @@
     "team_id":"ohio-northern",
     "full_team":"Ohio Northern",
     "season":2027,
-    "off":107.15,
-    "def":95.06,
-    "rating":12.09,
+    "off":107.2,
+    "def":95.05,
+    "rating":12.15,
     "pace":66.35,
-    "wab":-0.302
+    "wab":-0.277
   },
   {
     "team_id":"ohio-wesleyan",
@@ -39143,11 +39143,11 @@
     "team_id":"ohio-wesleyan",
     "full_team":"Ohio Wesleyan",
     "season":2027,
-    "off":101.98,
-    "def":100.82,
-    "rating":1.16,
+    "off":101.99,
+    "def":100.8,
+    "rating":1.19,
     "pace":67.72,
-    "wab":-3.813
+    "wab":-3.805
   },
   {
     "team_id":"olivet",
@@ -39293,11 +39293,11 @@
     "team_id":"olivet",
     "full_team":"Olivet",
     "season":2027,
-    "off":109.53,
+    "off":109.39,
     "def":88.59,
-    "rating":20.94,
+    "rating":20.79,
     "pace":71.95,
-    "wab":0.89
+    "wab":0.811
   },
   {
     "team_id":"oswego-state",
@@ -39443,11 +39443,11 @@
     "team_id":"oswego-state",
     "full_team":"Oswego State",
     "season":2027,
-    "off":108.22,
+    "off":108.26,
     "def":91.46,
-    "rating":16.77,
+    "rating":16.8,
     "pace":72.7,
-    "wab":0.55
+    "wab":0.573
   },
   {
     "team_id":"otterbein",
@@ -39593,11 +39593,11 @@
     "team_id":"otterbein",
     "full_team":"Otterbein",
     "season":2027,
-    "off":112.18,
-    "def":96.36,
-    "rating":15.83,
+    "off":112.19,
+    "def":96.34,
+    "rating":15.85,
     "pace":66.39,
-    "wab":0.071
+    "wab":0.075
   },
   {
     "team_id":"pacific",
@@ -39894,9 +39894,9 @@
     "full_team":"Pacific Lutheran",
     "season":2027,
     "off":109.4,
-    "def":106.63,
+    "def":106.62,
     "rating":2.77,
-    "pace":68.42,
+    "pace":68.41,
     "wab":-0.61
   },
   {
@@ -40013,11 +40013,11 @@
     "team_id":"penn-college",
     "full_team":"Penn College",
     "season":2027,
-    "off":99.48,
-    "def":109.03,
-    "rating":-9.55,
-    "pace":75.3,
-    "wab":-1.439
+    "off":99.37,
+    "def":109.01,
+    "rating":-9.64,
+    "pace":75.32,
+    "wab":-1.45
   },
   {
     "team_id":"penn-state-abington",
@@ -40163,11 +40163,11 @@
     "team_id":"penn-state-abington",
     "full_team":"Penn State-Abington",
     "season":2027,
-    "off":99.95,
-    "def":114.37,
-    "rating":-14.42,
-    "pace":72.36,
-    "wab":-6.923
+    "off":99.47,
+    "def":114.1,
+    "rating":-14.64,
+    "pace":72.22,
+    "wab":-7.91
   },
   {
     "team_id":"penn-state-altoona",
@@ -40314,10 +40314,10 @@
     "full_team":"Penn State-Altoona",
     "season":2027,
     "off":96.38,
-    "def":105.44,
+    "def":105.45,
     "rating":-9.07,
     "pace":75.77,
-    "wab":-4.001
+    "wab":-4.0
   },
   {
     "team_id":"penn-state-behrend",
@@ -40465,7 +40465,7 @@
     "season":2027,
     "off":114.35,
     "def":98.76,
-    "rating":15.58,
+    "rating":15.59,
     "pace":61.63,
     "wab":0.518
   },
@@ -40613,11 +40613,11 @@
     "team_id":"penn-state-berks",
     "full_team":"Penn State-Berks",
     "season":2027,
-    "off":90.36,
-    "def":115.7,
-    "rating":-25.34,
-    "pace":76.86,
-    "wab":-9.086
+    "off":90.37,
+    "def":115.71,
+    "rating":-25.33,
+    "pace":76.87,
+    "wab":-9.085
   },
   {
     "team_id":"penn-state-brandywine",
@@ -40644,10 +40644,10 @@
     "full_team":"Penn State-Brandywine",
     "season":2027,
     "off":94.6,
-    "def":103.1,
-    "rating":-8.51,
+    "def":103.09,
+    "rating":-8.5,
     "pace":71.24,
-    "wab":-5.243
+    "wab":-5.241
   },
   {
     "team_id":"penn-state-harrisburg",
@@ -40793,11 +40793,11 @@
     "team_id":"penn-state-harrisburg",
     "full_team":"Penn State-Harrisburg",
     "season":2027,
-    "off":103.33,
-    "def":96.01,
+    "off":103.32,
+    "def":96.02,
     "rating":7.31,
     "pace":65.74,
-    "wab":-0.987
+    "wab":-0.988
   },
   {
     "team_id":"pfeiffer",
@@ -40883,11 +40883,11 @@
     "team_id":"pfeiffer",
     "full_team":"Pfeiffer",
     "season":2027,
-    "off":100.74,
-    "def":105.23,
-    "rating":-4.49,
-    "pace":75.06,
-    "wab":-2.24
+    "off":100.71,
+    "def":105.25,
+    "rating":-4.54,
+    "pace":75.05,
+    "wab":-2.273
   },
   {
     "team_id":"piedmont",
@@ -41033,11 +41033,11 @@
     "team_id":"piedmont",
     "full_team":"Piedmont",
     "season":2027,
-    "off":99.25,
-    "def":104.12,
-    "rating":-4.87,
-    "pace":76.3,
-    "wab":-1.031
+    "off":99.2,
+    "def":104.08,
+    "rating":-4.88,
+    "pace":76.31,
+    "wab":-1.034
   },
   {
     "team_id":"pine-manor",
@@ -41243,11 +41243,11 @@
     "team_id":"pitt-bradford",
     "full_team":"Pitt-Bradford",
     "season":2027,
-    "off":103.04,
+    "off":103.05,
     "def":111.29,
     "rating":-8.24,
     "pace":83.05,
-    "wab":-2.707
+    "wab":-2.706
   },
   {
     "team_id":"pitt-greensburg",
@@ -41394,9 +41394,9 @@
     "full_team":"Pitt-Greensburg",
     "season":2027,
     "off":103.23,
-    "def":103.75,
-    "rating":-0.52,
-    "pace":74.17,
+    "def":103.76,
+    "rating":-0.53,
+    "pace":74.16,
     "wab":-2.39
   },
   {
@@ -41693,11 +41693,11 @@
     "team_id":"plymouth-state",
     "full_team":"Plymouth State",
     "season":2027,
-    "off":98.61,
-    "def":103.62,
-    "rating":-5.01,
-    "pace":71.51,
-    "wab":-2.348
+    "off":98.75,
+    "def":103.58,
+    "rating":-4.83,
+    "pace":71.52,
+    "wab":-2.31
   },
   {
     "team_id":"polytechnic-ny",
@@ -41877,7 +41877,7 @@
     "def":107.17,
     "rating":-4.79,
     "pace":68.36,
-    "wab":-4.708
+    "wab":-4.707
   },
   {
     "team_id":"pratt",
@@ -41953,10 +41953,10 @@
     "team_id":"pratt",
     "full_team":"Pratt",
     "season":2027,
-    "off":93.86,
-    "def":107.99,
+    "off":93.9,
+    "def":108.03,
     "rating":-14.13,
-    "pace":72.38,
+    "pace":72.39,
     "wab":-3.683
   },
   {
@@ -42124,10 +42124,10 @@
     "full_team":"Principia",
     "season":2027,
     "off":93.11,
-    "def":107.8,
-    "rating":-14.69,
+    "def":107.82,
+    "rating":-14.71,
     "pace":71.63,
-    "wab":-3.476
+    "wab":-3.477
   },
   {
     "team_id":"puget-sound",
@@ -42423,7 +42423,7 @@
     "team_id":"ramapo",
     "full_team":"Ramapo",
     "season":2027,
-    "off":91.77,
+    "off":91.78,
     "def":99.22,
     "rating":-7.44,
     "pace":70.05,
@@ -42573,11 +42573,11 @@
     "team_id":"randolph",
     "full_team":"Randolph",
     "season":2027,
-    "off":101.24,
-    "def":105.19,
-    "rating":-3.95,
+    "off":101.23,
+    "def":105.17,
+    "rating":-3.94,
     "pace":75.35,
-    "wab":-2.101
+    "wab":-2.093
   },
   {
     "team_id":"randolph-macon",
@@ -42723,11 +42723,11 @@
     "team_id":"randolph-macon",
     "full_team":"Randolph-Macon",
     "season":2027,
-    "off":127.7,
+    "off":127.72,
     "def":92.97,
-    "rating":34.73,
+    "rating":34.75,
     "pace":65.06,
-    "wab":1.423
+    "wab":1.429
   },
   {
     "team_id":"redlands",
@@ -42874,8 +42874,8 @@
     "full_team":"Redlands",
     "season":2027,
     "off":112.76,
-    "def":95.51,
-    "rating":17.25,
+    "def":95.5,
+    "rating":17.26,
     "pace":82.59,
     "wab":1.666
   },
@@ -42893,10 +42893,10 @@
     "team_id":"regent",
     "full_team":"Regent",
     "season":2027,
-    "off":98.25,
-    "def":108.31,
+    "off":98.23,
+    "def":108.29,
     "rating":-10.06,
-    "pace":70.56,
+    "pace":70.58,
     "wab":null
   },
   {
@@ -43194,10 +43194,10 @@
     "full_team":"Rhode Island College",
     "season":2027,
     "off":103.74,
-    "def":102.18,
-    "rating":1.56,
+    "def":102.19,
+    "rating":1.55,
     "pace":72.01,
-    "wab":-2.954
+    "wab":-2.957
   },
   {
     "team_id":"rhodes",
@@ -43343,11 +43343,11 @@
     "team_id":"rhodes",
     "full_team":"Rhodes",
     "season":2027,
-    "off":110.2,
-    "def":97.36,
-    "rating":12.84,
-    "pace":71.77,
-    "wab":0.002
+    "off":108.27,
+    "def":97.01,
+    "rating":11.26,
+    "pace":71.65,
+    "wab":-0.78
   },
   {
     "team_id":"ripon",
@@ -43493,11 +43493,11 @@
     "team_id":"ripon",
     "full_team":"Ripon",
     "season":2027,
-    "off":98.86,
+    "off":98.85,
     "def":101.15,
-    "rating":-2.29,
+    "rating":-2.3,
     "pace":68.49,
-    "wab":-3.509
+    "wab":-3.511
   },
   {
     "team_id":"rivier",
@@ -43643,11 +43643,11 @@
     "team_id":"rivier",
     "full_team":"Rivier",
     "season":2027,
-    "off":99.59,
-    "def":110.84,
-    "rating":-11.26,
+    "off":99.58,
+    "def":110.86,
+    "rating":-11.28,
     "pace":74.15,
-    "wab":-5.949
+    "wab":-5.954
   },
   {
     "team_id":"roanoke",
@@ -43793,11 +43793,11 @@
     "team_id":"roanoke",
     "full_team":"Roanoke",
     "season":2027,
-    "off":118.25,
-    "def":85.7,
-    "rating":32.55,
-    "pace":68.84,
-    "wab":1.45
+    "off":118.23,
+    "def":85.71,
+    "rating":32.52,
+    "pace":68.86,
+    "wab":1.433
   },
   {
     "team_id":"rochester",
@@ -43944,8 +43944,8 @@
     "full_team":"Rochester",
     "season":2027,
     "off":106.7,
-    "def":100.39,
-    "rating":6.3,
+    "def":100.4,
+    "rating":6.31,
     "pace":72.24,
     "wab":-1.296
   },
@@ -44244,9 +44244,9 @@
     "full_team":"Rockford",
     "season":2027,
     "off":104.8,
-    "def":114.14,
-    "rating":-9.34,
-    "pace":73.43,
+    "def":114.16,
+    "rating":-9.36,
+    "pace":73.42,
     "wab":-4.514
   },
   {
@@ -44393,11 +44393,11 @@
     "team_id":"roger-williams",
     "full_team":"Roger Williams",
     "season":2027,
-    "off":107.9,
-    "def":104.95,
-    "rating":2.96,
+    "off":107.93,
+    "def":104.93,
+    "rating":2.99,
     "pace":74.14,
-    "wab":-3.504
+    "wab":-3.498
   },
   {
     "team_id":"rose-hulman",
@@ -44543,11 +44543,11 @@
     "team_id":"rose-hulman",
     "full_team":"Rose-Hulman",
     "season":2027,
-    "off":115.15,
-    "def":96.93,
-    "rating":18.22,
+    "off":115.16,
+    "def":96.92,
+    "rating":18.24,
     "pace":70.55,
-    "wab":-0.022
+    "wab":-0.017
   },
   {
     "team_id":"rosemont",
@@ -44833,11 +44833,11 @@
     "team_id":"rowan",
     "full_team":"Rowan",
     "season":2027,
-    "off":106.43,
-    "def":101.71,
-    "rating":4.72,
-    "pace":72.6,
-    "wab":-1.188
+    "off":106.44,
+    "def":101.74,
+    "rating":4.7,
+    "pace":72.61,
+    "wab":-1.189
   },
   {
     "team_id":"rpi",
@@ -44984,10 +44984,10 @@
     "full_team":"RPI",
     "season":2027,
     "off":92.52,
-    "def":94.06,
+    "def":94.07,
     "rating":-1.54,
     "pace":63.93,
-    "wab":-4.685
+    "wab":-4.688
   },
   {
     "team_id":"rust",
@@ -45196,8 +45196,8 @@
     "off":93.16,
     "def":100.96,
     "rating":-7.8,
-    "pace":67.22,
-    "wab":-5.655
+    "pace":67.21,
+    "wab":-5.654
   },
   {
     "team_id":"rutgers-newark",
@@ -45345,9 +45345,9 @@
     "season":2027,
     "off":95.88,
     "def":95.11,
-    "rating":0.76,
+    "rating":0.77,
     "pace":70.12,
-    "wab":-1.917
+    "wab":-1.914
   },
   {
     "team_id":"sage",
@@ -45493,11 +45493,11 @@
     "team_id":"sage",
     "full_team":"Sage",
     "season":2027,
-    "off":100.79,
+    "off":100.8,
     "def":103.61,
-    "rating":-2.82,
+    "rating":-2.81,
     "pace":78.95,
-    "wab":-1.618
+    "wab":-1.616
   },
   {
     "team_id":"salem-state",
@@ -45643,11 +45643,11 @@
     "team_id":"salem-state",
     "full_team":"Salem State",
     "season":2027,
-    "off":105.4,
-    "def":103.62,
-    "rating":1.78,
-    "pace":73.29,
-    "wab":-2.004
+    "off":105.33,
+    "def":103.61,
+    "rating":1.72,
+    "pace":73.28,
+    "wab":-2.04
   },
   {
     "team_id":"salisbury",
@@ -45793,11 +45793,11 @@
     "team_id":"salisbury",
     "full_team":"Salisbury",
     "season":2027,
-    "off":99.61,
-    "def":97.25,
-    "rating":2.36,
-    "pace":72.35,
-    "wab":-2.105
+    "off":99.64,
+    "def":97.28,
+    "rating":2.37,
+    "pace":72.36,
+    "wab":-2.106
   },
   {
     "team_id":"salve-regina",
@@ -45943,11 +45943,11 @@
     "team_id":"salve-regina",
     "full_team":"Salve Regina",
     "season":2027,
-    "off":107.4,
-    "def":103.04,
-    "rating":4.36,
+    "off":107.3,
+    "def":103.09,
+    "rating":4.22,
     "pace":69.95,
-    "wab":-2.21
+    "wab":-2.221
   },
   {
     "team_id":"sarah-lawrence",
@@ -46073,9 +46073,9 @@
     "team_id":"sarah-lawrence",
     "full_team":"Sarah Lawrence",
     "season":2027,
-    "off":99.77,
+    "off":99.78,
     "def":106.76,
-    "rating":-6.99,
+    "rating":-6.98,
     "pace":69.47,
     "wab":-2.419
   },
@@ -46223,11 +46223,11 @@
     "team_id":"schreiner",
     "full_team":"Schreiner",
     "season":2027,
-    "off":109.24,
-    "def":102.62,
-    "rating":6.62,
+    "off":109.2,
+    "def":102.59,
+    "rating":6.61,
     "pace":74.99,
-    "wab":-2.935
+    "wab":-2.936
   },
   {
     "team_id":"scranton",
@@ -46373,11 +46373,11 @@
     "team_id":"scranton",
     "full_team":"Scranton",
     "season":2027,
-    "off":105.03,
-    "def":102.85,
-    "rating":2.18,
-    "pace":67.49,
-    "wab":-1.597
+    "off":107.73,
+    "def":103.44,
+    "rating":4.29,
+    "pace":67.15,
+    "wab":-1.576
   },
   {
     "team_id":"sewanee",
@@ -46523,11 +46523,11 @@
     "team_id":"sewanee",
     "full_team":"Sewanee",
     "season":2027,
-    "off":103.96,
-    "def":106.11,
-    "rating":-2.15,
+    "off":104.06,
+    "def":106.13,
+    "rating":-2.07,
     "pace":73.64,
-    "wab":-1.979
+    "wab":-1.93
   },
   {
     "team_id":"shenandoah",
@@ -46673,11 +46673,11 @@
     "team_id":"shenandoah",
     "full_team":"Shenandoah",
     "season":2027,
-    "off":100.25,
-    "def":100.65,
-    "rating":-0.4,
+    "off":100.23,
+    "def":100.59,
+    "rating":-0.36,
     "pace":68.95,
-    "wab":-2.993
+    "wab":-2.991
   },
   {
     "team_id":"simpson",
@@ -46825,9 +46825,9 @@
     "season":2027,
     "off":108.75,
     "def":100.59,
-    "rating":8.17,
+    "rating":8.16,
     "pace":70.45,
-    "wab":-1.715
+    "wab":-1.716
   },
   {
     "team_id":"skidmore",
@@ -46973,11 +46973,11 @@
     "team_id":"skidmore",
     "full_team":"Skidmore",
     "season":2027,
-    "off":104.93,
-    "def":102.0,
-    "rating":2.93,
-    "pace":71.64,
-    "wab":-1.891
+    "off":104.92,
+    "def":102.03,
+    "rating":2.9,
+    "pace":71.65,
+    "wab":-1.895
   },
   {
     "team_id":"southern-maine",
@@ -47123,11 +47123,11 @@
     "team_id":"southern-maine",
     "full_team":"Southern Maine",
     "season":2027,
-    "off":112.73,
-    "def":102.58,
-    "rating":10.15,
-    "pace":76.44,
-    "wab":0.281
+    "off":111.21,
+    "def":103.15,
+    "rating":8.07,
+    "pace":76.29,
+    "wab":-0.337
   },
   {
     "team_id":"southern-virginia",
@@ -47253,11 +47253,11 @@
     "team_id":"southern-virginia",
     "full_team":"Southern Virginia",
     "season":2027,
-    "off":105.3,
-    "def":106.67,
+    "off":105.31,
+    "def":106.68,
     "rating":-1.37,
     "pace":71.21,
-    "wab":-3.137
+    "wab":-3.136
   },
   {
     "team_id":"southern-vt",
@@ -47483,11 +47483,11 @@
     "team_id":"southwestern",
     "full_team":"Southwestern",
     "season":2027,
-    "off":100.55,
-    "def":101.8,
-    "rating":-1.25,
-    "pace":71.35,
-    "wab":-1.296
+    "off":101.24,
+    "def":102.48,
+    "rating":-1.24,
+    "pace":71.2,
+    "wab":-1.264
   },
   {
     "team_id":"spalding",
@@ -47633,11 +47633,11 @@
     "team_id":"spalding",
     "full_team":"Spalding",
     "season":2027,
-    "off":85.51,
-    "def":98.88,
-    "rating":-13.37,
-    "pace":64.32,
-    "wab":-3.723
+    "off":85.6,
+    "def":98.89,
+    "rating":-13.28,
+    "pace":64.33,
+    "wab":-3.691
   },
   {
     "team_id":"springfield",
@@ -47784,10 +47784,10 @@
     "full_team":"Springfield",
     "season":2027,
     "off":99.4,
-    "def":100.37,
-    "rating":-0.97,
+    "def":100.38,
+    "rating":-0.98,
     "pace":71.07,
-    "wab":-2.77
+    "wab":-2.771
   },
   {
     "team_id":"st-elizabeth",
@@ -47883,19 +47883,19 @@
     "team_id":"st-elizabeth",
     "full_team":"St. Elizabeth",
     "season":2027,
-    "off":87.35,
-    "def":113.29,
-    "rating":-25.94,
-    "pace":76.32,
-    "wab":-7.704
+    "off":87.38,
+    "def":113.33,
+    "rating":-25.95,
+    "pace":76.33,
+    "wab":-7.705
   },
   {
     "team_id":"st-francis",
     "full_team":"St. Francis",
     "season":2027,
-    "off":98.59,
-    "def":112.5,
-    "rating":-13.91,
+    "off":98.6,
+    "def":112.49,
+    "rating":-13.89,
     "pace":75.85,
     "wab":null
   },
@@ -48043,11 +48043,11 @@
     "team_id":"st-john-fisher",
     "full_team":"St. John Fisher",
     "season":2027,
-    "off":101.5,
-    "def":97.56,
-    "rating":3.93,
-    "pace":71.44,
-    "wab":-1.52
+    "off":101.48,
+    "def":97.57,
+    "rating":3.91,
+    "pace":71.46,
+    "wab":-1.536
   },
   {
     "team_id":"st-john-s",
@@ -48193,11 +48193,11 @@
     "team_id":"st-john-s",
     "full_team":"St. John's",
     "season":2027,
-    "off":127.12,
-    "def":97.15,
-    "rating":29.98,
-    "pace":71.62,
-    "wab":2.412
+    "off":126.3,
+    "def":96.94,
+    "rating":29.36,
+    "pace":71.66,
+    "wab":3.011
   },
   {
     "team_id":"st-joseph-conn",
@@ -48273,11 +48273,11 @@
     "team_id":"st-joseph-conn",
     "full_team":"St. Joseph (Conn.)",
     "season":2027,
-    "off":105.98,
-    "def":100.59,
-    "rating":5.39,
-    "pace":71.92,
-    "wab":-2.671
+    "off":106.04,
+    "def":100.56,
+    "rating":5.48,
+    "pace":71.94,
+    "wab":-2.654
   },
   {
     "team_id":"st-joseph-s-bklyn",
@@ -48423,11 +48423,11 @@
     "team_id":"st-joseph-s-bklyn",
     "full_team":"St. Joseph's (Bklyn.)",
     "season":2027,
-    "off":95.07,
-    "def":109.8,
-    "rating":-14.74,
-    "pace":73.03,
-    "wab":-3.943
+    "off":94.52,
+    "def":109.13,
+    "rating":-14.61,
+    "pace":72.88,
+    "wab":-3.922
   },
   {
     "team_id":"st-joseph-s-l-i",
@@ -48575,9 +48575,9 @@
     "season":2027,
     "off":91.25,
     "def":102.53,
-    "rating":-11.28,
+    "rating":-11.29,
     "pace":72.91,
-    "wab":-3.381
+    "wab":-3.383
   },
   {
     "team_id":"st-joseph-s-maine",
@@ -48723,11 +48723,11 @@
     "team_id":"st-joseph-s-maine",
     "full_team":"St. Joseph's (Maine)",
     "season":2027,
-    "off":114.23,
-    "def":103.41,
-    "rating":10.82,
-    "pace":74.14,
-    "wab":-0.564
+    "off":114.21,
+    "def":103.46,
+    "rating":10.74,
+    "pace":74.15,
+    "wab":-0.605
   },
   {
     "team_id":"st-lawrence",
@@ -48877,7 +48877,7 @@
     "def":96.68,
     "rating":-4.29,
     "pace":69.29,
-    "wab":-5.274
+    "wab":-5.273
   },
   {
     "team_id":"st-mary-s-md",
@@ -49023,11 +49023,11 @@
     "team_id":"st-mary-s-md",
     "full_team":"St. Mary's (Md.)",
     "season":2027,
-    "off":93.47,
-    "def":101.32,
-    "rating":-7.85,
-    "pace":72.12,
-    "wab":-2.341
+    "off":94.38,
+    "def":101.0,
+    "rating":-6.62,
+    "pace":72.19,
+    "wab":-2.827
   },
   {
     "team_id":"st-mary-s-minn",
@@ -49173,11 +49173,11 @@
     "team_id":"st-mary-s-minn",
     "full_team":"St. Mary's (Minn.)",
     "season":2027,
-    "off":93.39,
+    "off":93.37,
     "def":112.12,
-    "rating":-18.74,
+    "rating":-18.75,
     "pace":69.53,
-    "wab":-6.45
+    "wab":-6.452
   },
   {
     "team_id":"st-norbert",
@@ -49324,10 +49324,10 @@
     "full_team":"St. Norbert",
     "season":2027,
     "off":118.88,
-    "def":94.56,
-    "rating":24.32,
-    "pace":68.01,
-    "wab":1.377
+    "def":94.53,
+    "rating":24.35,
+    "pace":68.03,
+    "wab":1.394
   },
   {
     "team_id":"st-olaf",
@@ -49473,11 +49473,11 @@
     "team_id":"st-olaf",
     "full_team":"St. Olaf",
     "season":2027,
-    "off":103.59,
-    "def":107.37,
-    "rating":-3.78,
-    "pace":68.19,
-    "wab":-5.343
+    "off":103.62,
+    "def":107.39,
+    "rating":-3.77,
+    "pace":68.22,
+    "wab":-5.318
   },
   {
     "team_id":"st-scholastica",
@@ -49623,11 +49623,11 @@
     "team_id":"st-scholastica",
     "full_team":"St. Scholastica",
     "season":2027,
-    "off":97.23,
-    "def":106.18,
-    "rating":-8.95,
-    "pace":71.86,
-    "wab":-3.397
+    "off":96.18,
+    "def":105.82,
+    "rating":-9.65,
+    "pace":71.69,
+    "wab":-4.249
   },
   {
     "team_id":"st-thomas-mn",
@@ -49784,8 +49784,8 @@
     "full_team":"St. Thomas (Texas)",
     "season":2027,
     "off":110.88,
-    "def":81.4,
-    "rating":29.47,
+    "def":81.42,
+    "rating":29.46,
     "pace":68.35,
     "wab":0.869
   },
@@ -49933,11 +49933,11 @@
     "team_id":"st-vincent",
     "full_team":"St. Vincent",
     "season":2027,
-    "off":110.64,
+    "off":110.66,
     "def":99.6,
-    "rating":11.04,
+    "rating":11.06,
     "pace":70.19,
-    "wab":-1.214
+    "wab":-1.21
   },
   {
     "team_id":"staten-island",
@@ -50173,10 +50173,10 @@
     "team_id":"stevens",
     "full_team":"Stevens",
     "season":2027,
-    "off":110.67,
+    "off":110.68,
     "def":99.13,
-    "rating":11.54,
-    "pace":71.54,
+    "rating":11.55,
+    "pace":71.53,
     "wab":0.796
   },
   {
@@ -50323,11 +50323,11 @@
     "team_id":"stevenson",
     "full_team":"Stevenson",
     "season":2027,
-    "off":101.64,
-    "def":105.77,
-    "rating":-4.13,
+    "off":101.67,
+    "def":105.76,
+    "rating":-4.09,
     "pace":71.06,
-    "wab":-4.137
+    "wab":-4.133
   },
   {
     "team_id":"stockton",
@@ -50474,10 +50474,10 @@
     "full_team":"Stockton",
     "season":2027,
     "off":111.94,
-    "def":99.05,
-    "rating":12.89,
+    "def":99.04,
+    "rating":12.9,
     "pace":75.42,
-    "wab":1.42
+    "wab":1.423
   },
   {
     "team_id":"suffolk",
@@ -50623,11 +50623,11 @@
     "team_id":"suffolk",
     "full_team":"Suffolk",
     "season":2027,
-    "off":106.87,
-    "def":97.53,
-    "rating":9.34,
+    "off":106.86,
+    "def":97.54,
+    "rating":9.32,
     "pace":66.53,
-    "wab":-0.574
+    "wab":-0.577
   },
   {
     "team_id":"sul-ross-st",
@@ -50813,11 +50813,11 @@
     "team_id":"suny-canton",
     "full_team":"SUNY-Canton",
     "season":2027,
-    "off":98.49,
-    "def":111.06,
-    "rating":-12.56,
-    "pace":72.67,
-    "wab":-6.681
+    "off":98.54,
+    "def":111.12,
+    "rating":-12.58,
+    "pace":72.64,
+    "wab":-6.687
   },
   {
     "team_id":"suny-cobleskill",
@@ -50965,9 +50965,9 @@
     "season":2027,
     "off":91.54,
     "def":110.46,
-    "rating":-18.93,
+    "rating":-18.92,
     "pace":75.7,
-    "wab":-6.645
+    "wab":-6.644
   },
   {
     "team_id":"suny-delhi",
@@ -51044,10 +51044,10 @@
     "full_team":"SUNY Delhi",
     "season":2027,
     "off":93.38,
-    "def":107.02,
+    "def":107.03,
     "rating":-13.64,
     "pace":77.1,
-    "wab":-6.0
+    "wab":-6.002
   },
   {
     "team_id":"suny-geneseo",
@@ -51193,11 +51193,11 @@
     "team_id":"suny-geneseo",
     "full_team":"SUNY Geneseo",
     "season":2027,
-    "off":106.2,
-    "def":98.15,
-    "rating":8.05,
-    "pace":69.66,
-    "wab":-1.219
+    "off":106.19,
+    "def":98.13,
+    "rating":8.06,
+    "pace":69.67,
+    "wab":-1.217
   },
   {
     "team_id":"suny-maritime",
@@ -51344,10 +51344,10 @@
     "full_team":"SUNY-Maritime",
     "season":2027,
     "off":89.61,
-    "def":100.71,
-    "rating":-11.1,
+    "def":100.7,
+    "rating":-11.09,
     "pace":74.93,
-    "wab":-4.955
+    "wab":-4.954
   },
   {
     "team_id":"suny-new-paltz",
@@ -51494,10 +51494,10 @@
     "full_team":"SUNY New Paltz",
     "season":2027,
     "off":101.73,
-    "def":95.15,
-    "rating":6.58,
-    "pace":76.4,
-    "wab":-1.43
+    "def":95.16,
+    "rating":6.56,
+    "pace":76.42,
+    "wab":-1.434
   },
   {
     "team_id":"suny-old-westbury",
@@ -51643,11 +51643,11 @@
     "team_id":"suny-old-westbury",
     "full_team":"SUNY-Old Westbury",
     "season":2027,
-    "off":91.1,
-    "def":104.69,
-    "rating":-13.6,
-    "pace":72.51,
-    "wab":-3.805
+    "off":91.15,
+    "def":104.66,
+    "rating":-13.52,
+    "pace":72.52,
+    "wab":-3.759
   },
   {
     "team_id":"suny-oneonta",
@@ -51793,11 +51793,11 @@
     "team_id":"suny-oneonta",
     "full_team":"SUNY Oneonta",
     "season":2027,
-    "off":111.6,
-    "def":98.96,
-    "rating":12.64,
-    "pace":68.99,
-    "wab":-0.389
+    "off":111.51,
+    "def":98.95,
+    "rating":12.56,
+    "pace":69.01,
+    "wab":-0.396
   },
   {
     "team_id":"suny-potsdam",
@@ -51946,8 +51946,8 @@
     "off":100.44,
     "def":107.41,
     "rating":-6.97,
-    "pace":74.68,
-    "wab":-3.862
+    "pace":74.67,
+    "wab":-3.864
   },
   {
     "team_id":"suny-purchase",
@@ -52093,11 +52093,11 @@
     "team_id":"suny-purchase",
     "full_team":"SUNY-Purchase",
     "season":2027,
-    "off":93.76,
-    "def":99.54,
-    "rating":-5.78,
-    "pace":73.73,
-    "wab":-2.873
+    "off":93.12,
+    "def":99.75,
+    "rating":-6.63,
+    "pace":73.39,
+    "wab":-3.814
   },
   {
     "team_id":"sunyit",
@@ -52243,11 +52243,11 @@
     "team_id":"sunyit",
     "full_team":"SUNYIT",
     "season":2027,
-    "off":103.04,
-    "def":100.45,
-    "rating":2.59,
-    "pace":70.33,
-    "wab":0.457
+    "off":103.03,
+    "def":100.48,
+    "rating":2.55,
+    "pace":70.35,
+    "wab":0.449
   },
   {
     "team_id":"susquehanna",
@@ -52393,11 +52393,11 @@
     "team_id":"susquehanna",
     "full_team":"Susquehanna",
     "season":2027,
-    "off":107.91,
-    "def":104.85,
-    "rating":3.06,
-    "pace":70.91,
-    "wab":-2.661
+    "off":107.98,
+    "def":104.92,
+    "rating":3.05,
+    "pace":70.86,
+    "wab":-2.671
   },
   {
     "team_id":"swarthmore",
@@ -52543,11 +52543,11 @@
     "team_id":"swarthmore",
     "full_team":"Swarthmore",
     "season":2027,
-    "off":107.47,
+    "off":107.5,
     "def":98.61,
-    "rating":8.86,
-    "pace":72.78,
-    "wab":-0.426
+    "rating":8.89,
+    "pace":72.8,
+    "wab":-0.416
   },
   {
     "team_id":"tcnj",
@@ -52693,11 +52693,11 @@
     "team_id":"tcnj",
     "full_team":"TCNJ",
     "season":2027,
-    "off":103.56,
+    "off":103.57,
     "def":101.34,
-    "rating":2.22,
-    "pace":72.53,
-    "wab":-3.396
+    "rating":2.23,
+    "pace":72.52,
+    "wab":-3.392
   },
   {
     "team_id":"texas-dallas",
@@ -52963,11 +52963,11 @@
     "team_id":"texas-lutheran",
     "full_team":"Texas Lutheran",
     "season":2027,
-    "off":93.95,
-    "def":107.79,
-    "rating":-13.84,
+    "off":93.93,
+    "def":107.77,
+    "rating":-13.85,
     "pace":71.55,
-    "wab":-7.172
+    "wab":-7.173
   },
   {
     "team_id":"thiel",
@@ -53114,10 +53114,10 @@
     "full_team":"Thiel",
     "season":2027,
     "off":87.15,
-    "def":110.54,
-    "rating":-23.39,
+    "def":110.53,
+    "rating":-23.38,
     "pace":74.42,
-    "wab":-7.673
+    "wab":-7.672
   },
   {
     "team_id":"thomas",
@@ -53263,11 +53263,11 @@
     "team_id":"thomas",
     "full_team":"Thomas",
     "season":2027,
-    "off":91.47,
-    "def":109.4,
-    "rating":-17.93,
-    "pace":77.08,
-    "wab":-4.594
+    "off":91.44,
+    "def":109.47,
+    "rating":-18.03,
+    "pace":77.09,
+    "wab":-4.631
   },
   {
     "team_id":"thomas-more",
@@ -53493,11 +53493,11 @@
     "team_id":"transylvania",
     "full_team":"Transylvania",
     "season":2027,
-    "off":106.82,
-    "def":92.67,
-    "rating":14.16,
-    "pace":69.54,
-    "wab":1.619
+    "off":106.91,
+    "def":92.68,
+    "rating":14.23,
+    "pace":69.55,
+    "wab":1.66
   },
   {
     "team_id":"trine",
@@ -53643,11 +53643,11 @@
     "team_id":"trine",
     "full_team":"Trine",
     "season":2027,
-    "off":114.52,
-    "def":97.15,
-    "rating":17.37,
-    "pace":72.49,
-    "wab":-1.168
+    "off":114.36,
+    "def":96.28,
+    "rating":18.08,
+    "pace":72.56,
+    "wab":-1.358
   },
   {
     "team_id":"trinity-conn",
@@ -53793,11 +53793,11 @@
     "team_id":"trinity-conn",
     "full_team":"Trinity (Conn.)",
     "season":2027,
-    "off":114.43,
-    "def":80.33,
-    "rating":34.1,
-    "pace":69.96,
-    "wab":1.549
+    "off":114.5,
+    "def":80.3,
+    "rating":34.2,
+    "pace":69.98,
+    "wab":1.6
   },
   {
     "team_id":"trinity-texas",
@@ -53943,11 +53943,11 @@
     "team_id":"trinity-texas",
     "full_team":"Trinity (Texas)",
     "season":2027,
-    "off":112.97,
-    "def":95.73,
-    "rating":17.25,
-    "pace":73.35,
-    "wab":0.357
+    "off":112.9,
+    "def":95.67,
+    "rating":17.23,
+    "pace":73.37,
+    "wab":0.355
   },
   {
     "team_id":"tufts",
@@ -54093,11 +54093,11 @@
     "team_id":"tufts",
     "full_team":"Tufts",
     "season":2027,
-    "off":113.35,
-    "def":82.49,
-    "rating":30.86,
+    "off":113.34,
+    "def":82.43,
+    "rating":30.91,
     "pace":72.56,
-    "wab":3.133
+    "wab":3.159
   },
   {
     "team_id":"uc-santa-cruz",
@@ -54247,7 +54247,7 @@
     "def":100.28,
     "rating":4.91,
     "pace":71.6,
-    "wab":-1.448
+    "wab":-1.449
   },
   {
     "team_id":"union",
@@ -54393,11 +54393,11 @@
     "team_id":"union",
     "full_team":"Union",
     "season":2027,
-    "off":112.27,
+    "off":112.28,
     "def":96.89,
-    "rating":15.38,
+    "rating":15.39,
     "pace":71.67,
-    "wab":-0.393
+    "wab":-0.391
   },
   {
     "team_id":"university-of-dallas",
@@ -54543,10 +54543,10 @@
     "team_id":"university-of-dallas",
     "full_team":"University of Dallas",
     "season":2027,
-    "off":109.02,
-    "def":108.26,
+    "off":108.99,
+    "def":108.24,
     "rating":0.76,
-    "pace":66.24,
+    "pace":66.25,
     "wab":-3.14
   },
   {
@@ -54693,11 +54693,11 @@
     "team_id":"university-of-new-england",
     "full_team":"University of New England",
     "season":2027,
-    "off":89.94,
-    "def":112.21,
-    "rating":-22.27,
-    "pace":72.16,
-    "wab":-10.165
+    "off":89.92,
+    "def":112.24,
+    "rating":-22.32,
+    "pace":72.17,
+    "wab":-10.201
   },
   {
     "team_id":"university-of-the-ozarks",
@@ -54843,11 +54843,11 @@
     "team_id":"university-of-the-ozarks",
     "full_team":"University of the Ozarks",
     "season":2027,
-    "off":102.58,
+    "off":102.57,
     "def":110.9,
-    "rating":-8.32,
-    "pace":67.48,
-    "wab":-3.079
+    "rating":-8.33,
+    "pace":67.49,
+    "wab":-3.08
   },
   {
     "team_id":"ursinus",
@@ -54993,11 +54993,11 @@
     "team_id":"ursinus",
     "full_team":"Ursinus",
     "season":2027,
-    "off":112.13,
+    "off":112.14,
     "def":101.01,
-    "rating":11.12,
+    "rating":11.13,
     "pace":74.07,
-    "wab":0.091
+    "wab":0.093
   },
   {
     "team_id":"ut-tyler",
@@ -55223,11 +55223,11 @@
     "team_id":"utica",
     "full_team":"Utica",
     "season":2027,
-    "off":103.63,
+    "off":103.64,
     "def":108.51,
-    "rating":-4.88,
+    "rating":-4.87,
     "pace":73.3,
-    "wab":-3.287
+    "wab":-3.286
   },
   {
     "team_id":"uw-eau-claire",
@@ -55373,11 +55373,11 @@
     "team_id":"uw-eau-claire",
     "full_team":"UW-Eau Claire",
     "season":2027,
-    "off":117.34,
-    "def":101.44,
-    "rating":15.9,
-    "pace":69.45,
-    "wab":-1.264
+    "off":117.37,
+    "def":101.45,
+    "rating":15.93,
+    "pace":69.44,
+    "wab":-1.245
   },
   {
     "team_id":"uw-la-crosse",
@@ -55523,11 +55523,11 @@
     "team_id":"uw-la-crosse",
     "full_team":"UW-La Crosse",
     "season":2027,
-    "off":121.94,
-    "def":99.05,
-    "rating":22.89,
+    "off":121.96,
+    "def":99.13,
+    "rating":22.83,
     "pace":71.5,
-    "wab":0.032
+    "wab":0.015
   },
   {
     "team_id":"uw-oshkosh",
@@ -55673,11 +55673,11 @@
     "team_id":"uw-oshkosh",
     "full_team":"UW-Oshkosh",
     "season":2027,
-    "off":111.78,
-    "def":93.93,
-    "rating":17.86,
-    "pace":74.1,
-    "wab":0.833
+    "off":112.32,
+    "def":93.86,
+    "rating":18.46,
+    "pace":73.8,
+    "wab":1.331
   },
   {
     "team_id":"uw-platteville",
@@ -55823,11 +55823,11 @@
     "team_id":"uw-platteville",
     "full_team":"UW-Platteville",
     "season":2027,
-    "off":113.81,
-    "def":97.4,
-    "rating":16.4,
+    "off":113.84,
+    "def":97.42,
+    "rating":16.42,
     "pace":70.27,
-    "wab":-0.583
+    "wab":-0.581
   },
   {
     "team_id":"uw-river-falls",
@@ -55973,11 +55973,11 @@
     "team_id":"uw-river-falls",
     "full_team":"UW-River Falls",
     "season":2027,
-    "off":108.18,
-    "def":98.46,
-    "rating":9.71,
-    "pace":67.8,
-    "wab":-0.109
+    "off":108.19,
+    "def":98.5,
+    "rating":9.68,
+    "pace":67.81,
+    "wab":-0.114
   },
   {
     "team_id":"uw-stevens-point",
@@ -56123,11 +56123,11 @@
     "team_id":"uw-stevens-point",
     "full_team":"UW-Stevens Point",
     "season":2027,
-    "off":115.66,
-    "def":92.46,
-    "rating":23.21,
-    "pace":67.27,
-    "wab":0.955
+    "off":116.93,
+    "def":91.72,
+    "rating":25.21,
+    "pace":66.68,
+    "wab":1.205
   },
   {
     "team_id":"uw-stout",
@@ -56273,9 +56273,9 @@
     "team_id":"uw-stout",
     "full_team":"UW-Stout",
     "season":2027,
-    "off":112.94,
-    "def":99.16,
-    "rating":13.77,
+    "off":112.93,
+    "def":99.15,
+    "rating":13.78,
     "pace":68.56,
     "wab":-0.261
   },
@@ -56423,11 +56423,11 @@
     "team_id":"uw-superior",
     "full_team":"UW-Superior",
     "season":2027,
-    "off":106.23,
-    "def":107.53,
-    "rating":-1.31,
+    "off":106.25,
+    "def":107.58,
+    "rating":-1.34,
     "pace":67.18,
-    "wab":-2.878
+    "wab":-2.893
   },
   {
     "team_id":"uw-whitewater",
@@ -56574,10 +56574,10 @@
     "full_team":"UW-Whitewater",
     "season":2027,
     "off":115.99,
-    "def":96.71,
-    "rating":19.28,
-    "pace":67.18,
-    "wab":0.927
+    "def":96.73,
+    "rating":19.25,
+    "pace":67.19,
+    "wab":0.921
   },
   {
     "team_id":"valley-forge",
@@ -56983,11 +56983,11 @@
     "team_id":"wabash",
     "full_team":"Wabash",
     "season":2027,
-    "off":109.64,
-    "def":96.29,
-    "rating":13.35,
+    "off":109.66,
+    "def":96.16,
+    "rating":13.5,
     "pace":67.1,
-    "wab":-0.151
+    "wab":-0.13
   },
   {
     "team_id":"warren-wilson",
@@ -57044,10 +57044,10 @@
     "full_team":"Warren Wilson",
     "season":2027,
     "off":90.45,
-    "def":110.44,
-    "rating":-19.99,
+    "def":110.45,
+    "rating":-20.0,
     "pace":74.63,
-    "wab":-4.562
+    "wab":-4.561
   },
   {
     "team_id":"wartburg",
@@ -57193,11 +57193,11 @@
     "team_id":"wartburg",
     "full_team":"Wartburg",
     "season":2027,
-    "off":109.59,
+    "off":109.58,
     "def":101.69,
-    "rating":7.9,
-    "pace":72.14,
-    "wab":-0.359
+    "rating":7.89,
+    "pace":72.13,
+    "wab":-0.36
   },
   {
     "team_id":"washington-and-jefferson",
@@ -57343,11 +57343,11 @@
     "team_id":"washington-and-jefferson",
     "full_team":"Washington and Jefferson",
     "season":2027,
-    "off":102.99,
-    "def":101.06,
+    "off":102.97,
+    "def":101.04,
     "rating":1.93,
     "pace":76.71,
-    "wab":-2.613
+    "wab":-2.619
   },
   {
     "team_id":"washington-and-lee",
@@ -57493,11 +57493,11 @@
     "team_id":"washington-and-lee",
     "full_team":"Washington and Lee",
     "season":2027,
-    "off":102.8,
-    "def":100.09,
+    "off":102.82,
+    "def":100.11,
     "rating":2.71,
     "pace":68.24,
-    "wab":-1.521
+    "wab":-1.515
   },
   {
     "team_id":"washington-college",
@@ -57644,10 +57644,10 @@
     "full_team":"Washington College",
     "season":2027,
     "off":93.97,
-    "def":105.82,
-    "rating":-11.86,
+    "def":105.81,
+    "rating":-11.84,
     "pace":74.34,
-    "wab":-2.72
+    "wab":-2.719
   },
   {
     "team_id":"washington-u",
@@ -57794,10 +57794,10 @@
     "full_team":"Washington U.",
     "season":2027,
     "off":117.84,
-    "def":88.64,
-    "rating":29.2,
-    "pace":71.81,
-    "wab":2.315
+    "def":88.63,
+    "rating":29.21,
+    "pace":71.8,
+    "wab":2.317
   },
   {
     "team_id":"waynesburg",
@@ -57943,11 +57943,11 @@
     "team_id":"waynesburg",
     "full_team":"Waynesburg",
     "season":2027,
-    "off":91.57,
-    "def":110.24,
-    "rating":-18.66,
+    "off":91.58,
+    "def":110.23,
+    "rating":-18.65,
     "pace":73.91,
-    "wab":-6.803
+    "wab":-6.801
   },
   {
     "team_id":"webster",
@@ -58093,11 +58093,11 @@
     "team_id":"webster",
     "full_team":"Webster",
     "season":2027,
-    "off":98.98,
-    "def":95.96,
-    "rating":3.03,
+    "off":98.99,
+    "def":95.97,
+    "rating":3.02,
     "pace":72.48,
-    "wab":-2.312
+    "wab":-2.306
   },
   {
     "team_id":"wells",
@@ -58363,11 +58363,11 @@
     "team_id":"wentworth",
     "full_team":"Wentworth",
     "season":2027,
-    "off":99.29,
-    "def":108.49,
-    "rating":-9.2,
-    "pace":71.87,
-    "wab":-4.206
+    "off":98.61,
+    "def":109.42,
+    "rating":-10.82,
+    "pace":71.85,
+    "wab":-5.099
   },
   {
     "team_id":"wesley",
@@ -58603,11 +58603,11 @@
     "team_id":"wesleyan",
     "full_team":"Wesleyan",
     "season":2027,
-    "off":120.15,
+    "off":120.18,
     "def":97.4,
-    "rating":22.75,
-    "pace":68.54,
-    "wab":1.339
+    "rating":22.78,
+    "pace":68.56,
+    "wab":1.348
   },
   {
     "team_id":"western-connecticut",
@@ -58753,11 +58753,11 @@
     "team_id":"western-connecticut",
     "full_team":"Western Connecticut",
     "season":2027,
-    "off":98.3,
-    "def":89.8,
-    "rating":8.5,
-    "pace":72.66,
-    "wab":-0.783
+    "off":99.01,
+    "def":88.41,
+    "rating":10.6,
+    "pace":72.51,
+    "wab":-0.604
   },
   {
     "team_id":"western-new-england",
@@ -58903,11 +58903,11 @@
     "team_id":"western-new-england",
     "full_team":"Western New England",
     "season":2027,
-    "off":116.08,
-    "def":90.55,
-    "rating":25.53,
-    "pace":70.36,
-    "wab":2.584
+    "off":116.02,
+    "def":90.47,
+    "rating":25.55,
+    "pace":70.35,
+    "wab":2.582
   },
   {
     "team_id":"westfield-state",
@@ -59053,11 +59053,11 @@
     "team_id":"westfield-state",
     "full_team":"Westfield State",
     "season":2027,
-    "off":102.79,
-    "def":99.03,
-    "rating":3.76,
-    "pace":72.26,
-    "wab":-2.382
+    "off":102.73,
+    "def":99.01,
+    "rating":3.73,
+    "pace":72.27,
+    "wab":-2.35
   },
   {
     "team_id":"westminster-mo",
@@ -59207,7 +59207,7 @@
     "def":112.9,
     "rating":-17.45,
     "pace":72.98,
-    "wab":-7.404
+    "wab":-7.4
   },
   {
     "team_id":"westminster-pa",
@@ -59353,11 +59353,11 @@
     "team_id":"westminster-pa",
     "full_team":"Westminster (Pa.)",
     "season":2027,
-    "off":108.96,
-    "def":102.68,
-    "rating":6.28,
+    "off":108.97,
+    "def":102.67,
+    "rating":6.29,
     "pace":71.48,
-    "wab":0.653
+    "wab":0.656
   },
   {
     "team_id":"wheaton-ill",
@@ -59503,11 +59503,11 @@
     "team_id":"wheaton-ill",
     "full_team":"Wheaton (Ill.)",
     "season":2027,
-    "off":115.97,
-    "def":93.26,
-    "rating":22.71,
+    "off":115.98,
+    "def":93.33,
+    "rating":22.65,
     "pace":71.97,
-    "wab":2.445
+    "wab":2.409
   },
   {
     "team_id":"wheaton-mass",
@@ -59655,9 +59655,9 @@
     "season":2027,
     "off":101.83,
     "def":97.67,
-    "rating":4.16,
+    "rating":4.15,
     "pace":70.72,
-    "wab":-2.508
+    "wab":-2.509
   },
   {
     "team_id":"wheelock",
@@ -59875,7 +59875,7 @@
     "season":2027,
     "off":99.87,
     "def":107.17,
-    "rating":-7.31,
+    "rating":-7.3,
     "pace":67.82,
     "wab":-5.036
   },
@@ -60173,11 +60173,11 @@
     "team_id":"whitworth",
     "full_team":"Whitworth",
     "season":2027,
-    "off":106.99,
+    "off":107.0,
     "def":102.81,
-    "rating":4.18,
-    "pace":72.96,
-    "wab":-2.338
+    "rating":4.19,
+    "pace":72.95,
+    "wab":-2.337
   },
   {
     "team_id":"widener",
@@ -60323,11 +60323,11 @@
     "team_id":"widener",
     "full_team":"Widener",
     "season":2027,
-    "off":104.57,
-    "def":97.18,
-    "rating":7.39,
-    "pace":71.68,
-    "wab":0.566
+    "off":104.55,
+    "def":97.08,
+    "rating":7.47,
+    "pace":71.69,
+    "wab":0.61
   },
   {
     "team_id":"wilkes",
@@ -60473,11 +60473,11 @@
     "team_id":"wilkes",
     "full_team":"Wilkes",
     "season":2027,
-    "off":103.3,
-    "def":99.52,
-    "rating":3.78,
-    "pace":68.64,
-    "wab":-1.745
+    "off":103.18,
+    "def":99.57,
+    "rating":3.61,
+    "pace":68.63,
+    "wab":-1.772
   },
   {
     "team_id":"willamette",
@@ -60625,7 +60625,7 @@
     "season":2027,
     "off":105.41,
     "def":97.59,
-    "rating":7.83,
+    "rating":7.82,
     "pace":76.45,
     "wab":-2.464
   },
@@ -60774,10 +60774,10 @@
     "full_team":"William Paterson",
     "season":2027,
     "off":89.43,
-    "def":102.41,
-    "rating":-12.98,
-    "pace":72.61,
-    "wab":-3.709
+    "def":102.4,
+    "rating":-12.97,
+    "pace":72.6,
+    "wab":-3.708
   },
   {
     "team_id":"william-peace",
@@ -60903,11 +60903,11 @@
     "team_id":"william-peace",
     "full_team":"William Peace",
     "season":2027,
-    "off":93.92,
+    "off":93.85,
     "def":109.77,
-    "rating":-15.85,
+    "rating":-15.92,
     "pace":69.91,
-    "wab":-3.964
+    "wab":-3.997
   },
   {
     "team_id":"williams",
@@ -61054,10 +61054,10 @@
     "full_team":"Williams",
     "season":2027,
     "off":107.39,
-    "def":93.94,
-    "rating":13.45,
+    "def":93.96,
+    "rating":13.43,
     "pace":69.53,
-    "wab":-0.684
+    "wab":-0.689
   },
   {
     "team_id":"wilmington",
@@ -61203,11 +61203,11 @@
     "team_id":"wilmington",
     "full_team":"Wilmington",
     "season":2027,
-    "off":107.94,
-    "def":97.41,
-    "rating":10.53,
+    "off":107.96,
+    "def":97.39,
+    "rating":10.57,
     "pace":74.67,
-    "wab":-1.251
+    "wab":-1.246
   },
   {
     "team_id":"wilson",
@@ -61323,11 +61323,11 @@
     "team_id":"wilson",
     "full_team":"Wilson",
     "season":2027,
-    "off":90.9,
+    "off":90.94,
     "def":113.88,
-    "rating":-22.98,
-    "pace":76.17,
-    "wab":-8.115
+    "rating":-22.95,
+    "pace":76.16,
+    "wab":-8.104
   },
   {
     "team_id":"wisconsin-lutheran",
@@ -61473,11 +61473,11 @@
     "team_id":"wisconsin-lutheran",
     "full_team":"Wisconsin Lutheran",
     "season":2027,
-    "off":105.24,
-    "def":96.72,
-    "rating":8.52,
+    "off":105.23,
+    "def":96.73,
+    "rating":8.5,
     "pace":72.4,
-    "wab":-0.304
+    "wab":-0.306
   },
   {
     "team_id":"wittenberg",
@@ -61623,11 +61623,11 @@
     "team_id":"wittenberg",
     "full_team":"Wittenberg",
     "season":2027,
-    "off":105.13,
-    "def":103.54,
-    "rating":1.59,
+    "off":105.15,
+    "def":103.53,
+    "rating":1.62,
     "pace":68.14,
-    "wab":-4.362
+    "wab":-4.351
   },
   {
     "team_id":"wooster",
@@ -61774,10 +61774,10 @@
     "full_team":"Wooster",
     "season":2027,
     "off":103.86,
-    "def":112.01,
-    "rating":-8.15,
+    "def":112.0,
+    "rating":-8.14,
     "pace":70.43,
-    "wab":-4.534
+    "wab":-4.533
   },
   {
     "team_id":"worcester-state",
@@ -61923,11 +61923,11 @@
     "team_id":"worcester-state",
     "full_team":"Worcester State",
     "season":2027,
-    "off":103.76,
+    "off":103.77,
     "def":106.15,
-    "rating":-2.39,
+    "rating":-2.38,
     "pace":71.42,
-    "wab":-3.902
+    "wab":-3.901
   },
   {
     "team_id":"wpi",
@@ -62073,11 +62073,11 @@
     "team_id":"wpi",
     "full_team":"WPI",
     "season":2027,
-    "off":108.76,
-    "def":90.77,
-    "rating":17.98,
-    "pace":67.17,
-    "wab":1.008
+    "off":108.79,
+    "def":90.75,
+    "rating":18.04,
+    "pace":67.18,
+    "wab":1.015
   },
   {
     "team_id":"yeshiva",
@@ -62223,11 +62223,11 @@
     "team_id":"yeshiva",
     "full_team":"Yeshiva",
     "season":2027,
-    "off":101.68,
-    "def":105.96,
-    "rating":-4.28,
-    "pace":74.58,
-    "wab":-3.543
+    "off":101.9,
+    "def":105.32,
+    "rating":-3.42,
+    "pace":74.24,
+    "wab":-3.449
   },
   {
     "team_id":"york-n-y",
@@ -62373,11 +62373,11 @@
     "team_id":"york-n-y",
     "full_team":"York (N.Y.)",
     "season":2027,
-    "off":85.59,
-    "def":110.12,
-    "rating":-24.52,
-    "pace":74.44,
-    "wab":-8.405
+    "off":85.58,
+    "def":110.13,
+    "rating":-24.55,
+    "pace":74.46,
+    "wab":-8.409
   },
   {
     "team_id":"york-pa",
@@ -62523,10 +62523,10 @@
     "team_id":"york-pa",
     "full_team":"York (Pa.)",
     "season":2027,
-    "off":108.83,
+    "off":108.84,
     "def":101.72,
-    "rating":7.11,
-    "pace":68.61,
+    "rating":7.12,
+    "pace":68.6,
     "wab":-1.298
   }
 ]
