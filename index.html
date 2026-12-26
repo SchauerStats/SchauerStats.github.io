@@ -1458,7 +1458,6 @@ function ConfBidsBox({ confName, confId }) {
 
   const expected = rows.reduce((s, r) => s + r.b * r.p, 0);
   const likely = rows.reduce((best, r) => r.p > best.p ? r : best, rows[0]);
-  const multi = rows.filter(r => r.b >= 2).reduce((s, r) => s + r.p, 0);
 
   const narrow = window.matchMedia('(max-width:680px)').matches;
   const W = narrow ? 360 : 560, H = narrow ? 150 : 155, P = { t:16, r:6, b:28, l:32 };
@@ -1470,12 +1469,11 @@ function ConfBidsBox({ confName, confId }) {
 
   return (
     <div className="cbox" style={{marginTop:'1.2rem'}}>
-      <div className="box-hdr"><span>NCAA Tournament Bids</span></div>
+      <div className="box-hdr"><span>NPI Simulations</span></div>
       <div className="box-body">
         <div className="npi-sum">
           <span>Expected Bids<b>{expected.toFixed(2)}</b></span>
           <span>Most Likely<b>{likely.b}</b></span>
-          <span>2+ Bids<b>{pct(multi)}</b></span>
         </div>
         <svg viewBox={`0 0 ${W} ${H}`} style={{width:'100%',display:'block'}} xmlns="http://www.w3.org/2000/svg">
           {[0,0.25,0.5,0.75,1].map(t => (
