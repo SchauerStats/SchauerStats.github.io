@@ -23,6 +23,10 @@
   <script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
   <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
   <script src="https://unpkg.com/@babel/standalone@7.23.5/babel.min.js"></script>
+  <!-- Map projection + US state outlines (Census boundaries via us-atlas) for conference maps -->
+  <script src="https://cdn.jsdelivr.net/npm/d3-array@3"></script>
+  <script src="https://cdn.jsdelivr.net/npm/d3-geo@3"></script>
+  <script src="https://cdn.jsdelivr.net/npm/topojson-client@3"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
@@ -1433,7 +1437,10 @@ function ConferencePage({ confId, nav }) {
           </table>
         </div>
       </div>
-      <ConfBidsBox confName={conf.conference} confId={confId} />
+      <div className="two-col" style={{marginTop:'1.2rem'}}>
+        <ConfBidsBox confName={conf.conference} confId={confId} />
+        <ConfMapBox teams={confTeams} nav={nav} />
+      </div>
     </div>
   );
 }
@@ -1470,7 +1477,6 @@ function ConfBidsBox({ confName, confId }) {
   const yS = p => P.t + (1 - p) * iH;
 
   return (
-    <div className="two-col" style={{marginTop:'1.2rem'}}>
     <div className="cbox">
       <div className="box-hdr"><span>NPI Simulations</span></div>
       <div className="box-body">
@@ -1504,7 +1510,212 @@ function ConfBidsBox({ confName, confId }) {
         <div className="npi-note">X-axis = number of NCAA tournament bids (auto bid + at-large) the conference receives in the simulations. Only outcomes with at least a 1% chance are shown.</div>
       </div>
     </div>
-    <div>{/* right column: reserved for a future visual */}</div>
+  );
+}
+
+// CONFERENCE MAP (school_locations.json + US state outlines)
+// No zoom or pan: the map is fitted to the conference's schools when the page loads.
+// school_locations.json rows: { team_id, team, lat, lon }. Matched on team_id, then on team name.
+const STATES_URL = 'https://cdn.jsdelivr.net/npm/us-atlas@3/states-10m.json';
+let _statesPromise = null;
+function useStates() {
+  const [states, setStates] = useState(null);
+  useEffect(() => {
+    let cancelled = false;
+    if (!window.d3 || !window.d3.geoPath || !window.topojson) return;
+    if (!_statesPromise) {
+      _statesPromise = fetch(STATES_URL)
+        .then(r => { if (!r.ok) throw new Error('states'); return r.json(); })
+        .then(us => topojson.feature(us, us.objects.states).features)
+        .catch(() => { _statesPromise = null; return null; });
+    }
+    _statesPromise.then(f => { if (!cancelled) setStates(f); });
+    return () => { cancelled = true; };
+  }, []);
+  return states;
+}
+
+// LABEL PLACEMENT for conference maps: no label touches another label, a dot, a leader line or the map edge.
+// Tries spots right next to each dot first, then farther out with a thin leader line.
+// Any school that still has no room gets a number in its dot and a key under the map.
+function placeLabels(dots, W, H, measure) {
+  const FS = 10.5, PAD = 2, DOT_R = 6.5, EDGE = 3;
+  const boxes = [];   // placed label boxes
+  const lines = [];   // placed leader segments
+  const hitBox = (a, b) => a.x0 < b.x1 && a.x1 > b.x0 && a.y0 < b.y1 && a.y1 > b.y0;
+  const segBox = (s, b) => {           // does segment s cross box b? (sampled)
+    for (let t = 0; t <= 1; t += 0.05) {
+      const x = s.x0 + (s.x1 - s.x0) * t, y = s.y0 + (s.y1 - s.y0) * t;
+      if (x > b.x0 && x < b.x1 && y > b.y0 && y < b.y1) return true;
+    }
+    return false;
+  };
+  const segSeg = (a, b) => {
+    const d = (p, q, r) => (q.x - p.x) * (r.y - p.y) - (q.y - p.y) * (r.x - p.x);
+    const A = {x:a.x0,y:a.y0}, B = {x:a.x1,y:a.y1}, C = {x:b.x0,y:b.y0}, D = {x:b.x1,y:b.y1};
+    return d(A,B,C) * d(A,B,D) < 0 && d(C,D,A) * d(C,D,B) < 0;
+  };
+  const segDot = (s, p) => {           // does segment s pass through another dot?
+    const vx = s.x1 - s.x0, vy = s.y1 - s.y0, L = vx * vx + vy * vy || 1;
+    const t = Math.max(0, Math.min(1, ((p[0] - s.x0) * vx + (p[1] - s.y0) * vy) / L));
+    return Math.hypot(s.x0 + vx * t - p[0], s.y0 + vy * t - p[1]) < DOT_R;
+  };
+  const dotBox = (p) => ({ x0: p[0] - DOT_R, x1: p[0] + DOT_R, y0: p[1] - DOT_R, y1: p[1] + DOT_R });
+
+  // Most crowded dots choose first, while there is still room around them
+  const crowd = d => dots.filter(o => o !== d && Math.hypot(o.xy[0] - d.xy[0], o.xy[1] - d.xy[1]) < 90).length;
+  const order = [...dots].sort((a, b) => crowd(b) - crowd(a) || a.xy[1] - b.xy[1]);
+
+  const radii = [9, 14, 20, 27, 35, 44, 54, 65, 77, 90, 104, 120, 138, 158];
+  const angles = [0, 180, -20, 20, 160, -160, -40, 40, 140, -140, -60, 60, 120, -120, -90, 90, -75, 75, -105, 105, -10, 10, 170, -170, -30, 30, 150, -150, -50, 50, 130, -130];
+  const out = new Map();
+  const unplaced = [];
+
+  for (const d of order) {
+    const w = measure(d.name, FS) + PAD * 2, h = FS + PAD * 2;
+    const [cx, cy] = d.xy;
+    let found = null;
+    outer:
+    for (const r of radii) {
+      for (const deg of angles) {
+        const a = deg * Math.PI / 180, ax = cx + r * Math.cos(a), ay = cy - r * Math.sin(a);
+        const c = Math.cos(a), s = Math.sin(a);
+        const x0 = c > 0.3 ? ax : c < -0.3 ? ax - w : ax - w / 2;
+        const y0 = s > 0.5 ? ay - h : s < -0.5 ? ay : ay - h / 2;
+        const box = { x0, x1: x0 + w, y0, y1: y0 + h };
+        if (box.x0 < EDGE || box.y0 < EDGE || box.x1 > W - EDGE || box.y1 > H - EDGE) continue;
+        if (boxes.some(b => hitBox(box, b))) continue;
+        if (dots.some(o => hitBox(box, dotBox(o.xy)))) continue;
+        if (lines.some(l => segBox(l, box))) continue;
+        // A label must read as belonging to its own dot: without a leader line it has to sit
+        // clearly closer to its own dot than to any other dot
+        const gap = (p) => Math.hypot(Math.max(box.x0 - p[0], 0, p[0] - box.x1), Math.max(box.y0 - p[1], 0, p[1] - box.y1));
+        const own = gap(d.xy);
+        const nearestOther = Math.min(Infinity, ...dots.filter(o => o !== d).map(o => gap(o.xy)));
+        let lead = null;
+        if (r <= 10 && own > nearestOther * 0.8) continue;
+        if (r > 10) {
+          // leader from the dot's edge to the nearest point of the label box
+          const nx = Math.max(box.x0, Math.min(cx, box.x1)), ny = Math.max(box.y0, Math.min(cy, box.y1));
+          const dist = Math.hypot(nx - cx, ny - cy) || 1;
+          lead = { x0: cx + (nx - cx) / dist * 5.5, y0: cy + (ny - cy) / dist * 5.5, x1: nx, y1: ny };
+          if (boxes.some(b => segBox(lead, b))) continue;
+          if (lines.some(l => segSeg(lead, l))) continue;
+          // dots practically on top of this one can't be avoided by a line leaving it, so skip those
+          if (dots.some(o => o !== d && Math.hypot(o.xy[0] - cx, o.xy[1] - cy) > DOT_R * 2 && segDot(lead, o.xy))) continue;
+        }
+        found = { box, lead };
+        break outer;
+      }
+    }
+    if (found) {
+      boxes.push(found.box);
+      if (found.lead) lines.push(found.lead);
+      out.set(d.id, { x: found.box.x0 + PAD, y: found.box.y1 - PAD - 2, lead: found.lead, box: found.box });
+    } else {
+      unplaced.push(d);
+    }
+  }
+  // Numbered fallback, in west-to-east order so the key is easy to scan
+  unplaced.sort((a, b) => a.xy[0] - b.xy[0]).forEach((d, i) => out.set(d.id, { num: i + 1 }));
+  return { labels: out, fontSize: FS, boxes, lines };
+}
+
+// Text width in SVG units, measured with the page's label font (small safety margin)
+const _measureCtx = document.createElement('canvas').getContext('2d');
+function measureLabel(text, size) {
+  _measureCtx.font = `500 ${size}px 'IBM Plex Sans', sans-serif`;
+  return _measureCtx.measureText(text).width * 1.04;
+}
+
+function ConfMapBox({ teams, nav }) {
+  const { data } = useData('school_locations.json');
+  const states = useStates();
+  // Re-measure labels once the web font has loaded, so the spacing uses the real text widths
+  const [fontTick, setFontTick] = useState(0);
+  useEffect(() => {
+    let live = true;
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { if (live) setFontTick(t => t + 1); });
+    return () => { live = false; };
+  }, []);
+  const pts = useMemo(() => {
+    const locs = data && Array.isArray(data[0]) ? data[0] : [];
+    const byId = new Map(), byName = new Map();
+    locs.forEach(l => {
+      if (l.lat == null || l.lon == null) return;
+      if (l.team_id != null) byId.set(String(l.team_id), l);
+      if (l.team) byName.set(String(l.team).toLowerCase(), l);
+    });
+    return teams.map(t => {
+      const l = byId.get(String(t.team_id)) || byName.get(String(t.full_team).toLowerCase());
+      return l ? { id: t.team_id, name: t.full_team, lon: +l.lon, lat: +l.lat } : null;
+    }).filter(Boolean);
+  }, [data, teams]);
+
+  const narrow = window.matchMedia('(max-width:680px)').matches;
+  const W = narrow ? 380 : 560, H = 340, pad = narrow ? 18 : 22;
+
+  const layout = useMemo(() => {
+    if (!pts.length || !states) return null;
+    // Bounding box of the schools, widened a little so clustered conferences still show context
+    const lons = pts.map(p => p.lon), lats = pts.map(p => p.lat);
+    let [x0, x1, y0, y1] = [Math.min(...lons), Math.max(...lons), Math.min(...lats), Math.max(...lats)];
+    const minLon = 1.6, minLat = 1.0;
+    if (x1 - x0 < minLon) { const c = (x0 + x1) / 2; x0 = c - minLon / 2; x1 = c + minLon / 2; }
+    if (y1 - y0 < minLat) { const c = (y0 + y1) / 2; y0 = c - minLat / 2; y1 = c + minLat / 2; }
+    const mx = (x1 - x0) * 0.08, my = (y1 - y0) * 0.08;
+    x0 -= mx; x1 += mx; y0 -= my; y1 += my;
+    const frame = { type: 'MultiPoint', coordinates: [
+      [x0, y0], [x1, y0], [x0, y1], [x1, y1], [(x0 + x1) / 2, y0], [(x0 + x1) / 2, y1],
+    ] };
+    const projection = d3.geoAlbers()
+      .rotate([-(x0 + x1) / 2, 0]).center([0, (y0 + y1) / 2])
+      .fitExtent([[pad, pad], [W - pad, H - pad]], frame);
+    const path = d3.geoPath(projection);
+    const dots = pts.map(p => ({ ...p, xy: projection([p.lon, p.lat]) }))
+      .filter(p => p.xy).sort((a, b) => a.xy[1] - b.xy[1]);
+    const placed = placeLabels(dots, W, H, measureLabel);
+    return { path, dots, ...placed };
+  }, [pts, states, W, pad, fontTick]);
+
+  if (!layout) return null;
+  const { path, dots, labels, fontSize } = layout;
+  const numbered = dots.filter(d => labels.get(d.id) && labels.get(d.id).num)
+    .sort((a, b) => labels.get(a.id).num - labels.get(b.id).num);
+
+  return (
+    <div className="cbox">
+      <div className="box-hdr"><span>School Locations</span></div>
+      <div className="box-body">
+        <svg viewBox={`0 0 ${W} ${H}`} style={{width:'100%',display:'block',background:'#F7FAFC',borderRadius:6}} xmlns="http://www.w3.org/2000/svg">
+          {states.map((f, i) => (
+            <path key={f.id || i} d={path(f) || ''} fill="#E3EAF1" stroke="#B9C6D3" strokeWidth="0.8" strokeLinejoin="round"/>
+          ))}
+          {dots.map(p => {
+            const l = labels.get(p.id);
+            return l && l.lead ? <line key={'l' + p.id} x1={l.lead.x0} y1={l.lead.y0} x2={l.lead.x1} y2={l.lead.y1} stroke="#5A7080" strokeWidth="0.8"/> : null;
+          })}
+          {dots.map(p => {
+            const l = labels.get(p.id) || {};
+            return (
+              <g key={p.id} style={{cursor:'pointer'}} onClick={() => nav(`#/team/${p.id}`)}>
+                <title>{p.name}</title>
+                <circle cx={p.xy[0]} cy={p.xy[1]} r="5" fill="#081F2C" stroke="#00AEEF" strokeWidth="1.5"/>
+                {l.num
+                  ? <text x={p.xy[0]} y={p.xy[1] + 2.4} textAnchor="middle" fontSize="6.5" fontWeight="600" fill="#fff" fontFamily="'IBM Plex Sans',sans-serif">{l.num}</text>
+                  : <text x={l.x} y={l.y} fontSize={fontSize} fontWeight="500" fill="#0D1B26" fontFamily="'IBM Plex Sans',sans-serif"
+                      stroke="#F7FAFC" strokeWidth="3" strokeLinejoin="round" style={{paintOrder:'stroke'}}>{p.name}</text>}
+              </g>
+            );
+          })}
+        </svg>
+        {numbered.length > 0 && (
+          <div className="npi-note" style={{color:'var(--navy)'}}>
+            {numbered.map(d => <span key={d.id} style={{marginRight:'.8rem',whiteSpace:'nowrap'}}><b>{labels.get(d.id).num}</b> {d.name}</span>)}
+          </div>
+        )}
+        <div className="npi-note">Click a school to open its team page.{pts.length < teams.length ? ' ' + (teams.length - pts.length) + ' school(s) missing a location.' : ''}</div>
+      </div>
     </div>
   );
 }
