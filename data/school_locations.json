@@ -1,0 +1,2032 @@
+[
+ {
+  "team": "Randolph-Macon",
+  "lat": 37.76043,
+  "lon": -77.478416
+ },
+ {
+  "team": "Trinity (Conn.)",
+  "lat": 41.747451,
+  "lon": -72.690882
+ },
+ {
+  "team": "St. Thomas (Texas)",
+  "lat": 29.736438,
+  "lon": -95.393102
+ },
+ {
+  "team": "Mary Washington",
+  "lat": 38.302492,
+  "lon": -77.476055
+ },
+ {
+  "team": "Tufts",
+  "lat": 42.40855,
+  "lon": -71.118293
+ },
+ {
+  "team": "Roanoke",
+  "lat": 37.294861,
+  "lon": -80.055467
+ },
+ {
+  "team": "Gustavus Adolphus",
+  "lat": 44.323626,
+  "lon": -93.972196
+ },
+ {
+  "team": "Washington U.",
+  "lat": 38.647929,
+  "lon": -90.310604
+ },
+ {
+  "team": "Claremont-Mudd-Scripps",
+  "lat": 34.102154,
+  "lon": -117.711188
+ },
+ {
+  "team": "UW-Stevens Point",
+  "lat": 44.529582,
+  "lon": -89.570934
+ },
+ {
+  "team": "St. John's",
+  "lat": 45.580075,
+  "lon": -94.393621
+ },
+ {
+  "team": "New York University",
+  "lat": 40.729452,
+  "lon": -73.997264
+ },
+ {
+  "team": "Johns Hopkins",
+  "lat": 39.328977,
+  "lon": -76.621595
+ },
+ {
+  "team": "Western New England",
+  "lat": 42.115017,
+  "lon": -72.520466
+ },
+ {
+  "team": "Hope",
+  "lat": 42.787247,
+  "lon": -86.100971
+ },
+ {
+  "team": "Christopher Newport",
+  "lat": 37.062495,
+  "lon": -76.494364
+ },
+ {
+  "team": "St. Norbert",
+  "lat": 44.44483,
+  "lon": -88.067812
+ },
+ {
+  "team": "Wesleyan",
+  "lat": 41.554665,
+  "lon": -72.657146
+ },
+ {
+  "team": "Carthage",
+  "lat": 42.622969,
+  "lon": -87.820924
+ },
+ {
+  "team": "Wheaton (Ill.)",
+  "lat": 41.870176,
+  "lon": -88.099643
+ },
+ {
+  "team": "UW-La Crosse",
+  "lat": 43.81568,
+  "lon": -91.23186
+ },
+ {
+  "team": "Olivet",
+  "lat": 42.442891,
+  "lon": -84.923891
+ },
+ {
+  "team": "Redlands",
+  "lat": 34.064218,
+  "lon": -117.163218
+ },
+ {
+  "team": "Chicago",
+  "lat": 41.787994,
+  "lon": -87.599539
+ },
+ {
+  "team": "Elmhurst",
+  "lat": 41.897164,
+  "lon": -87.945369
+ },
+ {
+  "team": "Trinity (Texas)",
+  "lat": 29.462682,
+  "lon": -98.48186
+ },
+ {
+  "team": "Emory",
+  "lat": 33.790183,
+  "lon": -84.325512
+ },
+ {
+  "team": "UW-Oshkosh",
+  "lat": 44.026206,
+  "lon": -88.549369
+ },
+ {
+  "team": "Mount Union",
+  "lat": 40.905256,
+  "lon": -81.111029
+ },
+ {
+  "team": "Denison",
+  "lat": 40.071505,
+  "lon": -82.523272
+ },
+ {
+  "team": "Babson",
+  "lat": 42.297017,
+  "lon": -71.264057
+ },
+ {
+  "team": "Catholic",
+  "lat": 38.933651,
+  "lon": -76.997909
+ },
+ {
+  "team": "Hampden-Sydney",
+  "lat": 37.240615,
+  "lon": -78.464216
+ },
+ {
+  "team": "Trine",
+  "lat": 41.632502,
+  "lon": -85.008009
+ },
+ {
+  "team": "Carnegie Mellon",
+  "lat": 40.44357,
+  "lon": -79.941993
+ },
+ {
+  "team": "Hood",
+  "lat": 39.420631,
+  "lon": -77.419049
+ },
+ {
+  "team": "Vassar",
+  "lat": 41.686895,
+  "lon": -73.895088
+ },
+ {
+  "team": "Chapman",
+  "lat": 33.79302,
+  "lon": -117.852518
+ },
+ {
+  "team": "Maryville (Tenn.)",
+  "lat": 35.751505,
+  "lon": -83.964223
+ },
+ {
+  "team": "Montclair State",
+  "lat": 40.860414,
+  "lon": -74.198141
+ },
+ {
+  "team": "Rose-Hulman",
+  "lat": 39.483602,
+  "lon": -87.326749
+ },
+ {
+  "team": "Oswego State",
+  "lat": 43.454287,
+  "lon": -76.540798
+ },
+ {
+  "team": "UW-Whitewater",
+  "lat": 42.835563,
+  "lon": -88.742368
+ },
+ {
+  "team": "WPI",
+  "lat": 42.274853,
+  "lon": -71.808339
+ },
+ {
+  "team": "Connecticut College",
+  "lat": 41.379833,
+  "lon": -72.107321
+ },
+ {
+  "team": "Union",
+  "lat": 42.818097,
+  "lon": -73.928788
+ },
+ {
+  "team": "Otterbein",
+  "lat": 40.125327,
+  "lon": -82.936444
+ },
+ {
+  "team": "John Carroll",
+  "lat": 41.490259,
+  "lon": -81.531224
+ },
+ {
+  "team": "Nebraska Wesleyan",
+  "lat": 40.839098,
+  "lon": -96.64831
+ },
+ {
+  "team": "UW-Platteville",
+  "lat": 42.733451,
+  "lon": -90.48622
+ },
+ {
+  "team": "Gettysburg",
+  "lat": 39.836597,
+  "lon": -77.236792
+ },
+ {
+  "team": "Hamline",
+  "lat": 44.966246,
+  "lon": -93.164479
+ },
+ {
+  "team": "Penn State-Behrend",
+  "lat": 42.119417,
+  "lon": -79.983818
+ },
+ {
+  "team": "Guilford",
+  "lat": 36.094233,
+  "lon": -79.887737
+ },
+ {
+  "team": "Amherst",
+  "lat": 42.372459,
+  "lon": -72.518493
+ },
+ {
+  "team": "Lancaster Bible",
+  "lat": 40.075347,
+  "lon": -76.287761
+ },
+ {
+  "team": "Illinois Wesleyan",
+  "lat": 40.489901,
+  "lon": -88.992014
+ },
+ {
+  "team": "Williams",
+  "lat": 42.712725,
+  "lon": -73.203132
+ },
+ {
+  "team": "Case Western Reserve",
+  "lat": 41.507419,
+  "lon": -81.609596
+ },
+ {
+  "team": "Lynchburg",
+  "lat": 37.399774,
+  "lon": -79.181653
+ },
+ {
+  "team": "North Central (Ill.)",
+  "lat": 41.77576,
+  "lon": -88.14279
+ },
+ {
+  "team": "Endicott",
+  "lat": 42.553296,
+  "lon": -70.840847
+ },
+ {
+  "team": "UW-Eau Claire",
+  "lat": 44.798284,
+  "lon": -91.501906
+ },
+ {
+  "team": "Hardin-Simmons",
+  "lat": 32.476434,
+  "lon": -99.73564
+ },
+ {
+  "team": "Stevens",
+  "lat": 40.744776,
+  "lon": -74.025334
+ },
+ {
+  "team": "Millikin",
+  "lat": 39.842612,
+  "lon": -88.976298
+ },
+ {
+  "team": "Ithaca",
+  "lat": 42.422154,
+  "lon": -76.494136
+ },
+ {
+  "team": "Transylvania",
+  "lat": 38.052983,
+  "lon": -84.493202
+ },
+ {
+  "team": "Wabash",
+  "lat": 40.037588,
+  "lon": -86.906
+ },
+ {
+  "team": "Franklin",
+  "lat": 39.478298,
+  "lon": -86.047182
+ },
+ {
+  "team": "St. Vincent",
+  "lat": 40.29265,
+  "lon": -79.403762
+ },
+ {
+  "team": "Rhodes",
+  "lat": 35.154405,
+  "lon": -89.990803
+ },
+ {
+  "team": "Ohio Northern",
+  "lat": 40.7662,
+  "lon": -83.827441
+ },
+ {
+  "team": "UW-Stout",
+  "lat": 44.873187,
+  "lon": -91.926653
+ },
+ {
+  "team": "Augsburg",
+  "lat": 44.966307,
+  "lon": -93.240436
+ },
+ {
+  "team": "Stockton",
+  "lat": 39.492036,
+  "lon": -74.531087
+ },
+ {
+  "team": "St. Joseph's (Maine)",
+  "lat": 43.826314,
+  "lon": -70.483373
+ },
+ {
+  "team": "SUNY Oneonta",
+  "lat": 42.468861,
+  "lon": -75.063632
+ },
+ {
+  "team": "Loras",
+  "lat": 42.503908,
+  "lon": -90.679023
+ },
+ {
+  "team": "Concordia (Texas)",
+  "lat": 30.420232,
+  "lon": -97.835703
+ },
+ {
+  "team": "Ursinus",
+  "lat": 40.193023,
+  "lon": -75.456505
+ },
+ {
+  "team": "Suffolk",
+  "lat": 42.357945,
+  "lon": -71.060917
+ },
+ {
+  "team": "Western Connecticut",
+  "lat": 41.400365,
+  "lon": -73.444264
+ },
+ {
+  "team": "Batten",
+  "lat": 36.868417,
+  "lon": -76.18606
+ },
+ {
+  "team": "Willamette",
+  "lat": 44.935457,
+  "lon": -123.030537
+ },
+ {
+  "team": "Mary Hardin-Baylor",
+  "lat": 31.066793,
+  "lon": -97.463471
+ },
+ {
+  "team": "Bridgewater (Va.)",
+  "lat": 38.378484,
+  "lon": -78.969007
+ },
+ {
+  "team": "Keene State",
+  "lat": 42.926452,
+  "lon": -72.279276
+ },
+ {
+  "team": "Belhaven",
+  "lat": 32.318415,
+  "lon": -90.169228
+ },
+ {
+  "team": "Wilmington",
+  "lat": 39.444744,
+  "lon": -83.818342
+ },
+ {
+  "team": "Swarthmore",
+  "lat": 39.905159,
+  "lon": -75.354278
+ },
+ {
+  "team": "Brandeis",
+  "lat": 42.365727,
+  "lon": -71.260155
+ },
+ {
+  "team": "DePauw",
+  "lat": 39.640904,
+  "lon": -86.860363
+ },
+ {
+  "team": "Muskingum",
+  "lat": 39.996585,
+  "lon": -81.737127
+ },
+ {
+  "team": "Hobart",
+  "lat": 42.858131,
+  "lon": -76.985516
+ },
+ {
+  "team": "Central",
+  "lat": 41.401539,
+  "lon": -92.922199
+ },
+ {
+  "team": "Anderson",
+  "lat": 40.112768,
+  "lon": -85.664315
+ },
+ {
+  "team": "Penn State-Harrisburg",
+  "lat": 40.204253,
+  "lon": -76.741216
+ },
+ {
+  "team": "Southern Maine",
+  "lat": 43.662863,
+  "lon": -70.274247
+ },
+ {
+  "team": "Heidelberg",
+  "lat": 41.114833,
+  "lon": -83.168387
+ },
+ {
+  "team": "Kean",
+  "lat": 40.677981,
+  "lon": -74.233503
+ },
+ {
+  "team": "Mount St. Joseph",
+  "lat": 39.095893,
+  "lon": -84.639453
+ },
+ {
+  "team": "Wartburg",
+  "lat": 42.7277,
+  "lon": -92.483387
+ },
+ {
+  "team": "UW-River Falls",
+  "lat": 44.8534,
+  "lon": -92.622641
+ },
+ {
+  "team": "Albertus Magnus",
+  "lat": 41.332519,
+  "lon": -72.923848
+ },
+ {
+  "team": "SUNY Geneseo",
+  "lat": 42.796645,
+  "lon": -77.821894
+ },
+ {
+  "team": "Centre",
+  "lat": 37.645709,
+  "lon": -84.779392
+ },
+ {
+  "team": "Puget Sound",
+  "lat": 47.26308,
+  "lon": -122.478982
+ },
+ {
+  "team": "Franklin and Marshall",
+  "lat": 40.048045,
+  "lon": -76.319037
+ },
+ {
+  "team": "Dubuque",
+  "lat": 42.49726,
+  "lon": -90.693428
+ },
+ {
+  "team": "Bowdoin",
+  "lat": 43.907134,
+  "lon": -69.963942
+ },
+ {
+  "team": "Baldwin Wallace",
+  "lat": 41.373017,
+  "lon": -81.851145
+ },
+ {
+  "team": "Monmouth",
+  "lat": 40.914824,
+  "lon": -90.63731
+ },
+ {
+  "team": "Calvin",
+  "lat": 42.929916,
+  "lon": -85.587548
+ },
+ {
+  "team": "Westminster (Pa.)",
+  "lat": 41.119272,
+  "lon": -80.331017
+ },
+ {
+  "team": "Rochester",
+  "lat": 43.126397,
+  "lon": -77.631202
+ },
+ {
+  "team": "Arcadia",
+  "lat": 40.092606,
+  "lon": -75.163876
+ },
+ {
+  "team": "Coe",
+  "lat": 41.988263,
+  "lon": -91.658192
+ },
+ {
+  "team": "Colby",
+  "lat": 44.564211,
+  "lon": -69.66337
+ },
+ {
+  "team": "York (Pa.)",
+  "lat": 39.94614,
+  "lon": -76.727984
+ },
+ {
+  "team": "Lasell",
+  "lat": 42.342148,
+  "lon": -71.24347
+ },
+ {
+  "team": "Widener",
+  "lat": 39.861689,
+  "lon": -75.355363
+ },
+ {
+  "team": "SUNY New Paltz",
+  "lat": 41.740936,
+  "lon": -74.082188
+ },
+ {
+  "team": "Capital",
+  "lat": 39.954875,
+  "lon": -82.937867
+ },
+ {
+  "team": "Simpson",
+  "lat": 41.365503,
+  "lon": -93.563471
+ },
+ {
+  "team": "Farmingdale State",
+  "lat": 40.754224,
+  "lon": -73.42832
+ },
+ {
+  "team": "Wisconsin Lutheran",
+  "lat": 43.036943,
+  "lon": -88.022718
+ },
+ {
+  "team": "Bates",
+  "lat": 44.105299,
+  "lon": -70.203333
+ },
+ {
+  "team": "Augustana",
+  "lat": 41.502365,
+  "lon": -90.55057
+ },
+ {
+  "team": "Grinnell",
+  "lat": 41.747952,
+  "lon": -92.722094
+ },
+ {
+  "team": "Rowan",
+  "lat": 39.709108,
+  "lon": -75.119119
+ },
+ {
+  "team": "Eastern Connecticut",
+  "lat": 41.721673,
+  "lon": -72.218753
+ },
+ {
+  "team": "UC Santa Cruz",
+  "lat": 36.995584,
+  "lon": -122.058801
+ },
+ {
+  "team": "Clarkson",
+  "lat": 44.662716,
+  "lon": -74.999359
+ },
+ {
+  "team": "Schreiner",
+  "lat": 30.031458,
+  "lon": -99.130586
+ },
+ {
+  "team": "Drew",
+  "lat": 40.761829,
+  "lon": -74.424584
+ },
+ {
+  "team": "Eastern Mennonite",
+  "lat": 38.471134,
+  "lon": -78.880326
+ },
+ {
+  "team": "Lewis and Clark",
+  "lat": 45.450882,
+  "lon": -122.669137
+ },
+ {
+  "team": "Scranton",
+  "lat": 41.406556,
+  "lon": -75.656915
+ },
+ {
+  "team": "Whitworth",
+  "lat": 47.753358,
+  "lon": -117.416714
+ },
+ {
+  "team": "Concordia-Moorhead",
+  "lat": 46.862482,
+  "lon": -96.76749
+ },
+ {
+  "team": "St. Joseph (Conn.)",
+  "lat": 41.781041,
+  "lon": -72.72965
+ },
+ {
+  "team": "Salve Regina",
+  "lat": 41.471545,
+  "lon": -71.30124
+ },
+ {
+  "team": "SUNYIT",
+  "lat": 43.137701,
+  "lon": -75.229841
+ },
+ {
+  "team": "Carleton",
+  "lat": 44.462318,
+  "lon": -93.154666
+ },
+ {
+  "team": "MSOE",
+  "lat": 43.045364,
+  "lon": -87.907691
+ },
+ {
+  "team": "Wheaton (Mass.)",
+  "lat": 41.966637,
+  "lon": -71.183979
+ },
+ {
+  "team": "Pacific Lutheran",
+  "lat": 47.14516,
+  "lon": -122.440421
+ },
+ {
+  "team": "North Park",
+  "lat": 41.975268,
+  "lon": -87.709948
+ },
+ {
+  "team": "Illinois College",
+  "lat": 39.7313,
+  "lon": -90.246171
+ },
+ {
+  "team": "Hanover",
+  "lat": 38.715642,
+  "lon": -85.460051
+ },
+ {
+  "team": "Westfield State",
+  "lat": 42.132698,
+  "lon": -72.796503
+ },
+ {
+  "team": "Misericordia",
+  "lat": 41.345277,
+  "lon": -75.971541
+ },
+ {
+  "team": "Marietta",
+  "lat": 39.41668,
+  "lon": -81.450045
+ },
+ {
+  "team": "Cortland",
+  "lat": 42.598022,
+  "lon": -76.188655
+ },
+ {
+  "team": "Emerson",
+  "lat": 42.352202,
+  "lon": -71.065384
+ },
+ {
+  "team": "La Verne",
+  "lat": 34.100855,
+  "lon": -117.773262
+ },
+ {
+  "team": "Skidmore",
+  "lat": 43.097035,
+  "lon": -73.785335
+ },
+ {
+  "team": "Wittenberg",
+  "lat": 39.934029,
+  "lon": -83.815445
+ },
+ {
+  "team": "Salisbury",
+  "lat": 38.34648,
+  "lon": -75.604815
+ },
+ {
+  "team": "St. John Fisher",
+  "lat": 43.116259,
+  "lon": -77.513056
+ },
+ {
+  "team": "Dickinson",
+  "lat": 40.202796,
+  "lon": -77.197854
+ },
+ {
+  "team": "Emmanuel",
+  "lat": 42.340602,
+  "lon": -71.103634
+ },
+ {
+  "team": "Lawrence",
+  "lat": 44.261323,
+  "lon": -88.397822
+ },
+ {
+  "team": "Franciscan (Ohio)",
+  "lat": 40.376919,
+  "lon": -80.620524
+ },
+ {
+  "team": "Whittier",
+  "lat": 33.978773,
+  "lon": -118.032299
+ },
+ {
+  "team": "Washington and Jefferson",
+  "lat": 40.170622,
+  "lon": -80.24049
+ },
+ {
+  "team": "Roger Williams",
+  "lat": 41.650214,
+  "lon": -71.260374
+ },
+ {
+  "team": "Rhode Island College",
+  "lat": 41.842415,
+  "lon": -71.46556
+ },
+ {
+  "team": "LeTourneau",
+  "lat": 32.46632,
+  "lon": -94.726394
+ },
+ {
+  "team": "Wilkes",
+  "lat": 41.244199,
+  "lon": -75.890262
+ },
+ {
+  "team": "Bethany Lutheran",
+  "lat": 44.166649,
+  "lon": -93.990805
+ },
+ {
+  "team": "Maine-Farmington",
+  "lat": 44.666911,
+  "lon": -70.147121
+ },
+ {
+  "team": "Delaware Valley",
+  "lat": 40.298659,
+  "lon": -75.158452
+ },
+ {
+  "team": "Susquehanna",
+  "lat": 40.797502,
+  "lon": -76.875329
+ },
+ {
+  "team": "Marymount",
+  "lat": 38.905562,
+  "lon": -77.128785
+ },
+ {
+  "team": "N.C. Wesleyan",
+  "lat": 36.019665,
+  "lon": -77.773982
+ },
+ {
+  "team": "Occidental",
+  "lat": 34.127124,
+  "lon": -118.210908
+ },
+ {
+  "team": "Hilbert",
+  "lat": 42.75464,
+  "lon": -78.820257
+ },
+ {
+  "team": "Webster",
+  "lat": 38.588875,
+  "lon": -90.345151
+ },
+ {
+  "team": "Linfield",
+  "lat": 45.201173,
+  "lon": -123.199642
+ },
+ {
+  "team": "Hamilton",
+  "lat": 43.050245,
+  "lon": -75.408195
+ },
+ {
+  "team": "Cal Lutheran",
+  "lat": 34.224566,
+  "lon": -118.878924
+ },
+ {
+  "team": "Elizabethtown",
+  "lat": 40.149236,
+  "lon": -76.593224
+ },
+ {
+  "team": "Eastern",
+  "lat": 40.050448,
+  "lon": -75.370316
+ },
+ {
+  "team": "Salem State",
+  "lat": 42.503575,
+  "lon": -70.890234
+ },
+ {
+  "team": "Brockport",
+  "lat": 43.211926,
+  "lon": -77.947188
+ },
+ {
+  "team": "Carroll",
+  "lat": 43.004527,
+  "lon": -88.228114
+ },
+ {
+  "team": "TCNJ",
+  "lat": 40.268651,
+  "lon": -74.778791
+ },
+ {
+  "team": "Centenary (La.)",
+  "lat": 32.483335,
+  "lon": -93.730834
+ },
+ {
+  "team": "Ohio Wesleyan",
+  "lat": 40.295963,
+  "lon": -83.069757
+ },
+ {
+  "team": "Haverford",
+  "lat": 40.007452,
+  "lon": -75.305207
+ },
+ {
+  "team": "Alvernia",
+  "lat": 40.310028,
+  "lon": -75.936754
+ },
+ {
+  "team": "Rutgers-Newark",
+  "lat": 40.739122,
+  "lon": -74.175809
+ },
+ {
+  "team": "Benedictine",
+  "lat": 41.777569,
+  "lon": -88.097307
+ },
+ {
+  "team": "Washington and Lee",
+  "lat": 37.788939,
+  "lon": -79.443018
+ },
+ {
+  "team": "Berry",
+  "lat": 34.290414,
+  "lon": -85.189202
+ },
+ {
+  "team": "Nazareth",
+  "lat": 43.101576,
+  "lon": -77.518579
+ },
+ {
+  "team": "Bethany",
+  "lat": 40.205819,
+  "lon": -80.560056
+ },
+ {
+  "team": "Oberlin",
+  "lat": 41.291992,
+  "lon": -82.216795
+ },
+ {
+  "team": "Juniata",
+  "lat": 40.500523,
+  "lon": -78.017292
+ },
+ {
+  "team": "Marian",
+  "lat": 43.777411,
+  "lon": -88.420638
+ },
+ {
+  "team": "Lebanon Valley",
+  "lat": 40.330604,
+  "lon": -76.514431
+ },
+ {
+  "team": "Pacific",
+  "lat": 45.521394,
+  "lon": -123.108777
+ },
+ {
+  "team": "Concordia (Wis.)",
+  "lat": 43.253387,
+  "lon": -87.91552
+ },
+ {
+  "team": "Colorado College",
+  "lat": 38.84886,
+  "lon": -104.822697
+ },
+ {
+  "team": "Howard Payne",
+  "lat": 31.716467,
+  "lon": -98.985204
+ },
+ {
+  "team": "Springfield",
+  "lat": 42.1022,
+  "lon": -72.556647
+ },
+ {
+  "team": "Middlebury",
+  "lat": 44.009117,
+  "lon": -73.176068
+ },
+ {
+  "team": "RPI",
+  "lat": 42.729978,
+  "lon": -73.676646
+ },
+ {
+  "team": "Minnesota-Morris",
+  "lat": 45.589775,
+  "lon": -95.899729
+ },
+ {
+  "team": "Southwestern",
+  "lat": 30.634341,
+  "lon": -97.665738
+ },
+ {
+  "team": "Rochester Tech",
+  "lat": 43.084188,
+  "lon": -77.67386
+ },
+ {
+  "team": "Averett",
+  "lat": 36.577287,
+  "lon": -79.413203
+ },
+ {
+  "team": "Sage",
+  "lat": 42.72822,
+  "lon": -73.693711
+ },
+ {
+  "team": "MUW",
+  "lat": 33.493305,
+  "lon": -88.418601
+ },
+ {
+  "team": "Luther",
+  "lat": 43.312304,
+  "lon": -91.802809
+ },
+ {
+  "team": "Dean",
+  "lat": 42.085634,
+  "lon": -71.397813
+ },
+ {
+  "team": "Methodist",
+  "lat": 35.135058,
+  "lon": -78.874426
+ },
+ {
+  "team": "Bethel",
+  "lat": 45.057655,
+  "lon": -93.161663
+ },
+ {
+  "team": "MIT",
+  "lat": 42.359243,
+  "lon": -71.093226
+ },
+ {
+  "team": "Kenyon",
+  "lat": 40.374408,
+  "lon": -82.397977
+ },
+ {
+  "team": "Edgewood",
+  "lat": 43.057059,
+  "lon": -89.422884
+ },
+ {
+  "team": "Nichols",
+  "lat": 42.044033,
+  "lon": -71.930283
+ },
+ {
+  "team": "Aurora",
+  "lat": 41.753631,
+  "lon": -88.349023
+ },
+ {
+  "team": "McMurry",
+  "lat": 32.429776,
+  "lon": -99.748682
+ },
+ {
+  "team": "Stevenson",
+  "lat": 39.426413,
+  "lon": -76.775809
+ },
+ {
+  "team": "Muhlenberg",
+  "lat": 40.596416,
+  "lon": -75.508502
+ },
+ {
+  "team": "University of Dallas",
+  "lat": 32.846221,
+  "lon": -96.919512
+ },
+ {
+  "team": "Neumann",
+  "lat": 39.874876,
+  "lon": -75.440022
+ },
+ {
+  "team": "Worcester State",
+  "lat": 42.267526,
+  "lon": -71.844018
+ },
+ {
+  "team": "Austin",
+  "lat": 33.646345,
+  "lon": -96.596331
+ },
+ {
+  "team": "Pitt-Greensburg",
+  "lat": 40.276447,
+  "lon": -79.532676
+ },
+ {
+  "team": "Chatham",
+  "lat": 40.448432,
+  "lon": -79.926083
+ },
+ {
+  "team": "Millsaps",
+  "lat": 32.322746,
+  "lon": -90.179957
+ },
+ {
+  "team": "Yeshiva",
+  "lat": 40.850605,
+  "lon": -73.929873
+ },
+ {
+  "team": "Shenandoah",
+  "lat": 39.167355,
+  "lon": -78.157433
+ },
+ {
+  "team": "Fitchburg State",
+  "lat": 42.588298,
+  "lon": -71.789666
+ },
+ {
+  "team": "Pomona-Pitzer",
+  "lat": 34.099027,
+  "lon": -117.714556
+ },
+ {
+  "team": "St. Lawrence",
+  "lat": 44.589879,
+  "lon": -75.161343
+ },
+ {
+  "team": "George Fox",
+  "lat": 45.303629,
+  "lon": -122.967494
+ },
+ {
+  "team": "UW-Superior",
+  "lat": 46.717629,
+  "lon": -92.091007
+ },
+ {
+  "team": "Marywood",
+  "lat": 41.434587,
+  "lon": -75.634142
+ },
+ {
+  "team": "Buena Vista",
+  "lat": 42.642255,
+  "lon": -95.208529
+ },
+ {
+  "team": "Pfeiffer",
+  "lat": 35.484696,
+  "lon": -80.283168
+ },
+ {
+  "team": "Moravian",
+  "lat": 40.630947,
+  "lon": -75.383638
+ },
+ {
+  "team": "Sewanee",
+  "lat": 35.204719,
+  "lon": -85.920179
+ },
+ {
+  "team": "East Texas Baptist",
+  "lat": 32.557847,
+  "lon": -94.374488
+ },
+ {
+  "team": "Berea",
+  "lat": 37.57202,
+  "lon": -84.292893
+ },
+ {
+  "team": "Southern Virginia",
+  "lat": 37.740368,
+  "lon": -79.35037
+ },
+ {
+  "team": "Mass-Dartmouth",
+  "lat": 41.62869,
+  "lon": -71.004552
+ },
+ {
+  "team": "Lehman",
+  "lat": 40.872962,
+  "lon": -73.895379
+ },
+ {
+  "team": "Piedmont",
+  "lat": 34.566042,
+  "lon": -83.542126
+ },
+ {
+  "team": "Albion",
+  "lat": 42.245049,
+  "lon": -84.745639
+ },
+ {
+  "team": "Ripon",
+  "lat": 43.844135,
+  "lon": -88.842333
+ },
+ {
+  "team": "DeSales",
+  "lat": 40.539091,
+  "lon": -75.375608
+ },
+ {
+  "team": "Alma",
+  "lat": 43.38004,
+  "lon": -84.672053
+ },
+ {
+  "team": "Greensboro",
+  "lat": 36.071082,
+  "lon": -79.800232
+ },
+ {
+  "team": "St. Olaf",
+  "lat": 44.461529,
+  "lon": -93.182039
+ },
+ {
+  "team": "Albright",
+  "lat": 40.361351,
+  "lon": -75.909742
+ },
+ {
+  "team": "SUNY-Purchase",
+  "lat": 41.047223,
+  "lon": -73.701955
+ },
+ {
+  "team": "Maine-Presque Isle",
+  "lat": 46.672285,
+  "lon": -68.016343
+ },
+ {
+  "team": "Utica",
+  "lat": 43.096213,
+  "lon": -75.272916
+ },
+ {
+  "team": "Azusa Pacific",
+  "lat": 34.130047,
+  "lon": -117.888375
+ },
+ {
+  "team": "Husson",
+  "lat": 44.829002,
+  "lon": -68.791476
+ },
+ {
+  "team": "Plymouth State",
+  "lat": 43.759573,
+  "lon": -71.690164
+ },
+ {
+  "team": "FDU-Florham",
+  "lat": 40.774498,
+  "lon": -74.432121
+ },
+ {
+  "team": "Bluffton",
+  "lat": 40.895606,
+  "lon": -83.899439
+ },
+ {
+  "team": "Bridgewater State",
+  "lat": 41.98749,
+  "lon": -70.974553
+ },
+ {
+  "team": "Kalamazoo",
+  "lat": 42.290789,
+  "lon": -85.601857
+ },
+ {
+  "team": "Ramapo",
+  "lat": 41.080942,
+  "lon": -74.174086
+ },
+ {
+  "team": "Cornell",
+  "lat": 41.924554,
+  "lon": -91.423741
+ },
+ {
+  "team": "SUNY Potsdam",
+  "lat": 44.662148,
+  "lon": -74.973815
+ },
+ {
+  "team": "Norwich",
+  "lat": 44.140237,
+  "lon": -72.659783
+ },
+ {
+  "team": "Sarah Lawrence",
+  "lat": 40.9355,
+  "lon": -73.843727
+ },
+ {
+  "team": "Randolph",
+  "lat": 37.437315,
+  "lon": -79.171887
+ },
+ {
+  "team": "Crown",
+  "lat": 44.885393,
+  "lon": -93.743019
+ },
+ {
+  "team": "Rutgers-Camden",
+  "lat": 39.948064,
+  "lon": -75.12224
+ },
+ {
+  "team": "Macalester",
+  "lat": 44.938565,
+  "lon": -93.168053
+ },
+ {
+  "team": "Clark",
+  "lat": 42.249987,
+  "lon": -71.823356
+ },
+ {
+  "team": "LaGrange",
+  "lat": 33.038564,
+  "lon": -85.043113
+ },
+ {
+  "team": "La Roche",
+  "lat": 40.568615,
+  "lon": -80.014851
+ },
+ {
+  "team": "Whitman",
+  "lat": 46.069815,
+  "lon": -118.331546
+ },
+ {
+  "team": "Hartford",
+  "lat": 41.798591,
+  "lon": -72.715213
+ },
+ {
+  "team": "Asbury",
+  "lat": 37.862029,
+  "lon": -84.662606
+ },
+ {
+  "team": "Mass-Boston",
+  "lat": 42.312881,
+  "lon": -71.036865
+ },
+ {
+  "team": "Allegheny",
+  "lat": 41.64869,
+  "lon": -80.147168
+ },
+ {
+  "team": "Regent",
+  "lat": 36.801173,
+  "lon": -76.194627
+ },
+ {
+  "team": "Greenville",
+  "lat": 38.894162,
+  "lon": -89.40824
+ },
+ {
+  "team": "Grove City",
+  "lat": 41.1558,
+  "lon": -80.081481
+ },
+ {
+  "team": "St. Mary's (Md.)",
+  "lat": 38.188047,
+  "lon": -76.430994
+ },
+ {
+  "team": "Penn State-Brandywine",
+  "lat": 39.927123,
+  "lon": -75.449704
+ },
+ {
+  "team": "Concordia-Chicago",
+  "lat": 41.898696,
+  "lon": -87.809482
+ },
+ {
+  "team": "Gwynedd Mercy",
+  "lat": 40.19774,
+  "lon": -75.237224
+ },
+ {
+  "team": "Adrian",
+  "lat": 41.898591,
+  "lon": -84.061481
+ },
+ {
+  "team": "Mary Baldwin",
+  "lat": 38.153884,
+  "lon": -79.069273
+ },
+ {
+  "team": "Covenant",
+  "lat": 34.965161,
+  "lon": -85.375066
+ },
+ {
+  "team": "Wentworth",
+  "lat": 42.336632,
+  "lon": -71.094983
+ },
+ {
+  "team": "Keuka",
+  "lat": 42.615253,
+  "lon": -77.090562
+ },
+ {
+  "team": "McDaniel",
+  "lat": 39.584231,
+  "lon": -77.001992
+ },
+ {
+  "team": "Oglethorpe",
+  "lat": 33.875441,
+  "lon": -84.333687
+ },
+ {
+  "team": "Beloit",
+  "lat": 42.504022,
+  "lon": -89.029285
+ },
+ {
+  "team": "Huntingdon",
+  "lat": 32.351034,
+  "lon": -86.284366
+ },
+ {
+  "team": "Lake Forest",
+  "lat": 42.249574,
+  "lon": -87.827454
+ },
+ {
+  "team": "Martin Luther",
+  "lat": 44.30526,
+  "lon": -94.472326
+ },
+ {
+  "team": "University of the Ozarks",
+  "lat": 35.476278,
+  "lon": -93.467221
+ },
+ {
+  "team": "Goucher",
+  "lat": 39.410175,
+  "lon": -76.594843
+ },
+ {
+  "team": "Penn College",
+  "lat": 41.234145,
+  "lon": -77.023665
+ },
+ {
+  "team": "CCNY",
+  "lat": 40.819846,
+  "lon": -73.948542
+ },
+ {
+  "team": "Messiah",
+  "lat": 40.156579,
+  "lon": -76.988269
+ },
+ {
+  "team": "Rockford",
+  "lat": 42.270639,
+  "lon": -89.019536
+ },
+ {
+  "team": "Wooster",
+  "lat": 40.81046,
+  "lon": -81.934674
+ },
+ {
+  "team": "Baruch",
+  "lat": 40.740238,
+  "lon": -73.983417
+ },
+ {
+  "team": "SUNY-Maritime",
+  "lat": 40.807217,
+  "lon": -73.795309
+ },
+ {
+  "team": "St. Joseph's (L.I.)",
+  "lat": 40.774694,
+  "lon": -73.023655
+ },
+ {
+  "team": "Maine Maritime",
+  "lat": 44.389654,
+  "lon": -68.804347
+ },
+ {
+  "team": "Pitt-Bradford",
+  "lat": 41.943415,
+  "lon": -78.673701
+ },
+ {
+  "team": "King's",
+  "lat": 41.250097,
+  "lon": -75.879822
+ },
+ {
+  "team": "Regis (Mass.)",
+  "lat": 42.351291,
+  "lon": -71.310561
+ },
+ {
+  "team": "Rivier",
+  "lat": 42.738676,
+  "lon": -71.45626
+ },
+ {
+  "team": "St. Scholastica",
+  "lat": 46.816082,
+  "lon": -92.106134
+ },
+ {
+  "team": "Blackburn",
+  "lat": 39.287896,
+  "lon": -89.870241
+ },
+ {
+  "team": "Lycoming",
+  "lat": 41.24666,
+  "lon": -77.0
+ },
+ {
+  "team": "Framingham State",
+  "lat": 42.297116,
+  "lon": -71.437565
+ },
+ {
+  "team": "Plattsburgh State",
+  "lat": 44.69293,
+  "lon": -73.466536
+ },
+ {
+  "team": "Penn State-Altoona",
+  "lat": 40.541759,
+  "lon": -78.409601
+ },
+ {
+  "team": "Castleton",
+  "lat": 43.608397,
+  "lon": -73.180842
+ },
+ {
+  "team": "Alfred",
+  "lat": 42.254476,
+  "lon": -77.788106
+ },
+ {
+  "team": "Geneva",
+  "lat": 40.772518,
+  "lon": -80.321826
+ },
+ {
+  "team": "Gordon",
+  "lat": 42.590567,
+  "lon": -70.82151
+ },
+ {
+  "team": "Notre Dame (Md.)",
+  "lat": 39.350612,
+  "lon": -76.619739
+ },
+ {
+  "team": "Washington College",
+  "lat": 39.217329,
+  "lon": -76.06878
+ },
+ {
+  "team": "Knox",
+  "lat": 40.943064,
+  "lon": -90.373165
+ },
+ {
+  "team": "Lyon",
+  "lat": 35.777619,
+  "lon": -91.625354
+ },
+ {
+  "team": "SUNY Delhi",
+  "lat": 42.269859,
+  "lon": -74.924612
+ },
+ {
+  "team": "Manhattanville",
+  "lat": 41.032187,
+  "lon": -73.715645
+ },
+ {
+  "team": "Brooklyn",
+  "lat": 40.631517,
+  "lon": -73.949898
+ },
+ {
+  "team": "St. Joseph's (Bklyn.)",
+  "lat": 40.690418,
+  "lon": -73.967664
+ },
+ {
+  "team": "Alfred State",
+  "lat": 42.255262,
+  "lon": -77.794632
+ },
+ {
+  "team": "Centenary (N.J.)",
+  "lat": 40.84764,
+  "lon": -74.833644
+ },
+ {
+  "team": "Morrisville State",
+  "lat": 42.893962,
+  "lon": -75.640583
+ },
+ {
+  "team": "Houghton",
+  "lat": 42.426137,
+  "lon": -78.155426
+ },
+ {
+  "team": "Hiram",
+  "lat": 41.3107,
+  "lon": -81.143981
+ },
+ {
+  "team": "Northwestern (Minn.)",
+  "lat": 45.033703,
+  "lon": -93.167822
+ },
+ {
+  "team": "Immaculata",
+  "lat": 40.027981,
+  "lon": -75.570711
+ },
+ {
+  "team": "Pratt",
+  "lat": 40.691297,
+  "lon": -73.96431
+ },
+ {
+  "team": "Mount St. Vincent",
+  "lat": 40.913657,
+  "lon": -73.908887
+ },
+ {
+  "team": "Brevard",
+  "lat": 35.236763,
+  "lon": -82.729494
+ },
+ {
+  "team": "Penn State-Abington",
+  "lat": 40.117101,
+  "lon": -75.110724
+ },
+ {
+  "team": "William Paterson",
+  "lat": 40.945255,
+  "lon": -74.200248
+ },
+ {
+  "team": "SUNY-Old Westbury",
+  "lat": 40.799021,
+  "lon": -73.571907
+ },
+ {
+  "team": "Johnson and Wales (N.C.)",
+  "lat": 35.233502,
+  "lon": -80.851208
+ },
+ {
+  "team": "Texas Lutheran",
+  "lat": 29.573261,
+  "lon": -97.982669
+ },
+ {
+  "team": "Elms",
+  "lat": 42.141781,
+  "lon": -72.60154
+ },
+ {
+  "team": "New England College",
+  "lat": 43.176403,
+  "lon": -71.822282
+ },
+ {
+  "team": "SUNY-Canton",
+  "lat": 44.604096,
+  "lon": -75.182906
+ },
+ {
+  "team": "Spalding",
+  "lat": 38.242407,
+  "lon": -85.757725
+ },
+ {
+  "team": "Johnson and Wales",
+  "lat": 41.819956,
+  "lon": -71.41277
+ },
+ {
+  "team": "Buffalo State",
+  "lat": 42.933832,
+  "lon": -78.882125
+ },
+ {
+  "team": "Illinois Tech",
+  "lat": 41.8313,
+  "lon": -87.627321
+ },
+ {
+  "team": "Coast Guard",
+  "lat": 41.375823,
+  "lon": -72.101583
+ },
+ {
+  "team": "St. Francis",
+  "lat": 40.506734,
+  "lon": -78.63904
+ },
+ {
+  "team": "Principia",
+  "lat": 38.948835,
+  "lon": -90.350285
+ },
+ {
+  "team": "Hartwick",
+  "lat": 42.457599,
+  "lon": -75.071994
+ },
+ {
+  "team": "Keystone",
+  "lat": 41.558969,
+  "lon": -75.777456
+ },
+ {
+  "team": "Colby-Sawyer",
+  "lat": 43.411663,
+  "lon": -71.975805
+ },
+ {
+  "team": "Mount Aloysius",
+  "lat": 40.459679,
+  "lon": -78.600898
+ },
+ {
+  "team": "Thomas",
+  "lat": 44.524909,
+  "lon": -69.664734
+ },
+ {
+  "team": "Hendrix",
+  "lat": 35.101565,
+  "lon": -92.443256
+ },
+ {
+  "team": "Westminster (Mo.)",
+  "lat": 38.849354,
+  "lon": -91.955273
+ },
+ {
+  "team": "Merchant Marine",
+  "lat": 40.81357,
+  "lon": -73.763004
+ },
+ {
+  "team": "Massachusetts College",
+  "lat": 42.691361,
+  "lon": -73.102817
+ },
+ {
+  "team": "North Central (Minn.)",
+  "lat": 44.968625,
+  "lon": -93.261511
+ },
+ {
+  "team": "William Peace",
+  "lat": 35.789139,
+  "lon": -78.637697
+ },
+ {
+  "team": "Curry",
+  "lat": 42.238061,
+  "lon": -71.116539
+ },
+ {
+  "team": "Manchester",
+  "lat": 41.01154,
+  "lon": -85.762249
+ },
+ {
+  "team": "Lesley",
+  "lat": 42.38012,
+  "lon": -71.117303
+ },
+ {
+  "team": "SUNY-Cobleskill",
+  "lat": 42.672534,
+  "lon": -74.498258
+ },
+ {
+  "team": "John Jay",
+  "lat": 40.770351,
+  "lon": -73.98841
+ },
+ {
+  "team": "Lakeland",
+  "lat": 43.841573,
+  "lon": -87.883414
+ },
+ {
+  "team": "Waynesburg",
+  "lat": 39.899871,
+  "lon": -80.186205
+ },
+ {
+  "team": "Dominican",
+  "lat": 41.902678,
+  "lon": -87.823003
+ },
+ {
+  "team": "Elmira",
+  "lat": 42.0961,
+  "lon": -76.813459
+ },
+ {
+  "team": "St. Mary's (Minn.)",
+  "lat": 44.044736,
+  "lon": -91.695449
+ },
+ {
+  "team": "University of New England",
+  "lat": 43.458591,
+  "lon": -70.38535
+ },
+ {
+  "team": "Bard",
+  "lat": 42.020386,
+  "lon": -73.909927
+ },
+ {
+  "team": "York (N.Y.)",
+  "lat": 40.701576,
+  "lon": -73.796313
+ },
+ {
+  "team": "Fredonia",
+  "lat": 42.452236,
+  "lon": -79.337375
+ },
+ {
+  "team": "Warren Wilson",
+  "lat": 35.610328,
+  "lon": -82.442619
+ },
+ {
+  "team": "Mitchell",
+  "lat": 41.328013,
+  "lon": -72.09523
+ },
+ {
+  "team": "Wilson",
+  "lat": 39.949659,
+  "lon": -77.650712
+ },
+ {
+  "team": "St. Elizabeth",
+  "lat": 40.78182,
+  "lon": -74.438221
+ },
+ {
+  "team": "Penn State-Berks",
+  "lat": 40.358839,
+  "lon": -75.97329
+ },
+ {
+  "team": "Thiel",
+  "lat": 41.41354,
+  "lon": -80.384383
+ },
+ {
+  "team": "Caltech",
+  "lat": 34.137349,
+  "lon": -118.125878
+ },
+ {
+  "team": "Earlham",
+  "lat": 39.823431,
+  "lon": -84.915037
+ },
+ {
+  "team": "Hunter",
+  "lat": 40.768669,
+  "lon": -73.964795
+ },
+ {
+  "team": "Mount St. Mary",
+  "lat": 41.513872,
+  "lon": -74.012655
+ },
+ {
+  "team": "Carlow",
+  "lat": 40.439293,
+  "lon": -79.963448
+ },
+ {
+  "team": "Gallaudet",
+  "lat": 38.907371,
+  "lon": -76.993675
+ },
+ {
+  "team": "Eureka",
+  "lat": 40.71482,
+  "lon": -89.269624
+ },
+ {
+  "team": "NVU-Lyndon",
+  "lat": 44.534525,
+  "lon": -72.024955
+ },
+ {
+  "team": "Cairn",
+  "lat": 40.165809,
+  "lon": -74.909509
+ },
+ {
+  "team": "Medgar Evers",
+  "lat": 40.666256,
+  "lon": -73.957076
+ },
+ {
+  "team": "NVU-Johnson",
+  "lat": 44.641736,
+  "lon": -72.671154
+ },
+ {
+  "team": "Maranatha Baptist",
+  "lat": 43.195013,
+  "lon": -88.737016
+ }
+]
