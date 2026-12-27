@@ -1534,9 +1534,9 @@ function useStates() {
 // LABEL PLACEMENT for conference maps: no label touches another label, a dot, a leader line or the map edge.
 // Tries spots right next to each dot first, then farther out with a thin leader line.
 // Any school that still has no room gets a number in its dot and a key under the map.
-function placeLabels(dots, W, H, measure) {
+function placeLabels(dots, W, H, measure, blocked = []) {
   const FS = 10.5, PAD = 2, DOT_R = 6.5, EDGE = 3;
-  const boxes = [];   // placed label boxes
+  const boxes = blocked.map(b => ({ ...b }));   // placed label boxes (plus areas kept clear, like an inset)
   const lines = [];   // placed leader segments
   const hitBox = (a, b) => a.x0 < b.x1 && a.x1 > b.x0 && a.y0 < b.y1 && a.y1 > b.y0;
   const segBox = (s, b) => {           // does segment s cross box b? (sampled)
@@ -1617,6 +1617,79 @@ function placeLabels(dots, W, H, measure) {
   return { labels: out, fontSize: FS, boxes, lines };
 }
 
+// MAP LAYOUT for conference maps
+// - Flat (Mercator) projection so north is straight up on every map
+// - Zooms out as far as possible for regional context, as long as every school's name still fits
+// - A school far from the rest of its conference (e.g. UC Santa Cruz in the C2C) goes in a small inset
+function haversineKm(a, b) {
+  const R = 6371, r = Math.PI / 180;
+  const dLat = (b.lat - a.lat) * r, dLon = (b.lon - a.lon) * r;
+  const h = Math.sin(dLat / 2) ** 2 + Math.cos(a.lat * r) * Math.cos(b.lat * r) * Math.sin(dLon / 2) ** 2;
+  return 2 * R * Math.asin(Math.sqrt(h));
+}
+function frameFor(pts, spanLon, spanLat) {
+  const lons = pts.map(p => p.lon), lats = pts.map(p => p.lat);
+  let [x0, x1, y0, y1] = [Math.min(...lons), Math.max(...lons), Math.min(...lats), Math.max(...lats)];
+  if (x1 - x0 < spanLon) { const c = (x0 + x1) / 2; x0 = c - spanLon / 2; x1 = c + spanLon / 2; }
+  if (y1 - y0 < spanLat) { const c = (y0 + y1) / 2; y0 = c - spanLat / 2; y1 = c + spanLat / 2; }
+  const mx = (x1 - x0) * 0.08, my = (y1 - y0) * 0.08;
+  return { type: 'MultiPoint', coordinates: [[x0 - mx, y0 - my], [x1 + mx, y1 + my], [x0 - mx, y1 + my], [x1 + mx, y0 - my]] };
+}
+function buildMapLayout(pts, W, H, pad, measure, d3, noInset = false) {
+  // 1. Outliers: schools more than 1,500 km from every other school, when the rest form the conference
+  let main = pts, outliers = [];
+  if (!noInset && pts.length >= 4) {
+    const far = pts.filter(p => Math.min(...pts.filter(q => q !== p).map(q => haversineKm(p, q))) > 1500);
+    if (far.length && far.length <= 2) { outliers = far; main = pts.filter(p => !far.includes(p)); }
+  }
+  // 2. Try the widest view first; step in only if some names would not fit or dots would sit on top of each other
+  const spans = [[7, 4.6], [5.6, 3.7], [4.4, 2.9], [3.4, 2.2], [2.5, 1.6], [1.8, 1.15], [1.3, 0.85], [0.95, 0.62], [0.7, 0.45]];
+  let best = null;
+  for (const [sx, sy] of spans) {
+    const projection = d3.geoMercator().fitExtent([[pad, pad], [W - pad, H - pad]], frameFor(main, sx, sy));
+    const dots = main.map(p => ({ ...p, xy: projection([p.lon, p.lat]) })).sort((a, b) => a.xy[1] - b.xy[1]);
+    // Inset goes in whichever corner has no schools in it
+    let inset = null, blocked = [];
+    if (outliers.length) {
+      const iw = Math.round(W * 0.27), ih = Math.round(H * 0.32), m = 6;
+      const corners = [[m, H - ih - m], [W - iw - m, H - ih - m], [m, m], [W - iw - m, m]];
+      const free = corners.map(([x, y]) => ({ x, y, n: dots.filter(d => d.xy[0] > x - 8 && d.xy[0] < x + iw + 8 && d.xy[1] > y - 8 && d.xy[1] < y + ih + 8).length }))
+        .sort((a, b) => a.n - b.n)[0];
+      if (free.n === 0) {
+        inset = { x: free.x, y: free.y, w: iw, h: ih };
+        blocked = [{ x0: inset.x - 4, y0: inset.y - 4, x1: inset.x + iw + 4, y1: inset.y + ih + 4 }];
+      }
+    }
+    const placed = placeLabels(dots, W, H, measure, blocked);
+    const misses = [...placed.labels.values()].filter(l => l.num).length;
+    let close = 0;   // pairs of dots drawn on top of each other
+    for (let i = 0; i < dots.length; i++) for (let j = i + 1; j < dots.length; j++)
+      if (Math.hypot(dots[i].xy[0] - dots[j].xy[0], dots[i].xy[1] - dots[j].xy[1]) < 7) close++;
+    const cand = { projection, dots, placed, inset, score: misses * 1000 + close };
+    if (outliers.length && !inset) cand.score += 100000;   // an inset that can't fit is a last resort
+    if (!best || cand.score < best.score) best = cand;
+    if (cand.score === 0) break;
+  }
+  // 3. Inset contents: the outlying school(s) with their surrounding states
+  let insetLayout = null;
+  if (best.inset) {
+    const { x, y, w, h } = best.inset;
+    const ip = d3.geoMercator().fitExtent([[x + 4, y + 4], [x + w - 4, y + h - 4]], frameFor(outliers, 6, 4));
+    const idots = outliers.map(p => ({ ...p, xy: ip([p.lon, p.lat]) }));
+    // labels inside the inset: place in inset-sized space, then shift into position
+    const local = idots.map(d => ({ ...d, xy: [d.xy[0] - x, d.xy[1] - y] }));
+    const ipl = placeLabels(local, w, h, measure);
+    const labels = new Map();
+    ipl.labels.forEach((l, id) => labels.set(id, l.num ? l : { ...l, x: l.x + x, y: l.y + y,
+      lead: l.lead && { x0: l.lead.x0 + x, y0: l.lead.y0 + y, x1: l.lead.x1 + x, y1: l.lead.y1 + y } }));
+    insetLayout = { ...best.inset, projection: ip, dots: idots, labels };
+  } else if (outliers.length) {
+    // no room for an inset: fall back to one map that includes everyone
+    return buildMapLayout(pts, W, H, pad, measure, d3, true);
+  }
+  return { projection: best.projection, dots: best.dots, labels: best.placed.labels, fontSize: best.placed.fontSize, inset: insetLayout };
+}
+
 // Text width in SVG units, measured with the page's label font (small safety margin)
 const _measureCtx = document.createElement('canvas').getContext('2d');
 function measureLabel(text, size) {
@@ -1653,31 +1726,33 @@ function ConfMapBox({ teams, nav }) {
 
   const layout = useMemo(() => {
     if (!pts.length || !states) return null;
-    // Bounding box of the schools, widened a little so clustered conferences still show context
-    const lons = pts.map(p => p.lon), lats = pts.map(p => p.lat);
-    let [x0, x1, y0, y1] = [Math.min(...lons), Math.max(...lons), Math.min(...lats), Math.max(...lats)];
-    const minLon = 1.6, minLat = 1.0;
-    if (x1 - x0 < minLon) { const c = (x0 + x1) / 2; x0 = c - minLon / 2; x1 = c + minLon / 2; }
-    if (y1 - y0 < minLat) { const c = (y0 + y1) / 2; y0 = c - minLat / 2; y1 = c + minLat / 2; }
-    const mx = (x1 - x0) * 0.08, my = (y1 - y0) * 0.08;
-    x0 -= mx; x1 += mx; y0 -= my; y1 += my;
-    const frame = { type: 'MultiPoint', coordinates: [
-      [x0, y0], [x1, y0], [x0, y1], [x1, y1], [(x0 + x1) / 2, y0], [(x0 + x1) / 2, y1],
-    ] };
-    const projection = d3.geoAlbers()
-      .rotate([-(x0 + x1) / 2, 0]).center([0, (y0 + y1) / 2])
-      .fitExtent([[pad, pad], [W - pad, H - pad]], frame);
-    const path = d3.geoPath(projection);
-    const dots = pts.map(p => ({ ...p, xy: projection([p.lon, p.lat]) }))
-      .filter(p => p.xy).sort((a, b) => a.xy[1] - b.xy[1]);
-    const placed = placeLabels(dots, W, H, measureLabel);
-    return { path, dots, ...placed };
+    const L = buildMapLayout(pts, W, H, pad, measureLabel, d3);
+    return { ...L, path: d3.geoPath(L.projection), insetPath: L.inset ? d3.geoPath(L.inset.projection) : null };
   }, [pts, states, W, pad, fontTick]);
 
   if (!layout) return null;
-  const { path, dots, labels, fontSize } = layout;
-  const numbered = dots.filter(d => labels.get(d.id) && labels.get(d.id).num)
-    .sort((a, b) => labels.get(a.id).num - labels.get(b.id).num);
+  const { path, dots, labels, fontSize, inset, insetPath } = layout;
+  const allLabels = new Map([...labels, ...(inset ? inset.labels : [])]);
+  const allDots = [...dots, ...(inset ? inset.dots : [])];
+  const numbered = allDots.filter(d => allLabels.get(d.id) && allLabels.get(d.id).num)
+    .sort((a, b) => allLabels.get(a.id).num - allLabels.get(b.id).num);
+  const drawLeaders = (ds) => ds.map(p => {
+    const l = allLabels.get(p.id);
+    return l && l.lead ? <line key={'l' + p.id} x1={l.lead.x0} y1={l.lead.y0} x2={l.lead.x1} y2={l.lead.y1} stroke="#5A7080" strokeWidth="0.8"/> : null;
+  });
+  const drawDots = (ds) => ds.map(p => {
+    const l = allLabels.get(p.id) || {};
+    return (
+      <g key={p.id} style={{cursor:'pointer'}} onClick={() => nav(`#/team/${p.id}`)}>
+        <title>{p.name}</title>
+        <circle cx={p.xy[0]} cy={p.xy[1]} r="5" fill="#081F2C" stroke="#00AEEF" strokeWidth="1.5"/>
+        {l.num
+          ? <text x={p.xy[0]} y={p.xy[1] + 2.4} textAnchor="middle" fontSize="6.5" fontWeight="600" fill="#fff" fontFamily="'IBM Plex Sans',sans-serif">{l.num}</text>
+          : <text x={l.x} y={l.y} fontSize={fontSize} fontWeight="500" fill="#0D1B26" fontFamily="'IBM Plex Sans',sans-serif"
+              stroke="#F7FAFC" strokeWidth="3" strokeLinejoin="round" style={{paintOrder:'stroke'}}>{p.name}</text>}
+      </g>
+    );
+  });
 
   return (
     <div className="cbox">
@@ -1687,27 +1762,27 @@ function ConfMapBox({ teams, nav }) {
           {states.map((f, i) => (
             <path key={f.id || i} d={path(f) || ''} fill="#E3EAF1" stroke="#B9C6D3" strokeWidth="0.8" strokeLinejoin="round"/>
           ))}
-          {dots.map(p => {
-            const l = labels.get(p.id);
-            return l && l.lead ? <line key={'l' + p.id} x1={l.lead.x0} y1={l.lead.y0} x2={l.lead.x1} y2={l.lead.y1} stroke="#5A7080" strokeWidth="0.8"/> : null;
-          })}
-          {dots.map(p => {
-            const l = labels.get(p.id) || {};
-            return (
-              <g key={p.id} style={{cursor:'pointer'}} onClick={() => nav(`#/team/${p.id}`)}>
-                <title>{p.name}</title>
-                <circle cx={p.xy[0]} cy={p.xy[1]} r="5" fill="#081F2C" stroke="#00AEEF" strokeWidth="1.5"/>
-                {l.num
-                  ? <text x={p.xy[0]} y={p.xy[1] + 2.4} textAnchor="middle" fontSize="6.5" fontWeight="600" fill="#fff" fontFamily="'IBM Plex Sans',sans-serif">{l.num}</text>
-                  : <text x={l.x} y={l.y} fontSize={fontSize} fontWeight="500" fill="#0D1B26" fontFamily="'IBM Plex Sans',sans-serif"
-                      stroke="#F7FAFC" strokeWidth="3" strokeLinejoin="round" style={{paintOrder:'stroke'}}>{p.name}</text>}
+          {drawLeaders(dots)}
+          {drawDots(dots)}
+          {inset && (
+            <g>
+              {/* Inset for a school far from the rest of the conference */}
+              <clipPath id="conf-map-inset"><rect x={inset.x} y={inset.y} width={inset.w} height={inset.h} rx="4"/></clipPath>
+              <rect x={inset.x} y={inset.y} width={inset.w} height={inset.h} rx="4" fill="#F7FAFC"/>
+              <g clipPath="url(#conf-map-inset)">
+                {states.map((f, i) => (
+                  <path key={'i' + (f.id || i)} d={insetPath(f) || ''} fill="#E3EAF1" stroke="#B9C6D3" strokeWidth="0.8" strokeLinejoin="round"/>
+                ))}
               </g>
-            );
-          })}
+              <rect x={inset.x} y={inset.y} width={inset.w} height={inset.h} rx="4" fill="none" stroke="#9FB0C0" strokeWidth="1"/>
+              {drawLeaders(inset.dots)}
+              {drawDots(inset.dots)}
+            </g>
+          )}
         </svg>
         {numbered.length > 0 && (
           <div className="npi-note" style={{color:'var(--navy)'}}>
-            {numbered.map(d => <span key={d.id} style={{marginRight:'.8rem',whiteSpace:'nowrap'}}><b>{labels.get(d.id).num}</b> {d.name}</span>)}
+            {numbered.map(d => <span key={d.id} style={{marginRight:'.8rem',whiteSpace:'nowrap'}}><b>{allLabels.get(d.id).num}</b> {d.name}</span>)}
           </div>
         )}
         <div className="npi-note">Click a school to open its team page.{pts.length < teams.length ? ' ' + (teams.length - pts.length) + ' school(s) missing a location.' : ''}</div>
