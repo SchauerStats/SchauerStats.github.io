@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Schauer Stats | D3 Men's Basketball Ratings</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23081F2C'/%3E%3Crect x='5'  y='20' width='6' height='8' rx='1' fill='white' opacity='.55'/%3E%3Crect x='13' y='13' width='6' height='15' rx='1' fill='white'/%3E%3Crect x='21' y='16' width='6' height='12' rx='1' fill='white' opacity='.75'/%3E%3C/svg%3E" />
-  <meta name="description" content="Schauer Stats — computer ratings, score predictions, and resume quality (wins above bubble) for all NCAA Division III men's basketball teams. Opponent-adjusted predictive ratings updated throughout the season." />
+  <meta name="description" content="Schauer Stats — computer ratings, score predictions, and resume quality (wins above bubble and strength of record) for all NCAA Division III men's basketball teams. Opponent-adjusted predictive ratings updated throughout the season." />
   <meta name="keywords" content="D3 basketball ratings, Division III men's basketball, D3 computer ratings, NCAA D3 basketball rankings, D3 basketball predictions, wins above bubble D3, D3 basketball analytics, predictive ratings D3, D3 mens basketball computer ratings" />
   <meta name="author" content="Jacob Schauer" />
   <meta name="robots" content="index, follow" />
@@ -19,7 +19,7 @@
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:site" content="@jacob_schauer" />
   <meta name="twitter:title" content="Schauer Stats | D3 Men's Basketball Ratings" />
-  <meta name="twitter:description" content="Computer ratings, score predictions, and wins above bubble for all NCAA D3 men's basketball teams." />
+  <meta name="twitter:description" content="Computer ratings, score predictions, and resume quality for all NCAA D3 men's basketball teams." />
   <script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
   <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
   <script src="https://unpkg.com/@babel/standalone@7.23.5/babel.min.js"></script>
@@ -105,7 +105,7 @@
     tbody td { padding:.52rem .85rem; font-size:.83rem; }
     .rc { color:var(--muted); font-family:'IBM Plex Mono',monospace; font-size:.75rem; width:42px; text-align:center; }
 
-    /* Mobile: layout matching screenshot #2 — tight, single-line team names */
+    /* Mobile: tight layout with single-line team names */
     @media(max-width:680px) {
       table        { min-width:0 !important; width:100%; }
       tbody td     { padding:.2rem .2rem; font-size:.64rem; }
@@ -257,9 +257,6 @@
     .pteam:hover { color:var(--accent); text-decoration:underline; }
     .ppts { font-family:'IBM Plex Mono',monospace; font-size:.79rem; color:var(--muted); white-space:nowrap; }
 
-    /* ACCURACY */
-
-
     /* CONFERENCES */
     .chdr { background:var(--navy); border-radius:10px; padding:1.4rem 1.5rem; color:#fff; border-bottom:2px solid var(--cyan);
             margin-bottom:1.2rem; display:flex; align-items:center; gap:2rem; flex-wrap:wrap; }
@@ -395,7 +392,7 @@ function srt(arr, c, d) {
 function fmtS(d) { try { return new Date(d+'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric'}); } catch { return d; } }
 function fmtL(d) { try { return new Date(d+'T12:00:00').toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric'}); } catch { return d; } }
 function Spin()      { return <div className="spinner" />; }
-function ErrMsg({m}) { return <div className="errmsg">Could not load data: {m}<br/><small>Make sure data files are committed to your repo.</small></div>; }
+function ErrMsg({m}) { return <div className="errmsg">Could not load data: {m}<br/><small>Try refreshing the page.</small></div>; }
 
 // SORTABLE TH — 'tip' prop renders a native browser tooltip on hover
 function Th({ col, sc, ico, tog, children, style, className, tip }) {
@@ -441,7 +438,7 @@ function HomePage({ nav }) {
   const cards = [
     {
       title: 'D3 Team Ratings',
-      desc:  'Predictive ratings and resume quality (wins above bubble) for all 400+ D3 teams.',
+      desc:  'Predictive ratings and resume quality (WAB and SOR) for all 400+ D3 teams.',
       btn:   'View Ratings',
       href:  '#/ratings',
       // Icon: ranked list with medal/trophy bars
@@ -765,7 +762,7 @@ function AccuracyPage({ nav }) {
 }
 
 // RATING HISTORY CHART
-// y-axis fixed at -47..47 so all teams are on the same scale
+// y-axis always spans at least -30..30 so teams are on a comparable scale
 // x-axis shows season ranges e.g. "12-13" — all inside JS expression braces, no raw apostrophes
 function RHChart({ history }) {
   if (!history || history.length < 2) return <div className="empty">Not enough history to display.</div>;
@@ -1101,7 +1098,7 @@ function TeamPage({ teamId, nav }) {
   if (!team) return (
     <div className="page">
       <button className="back-btn" onClick={() => nav('#/ratings')}>&larr; All Teams</button>
-      <div className="errmsg">Team not found. Make sure data files are up to date.</div>
+      <div className="errmsg">Team not found.</div>
     </div>
   );
 
@@ -1305,7 +1302,6 @@ function ConferencesPage({ nav }) {
   const [oLo,oHi]   = avgOff.length   ? [Math.min(...avgOff),   Math.max(...avgOff)]   : [0,1];
   const [dLo,dHi]   = avgDef.length   ? [Math.min(...avgDef),   Math.max(...avgDef)]   : [0,1];
   const [rLo,rHi]   = avgRat.length   ? [Math.min(...avgRat),   Math.max(...avgRat)]   : [0,1];
-  // tLo/tHi removed — tempo column no longer uses conditional formatting
   const [resLo,resHi] = avgRes.length ? [Math.min(...avgRes),   Math.max(...avgRes)]   : [0,1];
   const avgWq = rows.map(r => r.avg_sor).filter(v => v != null && isFinite(v));
   const [wqLo,wqHi] = avgWq.length ? [Math.min(...avgWq), Math.max(...avgWq)] : [0,1];
@@ -1387,8 +1383,8 @@ function ConferencePage({ confId, nav }) {
   if (error)   return <ErrMsg m={error} />;
   if (!conf)   return (
     <div className="page">
-      <button className="back-btn" onClick={() => nav('#/conferences')}>&larr; Conferences</button>
-      <div className="errmsg">Conference not found. (ID: "{confId}")</div>
+      <button className="back-btn" onClick={() => nav('#/conferences')}>&larr; All Conferences</button>
+      <div className="errmsg">Conference not found.</div>
     </div>
   );
 
