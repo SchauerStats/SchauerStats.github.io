@@ -294,7 +294,7 @@
 <div id="root"></div>
 
 <script type="text/babel">
-const { useState, useEffect, useMemo, useCallback } = React;
+const { useState, useEffect, useMemo, useCallback, useRef } = React;
 
 // DATA FETCHING
 const _cache = {};
@@ -1643,7 +1643,8 @@ function buildMapLayout(pts, W, H, pad, measure, d3, noInset = false) {
     if (far.length && far.length <= 2) { outliers = far; main = pts.filter(p => !far.includes(p)); }
   }
   // 2. Try the widest view first; step in only if some names would not fit or dots would sit on top of each other
-  const spans = [[7, 4.6], [5.6, 3.7], [4.4, 2.9], [3.4, 2.2], [2.5, 1.6], [1.8, 1.15], [1.3, 0.85], [0.95, 0.62], [0.7, 0.45]];
+  const spans = [[7, 4.6], [6.2, 4.1], [5.6, 3.7], [5, 3.3], [4.4, 2.9], [3.9, 2.55], [3.4, 2.2], [2.9, 1.9], [2.5, 1.6], [2.1, 1.38],
+    [1.8, 1.15], [1.5, 1], [1.3, 0.85], [1.1, 0.72], [0.95, 0.62], [0.8, 0.52], [0.7, 0.45], [0.6, 0.39]];
   let best = null;
   for (const [sx, sy] of spans) {
     const projection = d3.geoMercator().fitExtent([[pad, pad], [W - pad, H - pad]], frameFor(main, sx, sy));
@@ -1722,13 +1723,46 @@ function ConfMapBox({ teams, nav }) {
   }, [data, teams]);
 
   const narrow = window.matchMedia('(max-width:680px)').matches;
-  const W = narrow ? 380 : 560, H = 340, pad = narrow ? 18 : 22;
+  // Desktop: the map's height is measured to line up with the NPI Simulations box beside it.
+  // Phones stack the two boxes, so the map keeps a fixed shape there.
+  const boxRef = useRef(null);
+  const [deskH, setDeskH] = useState(215);
+  const W = narrow ? 380 : 560, H = narrow ? 340 : deskH, pad = narrow ? 18 : 16;
 
   const layout = useMemo(() => {
     if (!pts.length || !states) return null;
     const L = buildMapLayout(pts, W, H, pad, measureLabel, d3);
     return { ...L, path: d3.geoPath(L.projection), insetPath: L.inset ? d3.geoPath(L.inset.projection) : null };
-  }, [pts, states, W, pad, fontTick]);
+  }, [pts, states, W, H, pad, fontTick]);
+
+  useEffect(() => {
+    const el = boxRef.current;
+    if (narrow || !el || typeof ResizeObserver === 'undefined') return;
+    // Height of a box's own content (header + padding + children), ignoring any grid stretching
+    const natural = box => {
+      const hdr = box.querySelector('.box-hdr'), body = box.querySelector('.box-body');
+      const cs = getComputedStyle(body);
+      let t = (hdr ? hdr.getBoundingClientRect().height : 0) + parseFloat(cs.paddingTop) + parseFloat(cs.paddingBottom);
+      [...body.children].forEach(ch => {
+        const c = getComputedStyle(ch);
+        t += ch.getBoundingClientRect().height + parseFloat(c.marginTop) + parseFloat(c.marginBottom);
+      });
+      return t;
+    };
+    const fit = () => {
+      const sib = el.previousElementSibling, svg = el.querySelector('svg');
+      if (!sib || !sib.querySelector('.box-body') || !svg) return;
+      const r = svg.getBoundingClientRect();
+      if (!r.width) return;
+      const target = natural(sib) - (natural(el) - r.height);   // svg height that makes the boxes match
+      const h = Math.max(170, Math.min(260, Math.round(target * W / r.width)));
+      setDeskH(prev => Math.abs(prev - h) >= 2 ? h : prev);
+    };
+    fit();
+    const ro = new ResizeObserver(fit);
+    ro.observe(el.parentElement);
+    return () => ro.disconnect();
+  }, [!!layout, fontTick, narrow]);
 
   if (!layout) return null;
   const { path, dots, labels, fontSize, inset, insetPath } = layout;
@@ -1755,7 +1789,7 @@ function ConfMapBox({ teams, nav }) {
   });
 
   return (
-    <div className="cbox">
+    <div className="cbox" ref={boxRef}>
       <div className="box-hdr"><span>School Locations</span></div>
       <div className="box-body">
         <svg viewBox={`0 0 ${W} ${H}`} style={{width:'100%',display:'block',background:'#F7FAFC',borderRadius:6}} xmlns="http://www.w3.org/2000/svg">
