@@ -245,6 +245,8 @@
     .sbtn.active { background:var(--cyan); color:var(--navy); border-color:var(--cyan); font-weight:600; }
 
     /* PREDICTIONS */
+    /* Phones: month and day always on two lines in the Predictions and Accuracy date columns */
+    @media(max-width:680px) { .pdate span { display:block; } }
     .dhdr { padding:.38rem 1rem; background:var(--bg); font-size:.67rem; font-weight:600;
             color:var(--muted); letter-spacing:.06em; text-transform:uppercase; }
     .prow { display:flex; align-items:center; padding:.52rem 1rem; border-bottom:1px solid var(--border); gap:.75rem; font-size:.83rem; }
@@ -649,7 +651,7 @@ function PredictionsPage({ nav }) {
                 const t2wp = g.team_2_win_prob != null ? Math.round(g.team_2_win_prob * 100) : null;
                 return (
                   <tr key={i}>
-                    <td>{fmtS(g.date)}</td>
+                    <td className="pdate">{(() => { const [mo, dy] = fmtS(g.date).split(' '); return <><span>{mo}</span> <span>{dy}</span></>; })()}</td>
                     <td><span className="tl" onClick={() => nav(`#/team/${g.team_1_id}`)}>{g.team_1}</span></td>
                     <td style={{textAlign:'center'}}>{hfa}</td>
                     <td><span className="tl" onClick={() => nav(`#/team/${g.team_2_id}`)}>{g.team_2}</span></td>
@@ -743,7 +745,7 @@ function AccuracyPage({ nav }) {
                 const as_  = g.team_1_score - g.team_2_score;
                 return (
                   <tr key={i}>
-                    <td>{fmtS(g.date)}</td>
+                    <td className="pdate">{(() => { const [mo, dy] = fmtS(g.date).split(' '); return <><span>{mo}</span> <span>{dy}</span></>; })()}</td>
                     <td><span className="tl" onClick={() => nav(`#/team/${g.team_1_id}`)}>{g.team_1}</span></td>
                     <td style={{textAlign:'center'}}>{hfa}</td>
                     <td><span className="tl" onClick={() => nav(`#/team/${g.team_2_id}`)}>{g.team_2}</span></td>
