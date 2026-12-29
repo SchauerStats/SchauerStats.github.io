@@ -764,9 +764,9 @@ function AccuracyPage({ nav }) {
 // RATING HISTORY CHART
 // y-axis always spans at least -30..30 so teams are on a comparable scale
 // x-axis shows season ranges e.g. "12-13" — all inside JS expression braces, no raw apostrophes
-function RHChart({ history }) {
+function RHChart({ history, extraH = 0 }) {
   if (!history || history.length < 2) return <div className="empty">Not enough history to display.</div>;
-  const W=560, H=190, P={t:14,r:16,b:28,l:40};
+  const W=560, H=190 + extraH, P={t:14,r:16,b:28,l:40};
   const iW=W-P.l-P.r, iH=H-P.t-P.b;
   const seas = history.map(h => h.season);
   const minS=Math.min(...seas), maxS=Math.max(...seas);
@@ -822,13 +822,13 @@ const NPI_VIEWS = {
 };
 const pct = v => v == null ? '-' : Math.round(v * 100) + '%';
 
-function NpiBars({ by, view }) {
+function NpiBars({ by, view, extraH = 0 }) {
   const v = NPI_VIEWS[view];
   const rows = by.losses.map((l,i) => ({ l, share:by.share[i], p:by[v.key][i] }));
   if (!rows.length) return <div className="empty">No simulation data.</div>;
   // Narrower drawing on phones so the labels stay readable when the chart shrinks to fit
   const narrow = window.matchMedia('(max-width:680px)').matches;
-  const W=narrow ? 360 : 560, H=narrow ? 160 : 165, P={t:16,r:6,b:40,l:32};
+  const W=narrow ? 360 : 560, H=narrow ? 160 : 165 + extraH, P={t:16,r:6,b:40,l:32};
   const iW=W-P.l-P.r, iH=H-P.t-P.b;
   const slot = iW / rows.length;
   const bw = Math.min(34, slot * 0.7);
@@ -869,7 +869,7 @@ function simUpdated(file) {
   return isNaN(d) ? null : ' Updated ' + d.toLocaleDateString('en-US', { month:'short', day:'numeric' }) + '.';
 }
 
-function NpiOddsBox({ teamId }) {
+function NpiOddsBox({ teamId, extraH = 0 }) {
   const { data } = useData('npi_sim.json');
   const [view, setView] = useState('at_large');
   const sim = data && data[0] && data[0].teams ? data[0].teams[teamId] : null;
@@ -892,7 +892,7 @@ function NpiOddsBox({ teamId }) {
           <span>Top 8<b>{pct(sim.p_top8)}</b></span>
           <span>Top 16<b>{pct(sim.p_top16)}</b></span>
         </div>
-        <NpiBars by={sim.by_losses_final} view={view} />
+        <NpiBars by={sim.by_losses_final} view={view} extraH={extraH} />
         <div className="npi-note">X-axis = final D3 losses after conf. tournament. Grey % = chance of that many losses.{simUpdated(data[0])}</div>
       </div>
     </div>
@@ -900,10 +900,10 @@ function NpiOddsBox({ teamId }) {
 }
 
 // WAB HISTORY CHART (per-season wins above bubble)
-function WABChart({ history }) {
+function WABChart({ history, extraH = 0 }) {
   const wabData = history.filter(h => h.wab != null);
   if (!wabData || wabData.length < 2) return <div className="empty">Not enough WAB history to display.</div>;
-  const W=560, H=170, P={t:12,r:16,b:28,l:46};
+  const W=560, H=170 + extraH, P={t:12,r:16,b:28,l:46};
   const iW=W-P.l-P.r, iH=H-P.t-P.b;
   const seas = wabData.map(h => h.season);
   const wabs = wabData.map(h => h.wab);
@@ -1057,6 +1057,33 @@ function TeamPage({ teamId, nav }) {
   const [ratingView, setRatingView] = useState('value');
   const [wabView, setWabView] = useState('value');
 
+  // Desktop only: when the games list is longer than the charts beside it, each chart grows
+  // by the same amount so the charts column ends level with the list. Charts never shrink.
+  const gamesRef = useRef(null), chartsRef = useRef(null);
+  const [chartExtra, setChartExtra] = useState(0);   // extra height per chart, in chart (viewBox) units
+  const extraRef = useRef(0);
+  extraRef.current = chartExtra;
+  useEffect(() => {
+    const games = gamesRef.current, col = chartsRef.current;
+    if (!games || !col || typeof ResizeObserver === 'undefined') return;
+    const fit = () => {
+      if (window.matchMedia('(max-width:680px)').matches) { if (extraRef.current) setChartExtra(0); return; }
+      const svgs = [...col.querySelectorAll('.cbox svg')];
+      if (!svgs.length) return;
+      const svgW = svgs[0].getBoundingClientRect().width;
+      if (!svgW) return;
+      const pxPerUnit = svgW / 560;
+      const baseCol = col.getBoundingClientRect().height - extraRef.current * pxPerUnit * svgs.length;
+      const needed = Math.max(0, games.getBoundingClientRect().height - baseCol);
+      const next = Math.round(needed / svgs.length / pxPerUnit);
+      if (Math.abs(next - extraRef.current) >= 1) setChartExtra(next);
+    };
+    fit();
+    const ro = new ResizeObserver(fit);
+    ro.observe(games); ro.observe(col);
+    return () => ro.disconnect();
+  }, [data, teamId]);
+
   const historyRanks = useMemo(() => data ? buildHistoryRanks(data[3] || [], data[0] || []) : {}, [data]);
 
   // Off rank and def rank computed before early returns (hooks must be unconditional)
@@ -1195,7 +1222,7 @@ function TeamPage({ teamId, nav }) {
 
       <div className="team-layout">
         {/* LEFT: combined games table */}
-        <div className="scard">
+        <div className="scard" ref={gamesRef}>
           <div className="box-hdr">
             <span>Games ({upcoming.length + past.length})</span>
             {past.length > 0 && (
@@ -1216,8 +1243,8 @@ function TeamPage({ teamId, nav }) {
         </div>
 
         {/* RIGHT: charts stacked */}
-        <div className="team-charts-col">
-          <NpiOddsBox teamId={teamId} />
+        <div className="team-charts-col" ref={chartsRef}>
+          <NpiOddsBox teamId={teamId} extraH={chartExtra} />
           <div className="cbox">
             <div className="box-hdr">
               <span>Rating History</span>
@@ -1225,8 +1252,8 @@ function TeamPage({ teamId, nav }) {
             </div>
             <div className="box-body">
               {ratingView === 'rank'
-                ? <RankChart rows={ratingRankRows} H={190} P={{t:14,r:16,b:28,l:40}} emptyMsg="Not enough history to display." />
-                : <RHChart history={hist} />}
+                ? <RankChart rows={ratingRankRows} H={190 + chartExtra} P={{t:14,r:16,b:28,l:40}} emptyMsg="Not enough history to display." />
+                : <RHChart history={hist} extraH={chartExtra} />}
             </div>
           </div>
           <div className="cbox">
@@ -1236,8 +1263,8 @@ function TeamPage({ teamId, nav }) {
             </div>
             <div className="box-body">
               {wabView === 'rank'
-                ? <RankChart rows={wabRankRows} H={170} P={{t:12,r:16,b:28,l:46}} emptyMsg="Not enough WAB history to display." />
-                : <WABChart history={hist} />}
+                ? <RankChart rows={wabRankRows} H={170 + chartExtra} P={{t:12,r:16,b:28,l:46}} emptyMsg="Not enough WAB history to display." />
+                : <WABChart history={hist} extraH={chartExtra} />}
             </div>
           </div>
         </div>
@@ -1465,7 +1492,7 @@ function ConfBidsBox({ confName, confId }) {
   const rows = allRows.filter(r => r.p >= 0.01);
 
   const narrow = window.matchMedia('(max-width:680px)').matches;
-  const W = narrow ? 360 : 560, H = narrow ? 150 : 155, P = { t:16, r:6, b:28, l:32 };
+  const W = narrow ? 360 : 560, H = narrow ? 150 : 185, P = { t:16, r:6, b:28, l:32 };
   const iW = W - P.l - P.r, iH = H - P.t - P.b;
   const slot = iW / Math.max(rows.length, 3);
   const off = P.l + (iW - slot * rows.length) / 2;
