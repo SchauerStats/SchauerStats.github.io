@@ -3,7 +3,7 @@
     "conference_id":"odac",
     "conference":"ODAC",
     "team_count":12,
-    "avg_rating":11.26,
+    "avg_rating":11.23,
     "best_rank":1,
     "team_ids":[
       "randolph-macon",
@@ -44,7 +44,7 @@
     "conference_id":"c2c",
     "conference":"C2C",
     "team_count":7,
-    "avg_rating":3.25,
+    "avg_rating":3.27,
     "best_rank":5,
     "team_ids":[
       "mary-washington",
@@ -248,7 +248,7 @@
     "conference_id":"saa",
     "conference":"SAA",
     "team_count":9,
-    "avg_rating":5.45,
+    "avg_rating":5.42,
     "best_rank":24,
     "team_ids":[
       "trinity-texas",
@@ -473,7 +473,7 @@
     "conference_id":"amcc",
     "conference":"AMCC",
     "team_count":8,
-    "avg_rating":-7.44,
+    "avg_rating":-7.41,
     "best_rank":59,
     "team_ids":[
       "penn-state-behrend",
@@ -578,7 +578,7 @@
     "conference_id":"pac",
     "conference":"PAC",
     "team_count":13,
-    "avg_rating":-5.79,
+    "avg_rating":-5.78,
     "best_rank":80,
     "team_ids":[
       "st-vincent",
@@ -743,7 +743,7 @@
     "conference_id":"usac",
     "conference":"USAC",
     "team_count":8,
-    "avg_rating":-7.66,
+    "avg_rating":-7.69,
     "best_rank":175,
     "team_ids":[
       "n-c-wesleyan",
@@ -760,7 +760,7 @@
     "conference_id":"sliac",
     "conference":"SLIAC",
     "team_count":9,
-    "avg_rating":-12.83,
+    "avg_rating":-12.8,
     "best_rank":176,
     "team_ids":[
       "webster",

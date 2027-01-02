@@ -829,7 +829,7 @@
     "pred_score_2":74.709,
     "error":15.391,
     "t1_wab":0.032,
-    "t2_wab":-0.748
+    "t2_wab":-0.749
   },
   {
     "game_key":"2026-11-06_Beloit_Lakeland",
@@ -925,7 +925,7 @@
     "pred_score_2":66.047,
     "error":10.794,
     "t1_wab":0.022,
-    "t2_wab":-0.692
+    "t2_wab":-0.691
   },
   {
     "game_key":"2026-11-06_Anderson (IN)_Hope",
@@ -988,7 +988,7 @@
     "pred_score_1":90.81,
     "pred_score_2":75.22,
     "error":7.591,
-    "t1_wab":0.047,
+    "t1_wab":0.048,
     "t2_wab":-0.849
   },
   {
@@ -1117,7 +1117,7 @@
     "pred_score_2":64.211,
     "error":2.038,
     "t1_wab":0.188,
-    "t2_wab":-0.344
+    "t2_wab":-0.343
   },
   {
     "game_key":"2026-11-06_Franciscan_John Carroll",
@@ -1133,7 +1133,7 @@
     "pred_score_2":76.638,
     "error":8.595,
     "t1_wab":0.178,
-    "t2_wab":-0.553
+    "t2_wab":-0.552
   },
   {
     "game_key":"2026-11-06_Farmingdale St._Fitchburg St.",
@@ -1309,7 +1309,7 @@
     "pred_score_2":75.877,
     "error":5.017,
     "t1_wab":0.017,
-    "t2_wab":-0.751
+    "t2_wab":-0.75
   },
   {
     "game_key":"2026-11-06_Clarkson_Emmanuel (MA)",
@@ -1484,7 +1484,7 @@
     "pred_score_1":73.441,
     "pred_score_2":62.586,
     "error":15.145,
-    "t1_wab":0.105,
+    "t1_wab":0.106,
     "t2_wab":-0.5
   },
   {
@@ -1516,7 +1516,7 @@
     "pred_score_1":80.472,
     "pred_score_2":81.995,
     "error":37.522,
-    "t1_wab":0.266,
+    "t1_wab":0.267,
     "t2_wab":-0.681
   },
   {
@@ -1917,7 +1917,7 @@
     "pred_score_2":68.89,
     "error":14.676,
     "t1_wab":0.06,
-    "t2_wab":-0.786
+    "t2_wab":-0.783
   },
   {
     "game_key":"2026-11-07_Saint John's (MN)_Wis.-Superior",
@@ -2141,7 +2141,7 @@
     "pred_score_2":60.994,
     "error":1.836,
     "t1_wab":0.038,
-    "t2_wab":-0.344
+    "t2_wab":-0.343
   },
   {
     "game_key":"2026-11-07_Me.-Farmington_Suffolk",
@@ -2204,7 +2204,7 @@
     "pred_score_1":71.268,
     "pred_score_2":72.845,
     "error":20.577,
-    "t1_wab":0.146,
+    "t1_wab":0.145,
     "t2_wab":-0.526
   },
   {
@@ -2653,7 +2653,7 @@
     "pred_score_2":58.998,
     "error":10.899,
     "t1_wab":0.077,
-    "t2_wab":-0.216
+    "t2_wab":-0.22
   },
   {
     "game_key":"2026-11-07_Alfred_Alfred St.",
@@ -2685,7 +2685,7 @@
     "pred_score_2":68.474,
     "error":17.243,
     "t1_wab":0.006,
-    "t2_wab":-0.9
+    "t2_wab":-0.902
   },
   {
     "game_key":"2026-11-07_Adrian_Dubuque",
@@ -2716,8 +2716,8 @@
     "pred_score_1":78.864,
     "pred_score_2":73.818,
     "error":2.954,
-    "t1_wab":0.059,
-    "t2_wab":-0.685
+    "t1_wab":0.06,
+    "t2_wab":-0.684
   },
   {
     "game_key":"2026-11-07_Calvin_Wis.-Stout",
@@ -2749,7 +2749,7 @@
     "pred_score_2":64.098,
     "error":0.471,
     "t1_wab":0.142,
-    "t2_wab":-0.602
+    "t2_wab":-0.603
   },
   {
     "game_key":"2026-11-07_Carlow_Penn St.-Berks",
@@ -3292,7 +3292,7 @@
     "pred_score_1":70.484,
     "pred_score_2":71.817,
     "error":20.333,
-    "t1_wab":0.146,
+    "t1_wab":0.145,
     "t2_wab":-0.806
   },
   {
@@ -3468,7 +3468,7 @@
     "pred_score_1":69.017,
     "pred_score_2":72.928,
     "error":13.91,
-    "t1_wab":0.398,
+    "t1_wab":0.397,
     "t2_wab":-0.618
   },
   {
@@ -3485,7 +3485,7 @@
     "pred_score_2":68.156,
     "error":19.122,
     "t1_wab":0.116,
-    "t2_wab":-0.9
+    "t2_wab":-0.902
   },
   {
     "game_key":"2026-11-08_Eureka_Rhodes",
@@ -3517,7 +3517,7 @@
     "pred_score_2":66.977,
     "error":4.523,
     "t1_wab":0.037,
-    "t2_wab":-0.883
+    "t2_wab":-0.881
   },
   {
     "game_key":"2026-11-09_Juniata_Mount Aloysius",
@@ -3932,7 +3932,7 @@
     "pred_score_1":65.802,
     "pred_score_2":65.898,
     "error":5.095,
-    "t1_wab":0.214,
+    "t1_wab":0.217,
     "t2_wab":-0.883
   },
   {
@@ -3964,7 +3964,7 @@
     "pred_score_1":73.627,
     "pred_score_2":77.189,
     "error":8.562,
-    "t1_wab":0.044,
+    "t1_wab":0.046,
     "t2_wab":-0.935
   },
   {
@@ -4077,7 +4077,7 @@
     "pred_score_2":66.692,
     "error":6.994,
     "t1_wab":0.044,
-    "t2_wab":-0.748
+    "t2_wab":-0.749
   },
   {
     "game_key":"2026-11-10_Cortland_Ithaca",
@@ -4396,7 +4396,7 @@
     "pred_score_1":72.605,
     "pred_score_2":81.075,
     "error":21.47,
-    "t1_wab":0.474,
+    "t1_wab":0.475,
     "t2_wab":-0.761
   },
   {
@@ -4989,7 +4989,7 @@
     "pred_score_2":73.771,
     "error":5.867,
     "t1_wab":0.078,
-    "t2_wab":-0.898
+    "t2_wab":-0.9
   },
   {
     "game_key":"2026-11-11_Aurora_North Central (IL)",
@@ -5180,7 +5180,7 @@
     "pred_score_1":71.196,
     "pred_score_2":78.204,
     "error":13.009,
-    "t1_wab":0.265,
+    "t1_wab":0.264,
     "t2_wab":-0.954
   },
   {
@@ -5276,7 +5276,7 @@
     "pred_score_1":74.921,
     "pred_score_2":72.16,
     "error":3.239,
-    "t1_wab":0.379,
+    "t1_wab":0.378,
     "t2_wab":-0.721
   },
   {
@@ -5692,7 +5692,7 @@
     "pred_score_1":77.265,
     "pred_score_2":75.344,
     "error":7.079,
-    "t1_wab":0.178,
+    "t1_wab":0.177,
     "t2_wab":-0.796
   },
   {
@@ -5869,7 +5869,7 @@
     "pred_score_2":69.023,
     "error":12.186,
     "t1_wab":0.015,
-    "t2_wab":-0.663
+    "t2_wab":-0.662
   },
   {
     "game_key":"2026-11-13_Haverford_Widener",
@@ -6044,8 +6044,8 @@
     "pred_score_1":84.654,
     "pred_score_2":62.221,
     "error":6.567,
-    "t1_wab":0.059,
-    "t2_wab":-0.115
+    "t1_wab":0.06,
+    "t2_wab":-0.117
   },
   {
     "game_key":"2026-11-13_Penn St.-Altoona_Thiel",
@@ -6236,8 +6236,8 @@
     "pred_score_1":83.326,
     "pred_score_2":72.349,
     "error":7.977,
-    "t1_wab":0.252,
-    "t2_wab":-0.57
+    "t1_wab":0.251,
+    "t2_wab":-0.571
   },
   {
     "game_key":"2026-11-13_Bethel (MN)_Greenville",
@@ -6444,8 +6444,8 @@
     "pred_score_1":73.891,
     "pred_score_2":71.114,
     "error":25.223,
-    "t1_wab":0.072,
-    "t2_wab":-0.842
+    "t1_wab":0.071,
+    "t2_wab":-0.84
   },
   {
     "game_key":"2026-11-13_Goucher_Penn St.-Abington",
@@ -6509,7 +6509,7 @@
     "pred_score_2":65.459,
     "error":8.328,
     "t1_wab":0.104,
-    "t2_wab":-0.861
+    "t2_wab":-0.863
   },
   {
     "game_key":"2026-11-13_Emmanuel (MA)_Roger Williams",
@@ -6925,7 +6925,7 @@
     "pred_score_2":71.578,
     "error":25.581,
     "t1_wab":0.214,
-    "t2_wab":-0.344
+    "t2_wab":-0.343
   },
   {
     "game_key":"2026-11-14_John Jay_St. John Fisher",
@@ -7356,7 +7356,7 @@
     "pred_score_1":76.513,
     "pred_score_2":74.371,
     "error":14.858,
-    "t1_wab":0.178,
+    "t1_wab":0.177,
     "t2_wab":-0.81
   },
   {
@@ -7428,16 +7428,16 @@
     "date":"2026-11-14",
     "team_1":"Roanoke",
     "team_1_id":"roanoke",
-    "team_1_hfa":0,
+    "team_1_hfa":1,
     "team_2":"Salisbury",
     "team_2_id":"salisbury",
     "team_1_score":88,
     "team_2_score":56,
-    "pred_score_1":77.773,
-    "pred_score_2":59.749,
-    "error":13.976,
-    "t1_wab":0.158,
-    "t2_wab":-0.159
+    "pred_score_1":78.952,
+    "pred_score_2":58.57,
+    "error":11.617,
+    "t1_wab":0.116,
+    "t2_wab":-0.117
   },
   {
     "game_key":"2026-11-14_Marietta_Pitt.-Bradford",
@@ -7517,7 +7517,7 @@
     "pred_score_2":75.371,
     "error":2.473,
     "t1_wab":0.027,
-    "t2_wab":-0.663
+    "t2_wab":-0.662
   },
   {
     "game_key":"2026-11-14_Penn St.-Abington_Pratt",
@@ -7748,16 +7748,16 @@
     "date":"2026-11-14",
     "team_1":"Greensboro",
     "team_1_id":"greensboro",
-    "team_1_hfa":-1,
+    "team_1_hfa":0,
     "team_2":"Pitt-Greensburg",
     "team_2_id":"pitt-greensburg",
     "team_1_score":71,
     "team_2_score":66,
-    "pred_score_1":71.82,
-    "pred_score_2":80.329,
-    "error":13.509,
-    "t1_wab":0.117,
-    "t2_wab":-0.949
+    "pred_score_1":73.081,
+    "pred_score_2":79.067,
+    "error":10.986,
+    "t1_wab":0.085,
+    "t2_wab":-0.929
   },
   {
     "game_key":"2026-11-14_Brooklyn_Saint Elizabeth",
@@ -8013,7 +8013,7 @@
     "pred_score_2":64.619,
     "error":1.384,
     "t1_wab":0.142,
-    "t2_wab":-0.685
+    "t2_wab":-0.684
   },
   {
     "game_key":"2026-11-14_Austin_Schreiner",
@@ -8045,7 +8045,7 @@
     "pred_score_2":81.263,
     "error":17.323,
     "t1_wab":0.277,
-    "t2_wab":-0.869
+    "t2_wab":-0.87
   },
   {
     "game_key":"2026-11-14_Augsburg_Wartburg",
@@ -8236,7 +8236,7 @@
     "pred_score_1":78.345,
     "pred_score_2":63.588,
     "error":3.757,
-    "t1_wab":0.047,
+    "t1_wab":0.048,
     "t2_wab":-0.75
   },
   {
@@ -8859,7 +8859,7 @@
     "team_2_score":78,
     "pred_score_1":85.576,
     "pred_score_2":69.902,
-    "error":11.673,
+    "error":11.674,
     "t1_wab":0.445,
     "t2_wab":-0.176
   },
@@ -8909,7 +8909,7 @@
     "pred_score_2":70.978,
     "error":0.872,
     "t1_wab":0.027,
-    "t2_wab":-0.751
+    "t2_wab":-0.75
   },
   {
     "game_key":"2026-11-15_SUNY Oneonta_St. John Fisher",
@@ -9036,7 +9036,7 @@
     "pred_score_1":77.72,
     "pred_score_2":85.008,
     "error":12.288,
-    "t1_wab":0.43,
+    "t1_wab":0.429,
     "t2_wab":-0.575
   },
   {
@@ -9049,9 +9049,9 @@
     "team_2_id":"johns-hopkins",
     "team_1_score":84,
     "team_2_score":81,
-    "pred_score_1":71.94,
-    "pred_score_2":69.069,
-    "error":0.129,
+    "pred_score_1":71.939,
+    "pred_score_2":69.07,
+    "error":0.131,
     "t1_wab":0.776,
     "t2_wab":-0.163
   },
@@ -9161,9 +9161,9 @@
     "team_2_id":"chatham",
     "team_1_score":77,
     "team_2_score":66,
-    "pred_score_1":77.485,
-    "pred_score_2":73.913,
-    "error":7.428,
+    "pred_score_1":77.484,
+    "pred_score_2":73.914,
+    "error":7.43,
     "t1_wab":0.071,
     "t2_wab":-0.762
   },
@@ -9210,7 +9210,7 @@
     "team_1_score":77,
     "team_2_score":62,
     "pred_score_1":63.463,
-    "pred_score_2":76.8,
+    "pred_score_2":76.799,
     "error":28.337,
     "t1_wab":0.164,
     "t2_wab":-0.917
@@ -9595,7 +9595,7 @@
     "team_2_score":72,
     "pred_score_1":82.516,
     "pred_score_2":84.354,
-    "error":6.839,
+    "error":6.838,
     "t1_wab":0.045,
     "t2_wab":-0.978
   },
@@ -9641,9 +9641,9 @@
     "team_2_id":"rochester-tech",
     "team_1_score":66,
     "team_2_score":51,
-    "pred_score_1":85.295,
-    "pred_score_2":69.199,
-    "error":1.095,
+    "pred_score_1":85.293,
+    "pred_score_2":69.201,
+    "error":1.092,
     "t1_wab":0.087,
     "t2_wab":-0.679
   },
@@ -9769,10 +9769,10 @@
     "team_2_id":"notre-dame-md",
     "team_1_score":87,
     "team_2_score":69,
-    "pred_score_1":85.547,
-    "pred_score_2":79.65,
-    "error":12.103,
-    "t1_wab":0.05,
+    "pred_score_1":85.546,
+    "pred_score_2":79.652,
+    "error":12.106,
+    "t1_wab":0.049,
     "t2_wab":-0.898
   },
   {
@@ -9836,7 +9836,7 @@
     "pred_score_1":78.681,
     "pred_score_2":74.165,
     "error":16.483,
-    "t1_wab":0.071,
+    "t1_wab":0.07,
     "t2_wab":-0.561
   },
   {
@@ -9868,7 +9868,7 @@
     "pred_score_1":72.794,
     "pred_score_2":82.706,
     "error":19.912,
-    "t1_wab":0.379,
+    "t1_wab":0.378,
     "t2_wab":-0.944
   },
   {
@@ -9913,9 +9913,9 @@
     "team_2_id":"denison",
     "team_1_score":91,
     "team_2_score":89,
-    "pred_score_1":70.262,
-    "pred_score_2":78.135,
-    "error":9.873,
+    "pred_score_1":70.263,
+    "pred_score_2":78.133,
+    "error":9.87,
     "t1_wab":0.587,
     "t2_wab":-0.796
   },
@@ -9977,7 +9977,7 @@
     "team_2_id":"penn-state-altoona",
     "team_1_score":68,
     "team_2_score":45,
-    "pred_score_1":87.964,
+    "pred_score_1":87.965,
     "pred_score_2":70.409,
     "error":5.444,
     "t1_wab":0.027,
@@ -10153,9 +10153,9 @@
     "team_2_id":"muhlenberg",
     "team_1_score":82,
     "team_2_score":71,
-    "pred_score_1":80.38,
-    "pred_score_2":68.759,
-    "error":0.622,
+    "pred_score_1":80.382,
+    "pred_score_2":68.757,
+    "error":0.624,
     "t1_wab":0.131,
     "t2_wab":-0.619
   },
@@ -10188,8 +10188,8 @@
     "pred_score_1":68.157,
     "pred_score_2":74.093,
     "error":10.937,
-    "t1_wab":0.17,
-    "t2_wab":-0.907
+    "t1_wab":0.171,
+    "t2_wab":-0.908
   },
   {
     "game_key":"2026-11-18_John Jay_Saint Elizabeth",
@@ -10313,9 +10313,9 @@
     "team_2_id":"wilson",
     "team_1_score":66,
     "team_2_score":65,
-    "pred_score_1":84.382,
+    "pred_score_1":84.381,
     "pred_score_2":77.23,
-    "error":6.152,
+    "error":6.151,
     "t1_wab":0.007,
     "t2_wab":-0.905
   },
@@ -10329,10 +10329,10 @@
     "team_2_id":"greensboro",
     "team_1_score":112,
     "team_2_score":93,
-    "pred_score_1":98.293,
-    "pred_score_2":76.802,
-    "error":2.492,
-    "t1_wab":0.072,
+    "pred_score_1":98.444,
+    "pred_score_2":76.632,
+    "error":2.812,
+    "t1_wab":0.071,
     "t2_wab":-0.597
   },
   {
@@ -10361,9 +10361,9 @@
     "team_2_id":"lancaster-bible",
     "team_1_score":79,
     "team_2_score":72,
-    "pred_score_1":74.738,
-    "pred_score_2":72.167,
-    "error":4.429,
+    "pred_score_1":74.737,
+    "pred_score_2":72.168,
+    "error":4.432,
     "t1_wab":0.319,
     "t2_wab":-0.458
   },
@@ -10377,9 +10377,9 @@
     "team_2_id":"mount-aloysius",
     "team_1_score":94,
     "team_2_score":90,
-    "pred_score_1":84.777,
+    "pred_score_1":84.778,
     "pred_score_2":77.333,
-    "error":3.444,
+    "error":3.445,
     "t1_wab":0.032,
     "t2_wab":-0.981
   },
@@ -10460,7 +10460,7 @@
     "pred_score_1":72.082,
     "pred_score_2":67.845,
     "error":0.762,
-    "t1_wab":0.025,
+    "t1_wab":0.026,
     "t2_wab":-0.936
   },
   {
@@ -10473,9 +10473,9 @@
     "team_2_id":"franklin-and-marshall",
     "team_1_score":76,
     "team_2_score":75,
-    "pred_score_1":57.845,
-    "pred_score_2":64.434,
-    "error":7.589,
+    "pred_score_1":57.852,
+    "pred_score_2":64.426,
+    "error":7.574,
     "t1_wab":0.329,
     "t2_wab":-0.883
   },
@@ -10490,8 +10490,8 @@
     "team_1_score":74,
     "team_2_score":61,
     "pred_score_1":67.517,
-    "pred_score_2":64.791,
-    "error":10.274,
+    "pred_score_2":64.792,
+    "error":10.275,
     "t1_wab":0.275,
     "t2_wab":-0.451
   },
@@ -10601,9 +10601,9 @@
     "team_2_id":"stevenson",
     "team_1_score":78,
     "team_2_score":67,
-    "pred_score_1":73.525,
-    "pred_score_2":72.589,
-    "error":10.064,
+    "pred_score_1":73.517,
+    "pred_score_2":72.597,
+    "error":10.079,
     "t1_wab":0.06,
     "t2_wab":-0.79
   },
@@ -10649,11 +10649,11 @@
     "team_2_id":"waynesburg",
     "team_1_score":99,
     "team_2_score":78,
-    "pred_score_1":80.612,
-    "pred_score_2":66.767,
-    "error":7.155,
+    "pred_score_1":80.747,
+    "pred_score_2":66.634,
+    "error":6.887,
     "t1_wab":0.011,
-    "t2_wab":-0.883
+    "t2_wab":-0.881
   },
   {
     "game_key":"2026-11-18_Pitt.-Bradford_Westminster (PA)",
@@ -10669,7 +10669,7 @@
     "pred_score_2":82.991,
     "error":10.074,
     "t1_wab":0.029,
-    "t2_wab":-0.663
+    "t2_wab":-0.662
   },
   {
     "game_key":"2026-11-18_Penn St. Harrisburg_Swarthmore",
@@ -10729,11 +10729,11 @@
     "team_2_id":"mary-baldwin",
     "team_1_score":70,
     "team_2_score":57,
-    "pred_score_1":74.202,
-    "pred_score_2":66.408,
-    "error":5.206,
+    "pred_score_1":74.204,
+    "pred_score_2":66.406,
+    "error":5.202,
     "t1_wab":0.032,
-    "t2_wab":-0.801
+    "t2_wab":-0.802
   },
   {
     "game_key":"2026-11-18_Lycoming_Wilkes",
@@ -10889,7 +10889,7 @@
     "team_2_id":"bard",
     "team_1_score":90,
     "team_2_score":66,
-    "pred_score_1":77.026,
+    "pred_score_1":77.027,
     "pred_score_2":74.155,
     "error":21.128,
     "t1_wab":0.008,
@@ -10905,11 +10905,11 @@
     "team_2_id":"wittenberg",
     "team_1_score":98,
     "team_2_score":60,
-    "pred_score_1":67.461,
-    "pred_score_2":63.744,
-    "error":34.283,
+    "pred_score_1":67.469,
+    "pred_score_2":63.737,
+    "error":34.267,
     "t1_wab":0.136,
-    "t2_wab":-0.685
+    "t2_wab":-0.684
   },
   {
     "game_key":"2026-11-18_Averett_Southern Va.",
@@ -10921,9 +10921,9 @@
     "team_2_id":"southern-virginia",
     "team_1_score":72,
     "team_2_score":67,
-    "pred_score_1":77.494,
-    "pred_score_2":71.097,
-    "error":1.397,
+    "pred_score_1":77.483,
+    "pred_score_2":71.109,
+    "error":1.374,
     "t1_wab":0.046,
     "t2_wab":-0.848
   },
@@ -10956,7 +10956,7 @@
     "pred_score_1":86.618,
     "pred_score_2":74.163,
     "error":7.545,
-    "t1_wab":0.131,
+    "t1_wab":0.13,
     "t2_wab":-0.368
   },
   {
@@ -10989,7 +10989,7 @@
     "pred_score_2":72.245,
     "error":6.235,
     "t1_wab":0.163,
-    "t2_wab":-0.692
+    "t2_wab":-0.691
   },
   {
     "game_key":"2026-11-18_Anderson (IN)_Trine",
@@ -11017,9 +11017,9 @@
     "team_2_id":"grove-city",
     "team_1_score":64,
     "team_2_score":62,
-    "pred_score_1":59.479,
-    "pred_score_2":62.757,
-    "error":5.278,
+    "pred_score_1":59.471,
+    "pred_score_2":62.765,
+    "error":5.294,
     "t1_wab":0.037,
     "t2_wab":-0.954
   },
@@ -11068,7 +11068,7 @@
     "pred_score_1":75.491,
     "pred_score_2":71.303,
     "error":0.188,
-    "t1_wab":0.095,
+    "t1_wab":0.096,
     "t2_wab":-0.902
   },
   {
@@ -11145,9 +11145,9 @@
     "team_2_id":"cairn",
     "team_1_score":96,
     "team_2_score":78,
-    "pred_score_1":86.879,
-    "pred_score_2":70.145,
-    "error":1.266,
+    "pred_score_1":86.878,
+    "pred_score_2":70.146,
+    "error":1.268,
     "t1_wab":0.005,
     "t2_wab":-0.913
   },
@@ -11209,10 +11209,10 @@
     "team_2_id":"eastern-mennonite",
     "team_1_score":67,
     "team_2_score":64,
-    "pred_score_1":80.778,
+    "pred_score_1":80.779,
     "pred_score_2":57.316,
-    "error":20.462,
-    "t1_wab":0.265,
+    "error":20.463,
+    "t1_wab":0.264,
     "t2_wab":-0.228
   },
   {
@@ -11229,7 +11229,7 @@
     "pred_score_2":79.67,
     "error":11.232,
     "t1_wab":0.26,
-    "t2_wab":-0.872
+    "t2_wab":-0.873
   },
   {
     "game_key":"2026-11-18_Dominican (IL)_Kalamazoo",
@@ -11353,9 +11353,9 @@
     "team_2_id":"chatham",
     "team_1_score":79,
     "team_2_score":69,
-    "pred_score_1":80.163,
-    "pred_score_2":74.55,
-    "error":4.386,
+    "pred_score_1":80.162,
+    "pred_score_2":74.551,
+    "error":4.389,
     "t1_wab":0.071,
     "t2_wab":-0.7
   },
@@ -11369,9 +11369,9 @@
     "team_2_id":"goucher",
     "team_1_score":66,
     "team_2_score":43,
-    "pred_score_1":79.045,
-    "pred_score_2":62.219,
-    "error":6.174,
+    "pred_score_1":79.044,
+    "pred_score_2":62.22,
+    "error":6.176,
     "t1_wab":0.03,
     "t2_wab":-0.398
   },
@@ -11419,7 +11419,7 @@
     "team_2_score":52,
     "pred_score_1":80.237,
     "pred_score_2":66.628,
-    "error":25.39,
+    "error":25.391,
     "t1_wab":0.147,
     "t2_wab":-0.395
   },
@@ -11481,9 +11481,9 @@
     "team_2_id":"rochester",
     "team_1_score":72,
     "team_2_score":62,
-    "pred_score_1":73.255,
-    "pred_score_2":76.177,
-    "error":12.922,
+    "pred_score_1":73.256,
+    "pred_score_2":76.175,
+    "error":12.919,
     "t1_wab":0.245,
     "t2_wab":-0.806
   },
@@ -11659,7 +11659,7 @@
     "team_2_score":83,
     "pred_score_1":88.005,
     "pred_score_2":70.503,
-    "error":2.503,
+    "error":2.502,
     "t1_wab":0.063,
     "t2_wab":-0.612
   },
@@ -11705,9 +11705,9 @@
     "team_2_id":"marietta",
     "team_1_score":91,
     "team_2_score":90,
-    "pred_score_1":90.9,
-    "pred_score_2":82.432,
-    "error":7.468,
+    "pred_score_1":90.899,
+    "pred_score_2":82.433,
+    "error":7.466,
     "t1_wab":0.236,
     "t2_wab":-0.659
   },
@@ -11769,11 +11769,11 @@
     "team_2_id":"notre-dame-md",
     "team_1_score":83,
     "team_2_score":51,
-    "pred_score_1":91.391,
-    "pred_score_2":60.221,
-    "error":0.83,
+    "pred_score_1":91.248,
+    "pred_score_2":60.348,
+    "error":1.1,
     "t1_wab":0.035,
-    "t2_wab":-0.159
+    "t2_wab":-0.162
   },
   {
     "game_key":"2026-11-20_Pomona-Pitzer_Whitworth",
@@ -11849,11 +11849,11 @@
     "team_2_id":"st-joseph-s-bklyn",
     "team_1_score":80,
     "team_2_score":71,
-    "pred_score_1":79.855,
-    "pred_score_2":63.91,
-    "error":6.945,
+    "pred_score_1":79.979,
+    "pred_score_2":63.8,
+    "error":7.179,
     "t1_wab":0.025,
-    "t2_wab":-0.786
+    "t2_wab":-0.783
   },
   {
     "game_key":"2026-11-20_St. Joseph's (L.I.)_York (NY)",
@@ -11947,7 +11947,7 @@
     "team_2_score":77,
     "pred_score_1":83.171,
     "pred_score_2":80.453,
-    "error":16.281,
+    "error":16.282,
     "t1_wab":0.036,
     "t2_wab":-0.903
   },
@@ -11981,7 +11981,7 @@
     "pred_score_2":77.889,
     "error":7.365,
     "t1_wab":0.293,
-    "t2_wab":-0.553
+    "t2_wab":-0.552
   },
   {
     "game_key":"2026-11-20_Johns Hopkins_Redlands",
@@ -11993,9 +11993,9 @@
     "team_2_id":"johns-hopkins",
     "team_1_score":101,
     "team_2_score":93,
-    "pred_score_1":79.893,
-    "pred_score_2":89.046,
-    "error":17.153,
+    "pred_score_1":79.892,
+    "pred_score_2":89.047,
+    "error":17.155,
     "t1_wab":0.776,
     "t2_wab":-0.395
   },
@@ -12009,7 +12009,7 @@
     "team_2_id":"albion",
     "team_1_score":63,
     "team_2_score":60,
-    "pred_score_1":82.13,
+    "pred_score_1":82.129,
     "pred_score_2":83.341,
     "error":4.212,
     "t1_wab":0.108,
@@ -12041,9 +12041,9 @@
     "team_2_id":"ohio-wesleyan",
     "team_1_score":59,
     "team_2_score":48,
-    "pred_score_1":66.021,
-    "pred_score_2":66.733,
-    "error":11.712,
+    "pred_score_1":66.02,
+    "pred_score_2":66.734,
+    "error":11.714,
     "t1_wab":0.259,
     "t2_wab":-0.863
   },
@@ -12249,9 +12249,9 @@
     "team_2_id":"illinois-wesleyan",
     "team_1_score":71,
     "team_2_score":62,
-    "pred_score_1":64.807,
-    "pred_score_2":70.765,
-    "error":14.958,
+    "pred_score_1":64.806,
+    "pred_score_2":70.766,
+    "error":14.96,
     "t1_wab":0.424,
     "t2_wab":-0.505
   },
@@ -12345,11 +12345,11 @@
     "team_2_id":"muw",
     "team_1_score":68,
     "team_2_score":56,
-    "pred_score_1":71.013,
+    "pred_score_1":71.012,
     "pred_score_2":69.663,
     "error":10.65,
-    "t1_wab":0.089,
-    "t2_wab":-0.929
+    "t1_wab":0.092,
+    "t2_wab":-0.93
   },
   {
     "game_key":"2026-11-21_Manchester_Wabash",
@@ -12409,7 +12409,7 @@
     "team_2_id":"mary-washington",
     "team_1_score":71,
     "team_2_score":60,
-    "pred_score_1":67.885,
+    "pred_score_1":67.886,
     "pred_score_2":86.759,
     "error":29.873,
     "t1_wab":0.772,
@@ -12425,9 +12425,9 @@
     "team_2_id":"mcdaniel",
     "team_1_score":88,
     "team_2_score":78,
-    "pred_score_1":71.673,
+    "pred_score_1":71.674,
     "pred_score_2":86.678,
-    "error":25.005,
+    "error":25.004,
     "t1_wab":0.055,
     "t2_wab":-0.985
   },
@@ -12522,7 +12522,7 @@
     "team_1_score":72,
     "team_2_score":64,
     "pred_score_1":67.585,
-    "pred_score_2":75.654,
+    "pred_score_2":75.653,
     "error":16.068,
     "t1_wab":0.011,
     "t2_wab":-0.991
@@ -12538,7 +12538,7 @@
     "team_1_score":69,
     "team_2_score":60,
     "pred_score_1":77.39,
-    "pred_score_2":65.82,
+    "pred_score_2":65.819,
     "error":2.57,
     "t1_wab":0.044,
     "t2_wab":-0.685
@@ -12555,9 +12555,9 @@
     "team_2_score":64,
     "pred_score_1":87.858,
     "pred_score_2":55.909,
-    "error":8.95,
+    "error":8.949,
     "t1_wab":0.017,
-    "t2_wab":-0.408
+    "t2_wab":-0.407
   },
   {
     "game_key":"2026-11-21_Hanover_WashU",
@@ -12617,9 +12617,9 @@
     "team_2_id":"haverford",
     "team_1_score":93,
     "team_2_score":78,
-    "pred_score_1":87.107,
-    "pred_score_2":74.529,
-    "error":2.422,
+    "pred_score_1":87.108,
+    "pred_score_2":74.528,
+    "error":2.421,
     "t1_wab":0.087,
     "t2_wab":-0.502
   },
@@ -12649,9 +12649,9 @@
     "team_2_id":"waynesburg",
     "team_1_score":98,
     "team_2_score":70,
-    "pred_score_1":80.562,
-    "pred_score_2":71.594,
-    "error":19.032,
+    "pred_score_1":80.549,
+    "pred_score_2":71.608,
+    "error":19.059,
     "t1_wab":0.023,
     "t2_wab":-0.853
   },
@@ -12665,7 +12665,7 @@
     "team_2_id":"randolph-macon",
     "team_1_score":98,
     "team_2_score":83,
-    "pred_score_1":75.126,
+    "pred_score_1":75.127,
     "pred_score_2":87.67,
     "error":27.544,
     "t1_wab":0.874,
@@ -12684,7 +12684,7 @@
     "pred_score_1":81.65,
     "pred_score_2":58.021,
     "error":9.371,
-    "t1_wab":0.025,
+    "t1_wab":0.026,
     "t2_wab":-0.311
   },
   {
@@ -12763,7 +12763,7 @@
     "team_2_score":60,
     "pred_score_1":73.467,
     "pred_score_2":60.678,
-    "error":6.21,
+    "error":6.211,
     "t1_wab":0.259,
     "t2_wab":-0.296
   },
@@ -12841,9 +12841,9 @@
     "team_2_id":"rochester",
     "team_1_score":71,
     "team_2_score":67,
-    "pred_score_1":70.104,
-    "pred_score_2":79.532,
-    "error":13.428,
+    "pred_score_1":70.105,
+    "pred_score_2":79.531,
+    "error":13.426,
     "t1_wab":0.245,
     "t2_wab":-0.87
   },
@@ -12875,7 +12875,7 @@
     "team_2_score":68,
     "pred_score_1":73.179,
     "pred_score_2":69.087,
-    "error":4.908,
+    "error":4.907,
     "t1_wab":0.015,
     "t2_wab":-0.971
   },
@@ -13001,9 +13001,9 @@
     "team_2_id":"warren-wilson",
     "team_1_score":83,
     "team_2_score":56,
-    "pred_score_1":90.884,
-    "pred_score_2":73.275,
-    "error":9.391,
+    "pred_score_1":90.882,
+    "pred_score_2":73.277,
+    "error":9.395,
     "t1_wab":0.007,
     "t2_wab":-0.907
   },
@@ -13019,7 +13019,7 @@
     "team_2_score":66,
     "pred_score_1":66.439,
     "pred_score_2":64.166,
-    "error":3.726,
+    "error":3.727,
     "t1_wab":0.171,
     "t2_wab":-0.764
   },
@@ -13081,7 +13081,7 @@
     "team_2_id":"shenandoah",
     "team_1_score":61,
     "team_2_score":54,
-    "pred_score_1":64.548,
+    "pred_score_1":64.549,
     "pred_score_2":72.612,
     "error":15.064,
     "t1_wab":0.074,
@@ -13113,11 +13113,11 @@
     "team_2_id":"suny-oneonta",
     "team_1_score":74,
     "team_2_score":48,
-    "pred_score_1":77.65,
-    "pred_score_2":65.162,
-    "error":13.512,
+    "pred_score_1":77.535,
+    "pred_score_2":65.265,
+    "error":13.731,
     "t1_wab":0.322,
-    "t2_wab":-0.159
+    "t2_wab":-0.162
   },
   {
     "game_key":"2026-11-21_Regis (MA)_VTSU Castleton",
@@ -13225,9 +13225,9 @@
     "team_2_id":"notre-dame-md",
     "team_1_score":86,
     "team_2_score":60,
-    "pred_score_1":83.205,
-    "pred_score_2":63.8,
-    "error":6.595,
+    "pred_score_1":83.216,
+    "pred_score_2":63.789,
+    "error":6.573,
     "t1_wab":0.035,
     "t2_wab":-0.544
   },
@@ -13243,7 +13243,7 @@
     "team_2_score":67,
     "pred_score_1":67.024,
     "pred_score_2":69.853,
-    "error":4.83,
+    "error":4.829,
     "t1_wab":0.408,
     "t2_wab":-0.567
   },
@@ -13259,7 +13259,7 @@
     "team_2_score":49,
     "pred_score_1":77.521,
     "pred_score_2":69.451,
-    "error":27.931,
+    "error":27.93,
     "t1_wab":0.142,
     "t2_wab":-0.45
   },
@@ -13305,9 +13305,9 @@
     "team_2_id":"pfeiffer",
     "team_1_score":115,
     "team_2_score":103,
-    "pred_score_1":83.471,
-    "pred_score_2":80.868,
-    "error":9.397,
+    "pred_score_1":83.472,
+    "pred_score_2":80.867,
+    "error":9.395,
     "t1_wab":0.082,
     "t2_wab":-0.92
   },
@@ -13353,9 +13353,9 @@
     "team_2_id":"pratt",
     "team_1_score":85,
     "team_2_score":62,
-    "pred_score_1":84.351,
+    "pred_score_1":84.35,
     "pred_score_2":75.75,
-    "error":14.399,
+    "error":14.4,
     "t1_wab":0.045,
     "t2_wab":-0.922
   },
@@ -13401,9 +13401,9 @@
     "team_2_id":"hiram",
     "team_1_score":58,
     "team_2_score":38,
-    "pred_score_1":70.292,
-    "pred_score_2":67.315,
-    "error":17.023,
+    "pred_score_1":70.298,
+    "pred_score_2":67.309,
+    "error":17.01,
     "t1_wab":0.045,
     "t2_wab":-0.963
   },
@@ -13465,9 +13465,9 @@
     "team_2_id":"bluffton",
     "team_1_score":74,
     "team_2_score":71,
-    "pred_score_1":72.765,
-    "pred_score_2":71.697,
-    "error":1.931,
+    "pred_score_1":72.764,
+    "pred_score_2":71.698,
+    "error":1.933,
     "t1_wab":0.072,
     "t2_wab":-0.925
   },
@@ -13481,9 +13481,9 @@
     "team_2_id":"mary-baldwin",
     "team_1_score":55,
     "team_2_score":43,
-    "pred_score_1":76.969,
-    "pred_score_2":68.413,
-    "error":3.444,
+    "pred_score_1":76.97,
+    "pred_score_2":68.412,
+    "error":3.442,
     "t1_wab":0.032,
     "t2_wab":-0.621
   },
@@ -13500,7 +13500,7 @@
     "pred_score_1":80.047,
     "pred_score_2":93.788,
     "error":15.742,
-    "t1_wab":0.249,
+    "t1_wab":0.25,
     "t2_wab":-0.957
   },
   {
@@ -13565,7 +13565,7 @@
     "pred_score_2":79.338,
     "error":20.168,
     "t1_wab":0.345,
-    "t2_wab":-0.663
+    "t2_wab":-0.662
   },
   {
     "game_key":"2026-11-21_Calvin_Messiah",
@@ -13579,7 +13579,7 @@
     "team_2_score":51,
     "pred_score_1":87.107,
     "pred_score_2":70.555,
-    "error":14.447,
+    "error":14.448,
     "t1_wab":0.036,
     "t2_wab":-0.665
   },
@@ -13593,9 +13593,9 @@
     "team_2_id":"wittenberg",
     "team_1_score":85,
     "team_2_score":76,
-    "pred_score_1":74.053,
-    "pred_score_2":71.913,
-    "error":6.86,
+    "pred_score_1":74.051,
+    "pred_score_2":71.914,
+    "error":6.862,
     "t1_wab":0.25,
     "t2_wab":-0.796
   },
@@ -13673,9 +13673,9 @@
     "team_2_id":"cairn",
     "team_1_score":90,
     "team_2_score":42,
-    "pred_score_1":88.473,
-    "pred_score_2":64.214,
-    "error":23.741,
+    "pred_score_1":88.478,
+    "pred_score_2":64.208,
+    "error":23.73,
     "t1_wab":0.002,
     "t2_wab":-0.781
   },
@@ -13739,7 +13739,7 @@
     "team_2_score":65,
     "pred_score_1":69.042,
     "pred_score_2":77.593,
-    "error":13.551,
+    "error":13.55,
     "t1_wab":0.228,
     "t2_wab":-0.784
   },
@@ -13753,8 +13753,8 @@
     "team_2_id":"wilmington",
     "team_1_score":88,
     "team_2_score":77,
-    "pred_score_1":77.266,
-    "pred_score_2":78.671,
+    "pred_score_1":77.265,
+    "pred_score_2":78.672,
     "error":12.406,
     "t1_wab":0.222,
     "t2_wab":-0.892
@@ -13769,10 +13769,10 @@
     "team_2_id":"pitt-greensburg",
     "team_1_score":81,
     "team_2_score":64,
-    "pred_score_1":70.554,
-    "pred_score_2":74.918,
-    "error":21.365,
-    "t1_wab":0.059,
+    "pred_score_1":70.431,
+    "pred_score_2":75.039,
+    "error":21.607,
+    "t1_wab":0.06,
     "t2_wab":-0.923
   },
   {
@@ -13802,8 +13802,8 @@
     "team_1_score":79,
     "team_2_score":67,
     "pred_score_1":72.178,
-    "pred_score_2":66.105,
-    "error":5.927,
+    "pred_score_2":66.104,
+    "error":5.926,
     "t1_wab":0.102,
     "t2_wab":-0.628
   },
@@ -13833,9 +13833,9 @@
     "team_2_id":"marietta",
     "team_1_score":82,
     "team_2_score":79,
-    "pred_score_1":78.517,
-    "pred_score_2":74.332,
-    "error":1.184,
+    "pred_score_1":78.516,
+    "pred_score_2":74.333,
+    "error":1.183,
     "t1_wab":0.236,
     "t2_wab":-0.812
   },
@@ -13850,8 +13850,8 @@
     "team_1_score":87,
     "team_2_score":61,
     "pred_score_1":79.552,
-    "pred_score_2":66.431,
-    "error":12.879,
+    "pred_score_2":66.432,
+    "error":12.88,
     "t1_wab":0.041,
     "t2_wab":-0.826
   },
@@ -14012,7 +14012,7 @@
     "pred_score_1":75.632,
     "pred_score_2":72.959,
     "error":15.327,
-    "t1_wab":0.661,
+    "t1_wab":0.66,
     "t2_wab":-0.279
   },
   {
@@ -14057,11 +14057,11 @@
     "team_2_id":"greensboro",
     "team_1_score":85,
     "team_2_score":74,
-    "pred_score_1":74.488,
-    "pred_score_2":66.462,
-    "error":2.974,
-    "t1_wab":0.051,
-    "t2_wab":-0.735
+    "pred_score_1":74.605,
+    "pred_score_2":66.332,
+    "error":2.727,
+    "t1_wab":0.05,
+    "t2_wab":-0.736
   },
   {
     "game_key":"2026-11-21_Eastern_Franklin & Marshall",
@@ -14075,7 +14075,7 @@
     "team_2_score":65,
     "pred_score_1":66.081,
     "pred_score_2":69.951,
-    "error":12.869,
+    "error":12.87,
     "t1_wab":0.188,
     "t2_wab":-0.792
   },
@@ -14105,9 +14105,9 @@
     "team_2_id":"chatham",
     "team_1_score":79,
     "team_2_score":70,
-    "pred_score_1":80.58,
-    "pred_score_2":70.45,
-    "error":1.13,
+    "pred_score_1":80.579,
+    "pred_score_2":70.451,
+    "error":1.129,
     "t1_wab":0.071,
     "t2_wab":-0.761
   },
@@ -14139,7 +14139,7 @@
     "team_2_score":82,
     "pred_score_1":77.412,
     "pred_score_2":67.826,
-    "error":8.587,
+    "error":8.586,
     "t1_wab":0.009,
     "t2_wab":-0.923
   },
@@ -14217,9 +14217,9 @@
     "team_2_id":"gallaudet",
     "team_1_score":95,
     "team_2_score":65,
-    "pred_score_1":82.94,
-    "pred_score_2":60.605,
-    "error":7.664,
+    "pred_score_1":82.945,
+    "pred_score_2":60.6,
+    "error":7.654,
     "t1_wab":0.005,
     "t2_wab":-0.881
   },
@@ -14237,7 +14237,7 @@
     "pred_score_2":68.083,
     "error":4.736,
     "t1_wab":0.359,
-    "t2_wab":-0.582
+    "t2_wab":-0.581
   },
   {
     "game_key":"2026-11-21_Elms_Framingham St.",
@@ -14269,7 +14269,7 @@
     "pred_score_2":68.459,
     "error":4.469,
     "t1_wab":0.129,
-    "t2_wab":-0.801
+    "t2_wab":-0.802
   },
   {
     "game_key":"2026-11-21_Elizabethtown_Susquehanna",
@@ -14284,7 +14284,7 @@
     "pred_score_1":74.804,
     "pred_score_2":78.937,
     "error":5.133,
-    "t1_wab":0.178,
+    "t1_wab":0.177,
     "t2_wab":-0.898
   },
   {
@@ -14313,9 +14313,9 @@
     "team_2_id":"denison",
     "team_1_score":88,
     "team_2_score":85,
-    "pred_score_1":86.391,
-    "pred_score_2":84.619,
-    "error":1.228,
+    "pred_score_1":86.392,
+    "pred_score_2":84.618,
+    "error":1.226,
     "t1_wab":0.495,
     "t2_wab":-0.395
   },
@@ -14397,7 +14397,7 @@
     "pred_score_2":77.348,
     "error":10.724,
     "t1_wab":0.124,
-    "t2_wab":-0.553
+    "t2_wab":-0.552
   },
   {
     "game_key":"2026-11-21_Concordia-M'head_Wis.-Stout",
@@ -14426,10 +14426,10 @@
     "team_1_score":74,
     "team_2_score":68,
     "pred_score_1":71.391,
-    "pred_score_2":65.584,
-    "error":0.193,
+    "pred_score_2":65.585,
+    "error":0.194,
     "t1_wab":0.061,
-    "t2_wab":-0.872
+    "t2_wab":-0.873
   },
   {
     "game_key":"2026-11-21_Cornell College_Grinnell",
@@ -14459,7 +14459,7 @@
     "team_2_score":67,
     "pred_score_1":77.358,
     "pred_score_2":78.201,
-    "error":25.843,
+    "error":25.842,
     "t1_wab":0.24,
     "t2_wab":-0.604
   },
@@ -14475,7 +14475,7 @@
     "team_2_score":76,
     "pred_score_1":99.83,
     "pred_score_2":83.659,
-    "error":0.829,
+    "error":0.83,
     "t1_wab":0.071,
     "t2_wab":-0.696
   },
@@ -14569,9 +14569,9 @@
     "team_2_id":"johnson-and-wales",
     "team_1_score":75,
     "team_2_score":64,
-    "pred_score_1":85.176,
-    "pred_score_2":72.165,
-    "error":2.011,
+    "pred_score_1":85.175,
+    "pred_score_2":72.166,
+    "error":2.009,
     "t1_wab":0.025,
     "t2_wab":-0.918
   },
@@ -14621,7 +14621,7 @@
     "pred_score_2":73.025,
     "error":6.347,
     "t1_wab":0.116,
-    "t2_wab":-0.861
+    "t2_wab":-0.863
   },
   {
     "game_key":"2026-11-22_MSOE_Millikin",
@@ -14666,9 +14666,9 @@
     "team_1_score":57,
     "team_2_score":53,
     "pred_score_1":73.671,
-    "pred_score_2":75.365,
+    "pred_score_2":75.366,
     "error":5.695,
-    "t1_wab":0.474,
+    "t1_wab":0.475,
     "t2_wab":-0.55
   },
   {
@@ -14745,9 +14745,9 @@
     "team_2_id":"vassar",
     "team_1_score":69,
     "team_2_score":56,
-    "pred_score_1":73.131,
-    "pred_score_2":62.583,
-    "error":2.452,
+    "pred_score_1":73.132,
+    "pred_score_2":62.582,
+    "error":2.45,
     "t1_wab":0.456,
     "t2_wab":-0.126
   },
@@ -14777,10 +14777,10 @@
     "team_2_id":"salisbury",
     "team_1_score":77,
     "team_2_score":65,
-    "pred_score_1":73.475,
-    "pred_score_2":68.986,
-    "error":7.511,
-    "t1_wab":0.214,
+    "pred_score_1":73.365,
+    "pred_score_2":69.105,
+    "error":7.74,
+    "t1_wab":0.217,
     "t2_wab":-0.754
   },
   {
@@ -14796,7 +14796,7 @@
     "pred_score_1":71.016,
     "pred_score_2":70.422,
     "error":20.406,
-    "t1_wab":0.661,
+    "t1_wab":0.66,
     "t2_wab":-0.25
   },
   {
@@ -14811,7 +14811,7 @@
     "team_2_score":72,
     "pred_score_1":85.78,
     "pred_score_2":71.038,
-    "error":0.258,
+    "error":0.257,
     "t1_wab":0.039,
     "t2_wab":-0.669
   },
@@ -14841,9 +14841,9 @@
     "team_2_id":"st-joseph-s-bklyn",
     "team_1_score":97,
     "team_2_score":79,
-    "pred_score_1":104.688,
-    "pred_score_2":73.505,
-    "error":13.183,
+    "pred_score_1":104.675,
+    "pred_score_2":73.517,
+    "error":13.158,
     "t1_wab":0.036,
     "t2_wab":-0.527
   },
@@ -14861,7 +14861,7 @@
     "pred_score_2":71.781,
     "error":2.422,
     "t1_wab":0.056,
-    "t2_wab":-0.408
+    "t2_wab":-0.407
   },
   {
     "game_key":"2026-11-22_Hanover_La Roche",
@@ -14905,9 +14905,9 @@
     "team_2_id":"amherst",
     "team_1_score":75,
     "team_2_score":68,
-    "pred_score_1":58.252,
-    "pred_score_2":63.108,
-    "error":11.857,
+    "pred_score_1":58.257,
+    "pred_score_2":63.103,
+    "error":11.846,
     "t1_wab":0.271,
     "t2_wab":-0.781
   },
@@ -14937,7 +14937,7 @@
     "team_2_id":"babson",
     "team_1_score":73,
     "team_2_score":57,
-    "pred_score_1":76.56,
+    "pred_score_1":76.561,
     "pred_score_2":68.154,
     "error":7.594,
     "t1_wab":0.342,
@@ -14987,7 +14987,7 @@
     "team_2_score":72,
     "pred_score_1":80.139,
     "pred_score_2":62.67,
-    "error":13.469,
+    "error":13.468,
     "t1_wab":0.295,
     "t2_wab":-0.237
   },
@@ -15001,9 +15001,9 @@
     "team_2_id":"cairn",
     "team_1_score":105,
     "team_2_score":70,
-    "pred_score_1":93.815,
-    "pred_score_2":67.777,
-    "error":8.962,
+    "pred_score_1":93.813,
+    "pred_score_2":67.778,
+    "error":8.965,
     "t1_wab":0.004,
     "t2_wab":-0.692
   },
@@ -15097,9 +15097,9 @@
     "team_2_id":"guilford",
     "team_1_score":120,
     "team_2_score":99,
-    "pred_score_1":97.383,
-    "pred_score_2":92.763,
-    "error":16.38,
+    "pred_score_1":97.4,
+    "pred_score_2":92.747,
+    "error":16.347,
     "t1_wab":0.317,
     "t2_wab":-0.386
   },
@@ -15242,7 +15242,7 @@
     "team_1_score":81,
     "team_2_score":61,
     "pred_score_1":76.998,
-    "pred_score_2":77.228,
+    "pred_score_2":77.229,
     "error":20.231,
     "t1_wab":0.011,
     "t2_wab":-0.96
@@ -15275,7 +15275,7 @@
     "team_2_score":85,
     "pred_score_1":68.968,
     "pred_score_2":78.421,
-    "error":11.452,
+    "error":11.453,
     "t1_wab":0.605,
     "t2_wab":-0.751
   },
@@ -15308,7 +15308,7 @@
     "pred_score_1":65.58,
     "pred_score_2":67.996,
     "error":16.416,
-    "t1_wab":0.025,
+    "t1_wab":0.026,
     "t2_wab":-0.971
   },
   {
@@ -15338,8 +15338,8 @@
     "team_1_score":67,
     "team_2_score":65,
     "pred_score_1":86.633,
-    "pred_score_2":70.655,
-    "error":13.978,
+    "pred_score_2":70.656,
+    "error":13.977,
     "t1_wab":0.017,
     "t2_wab":-0.898
   },
@@ -15401,9 +15401,9 @@
     "team_2_id":"shenandoah",
     "team_1_score":88,
     "team_2_score":77,
-    "pred_score_1":86.149,
-    "pred_score_2":68.221,
-    "error":6.929,
+    "pred_score_1":86.15,
+    "pred_score_2":68.22,
+    "error":6.93,
     "t1_wab":0.074,
     "t2_wab":-0.502
   },
@@ -15485,7 +15485,7 @@
     "pred_score_2":71.328,
     "error":18.59,
     "t1_wab":0.02,
-    "t2_wab":-0.911
+    "t2_wab":-0.908
   },
   {
     "game_key":"2026-11-24_MCLA_Skidmore",
@@ -15547,9 +15547,9 @@
     "team_2_score":39,
     "pred_score_1":84.362,
     "pred_score_2":53.672,
-    "error":0.691,
+    "error":0.69,
     "t1_wab":0.005,
-    "t2_wab":-0.83
+    "t2_wab":-0.829
   },
   {
     "game_key":"2026-11-24_Ithaca_SUNY Morrisville",
@@ -15578,7 +15578,7 @@
     "team_1_score":86,
     "team_2_score":73,
     "pred_score_1":84.613,
-    "pred_score_2":78.886,
+    "pred_score_2":78.885,
     "error":7.273,
     "t1_wab":null,
     "t2_wab":null
@@ -15610,8 +15610,8 @@
     "team_1_score":86,
     "team_2_score":71,
     "pred_score_1":70.094,
-    "pred_score_2":66.817,
-    "error":11.723,
+    "pred_score_2":66.816,
+    "error":11.722,
     "t1_wab":0.013,
     "t2_wab":-0.978
   },
@@ -15627,7 +15627,7 @@
     "team_2_score":68,
     "pred_score_1":72.428,
     "pred_score_2":73.109,
-    "error":1.681,
+    "error":1.682,
     "t1_wab":0.63,
     "t2_wab":-0.437
   },
@@ -15643,7 +15643,7 @@
     "team_2_score":60,
     "pred_score_1":72.529,
     "pred_score_2":71.201,
-    "error":17.671,
+    "error":17.672,
     "t1_wab":0.183,
     "t2_wab":-0.634
   },
@@ -15705,9 +15705,9 @@
     "team_2_id":"penn-state-altoona",
     "team_1_score":81,
     "team_2_score":77,
-    "pred_score_1":71.785,
-    "pred_score_2":70.044,
-    "error":2.259,
+    "pred_score_1":71.791,
+    "pred_score_2":70.039,
+    "error":2.249,
     "t1_wab":0.055,
     "t2_wab":-0.963
   },
@@ -15929,7 +15929,7 @@
     "team_2_id":"whitman",
     "team_1_score":68,
     "team_2_score":67,
-    "pred_score_1":78.855,
+    "pred_score_1":78.856,
     "pred_score_2":66.494,
     "error":11.362,
     "t1_wab":0.042,
@@ -15963,7 +15963,7 @@
     "team_2_score":63,
     "pred_score_1":74.329,
     "pred_score_2":60.603,
-    "error":9.274,
+    "error":9.273,
     "t1_wab":0.395,
     "t2_wab":-0.22
   },
@@ -15993,9 +15993,9 @@
     "team_2_id":"southern-virginia",
     "team_1_score":74,
     "team_2_score":71,
-    "pred_score_1":71.625,
-    "pred_score_2":72.498,
-    "error":3.872,
+    "pred_score_1":71.628,
+    "pred_score_2":72.496,
+    "error":3.868,
     "t1_wab":0.093,
     "t2_wab":-0.895
   },
@@ -16025,11 +16025,11 @@
     "team_2_id":"salisbury",
     "team_1_score":74,
     "team_2_score":73,
-    "pred_score_1":82.321,
-    "pred_score_2":67.322,
-    "error":13.999,
-    "t1_wab":0.114,
-    "t2_wab":-0.582
+    "pred_score_1":82.23,
+    "pred_score_2":67.423,
+    "error":13.807,
+    "t1_wab":0.116,
+    "t2_wab":-0.581
   },
   {
     "game_key":"2026-11-24_Saint Francis_Wash. & Jeff.",
@@ -16041,9 +16041,9 @@
     "team_2_id":"st-francis",
     "team_1_score":103,
     "team_2_score":88,
-    "pred_score_1":88.964,
-    "pred_score_2":74.748,
-    "error":0.784,
+    "pred_score_1":88.965,
+    "pred_score_2":74.746,
+    "error":0.781,
     "t1_wab":null,
     "t2_wab":null
   },
@@ -16058,7 +16058,7 @@
     "team_1_score":60,
     "team_2_score":57,
     "pred_score_1":73.559,
-    "pred_score_2":60.523,
+    "pred_score_2":60.522,
     "error":10.036,
     "t1_wab":0.028,
     "t2_wab":-0.784
@@ -16157,7 +16157,7 @@
     "pred_score_2":72.691,
     "error":12.438,
     "t1_wab":0.372,
-    "t2_wab":-0.907
+    "t2_wab":-0.908
   },
   {
     "game_key":"2026-11-24_Oswego St._SUNY Brockport",
@@ -16234,7 +16234,7 @@
     "team_1_score":70,
     "team_2_score":61,
     "pred_score_1":69.688,
-    "pred_score_2":63.576,
+    "pred_score_2":63.575,
     "error":2.888,
     "t1_wab":0.044,
     "t2_wab":-0.76
@@ -16249,9 +16249,9 @@
     "team_2_id":"messiah",
     "team_1_score":101,
     "team_2_score":86,
-    "pred_score_1":80.958,
+    "pred_score_1":80.957,
     "pred_score_2":78.017,
-    "error":12.059,
+    "error":12.06,
     "t1_wab":0.074,
     "t2_wab":-0.942
   },
@@ -16265,9 +16265,9 @@
     "team_2_id":"mary-baldwin",
     "team_1_score":82,
     "team_2_score":79,
-    "pred_score_1":70.978,
-    "pred_score_2":73.212,
-    "error":5.234,
+    "pred_score_1":70.979,
+    "pred_score_2":73.21,
+    "error":5.231,
     "t1_wab":0.066,
     "t2_wab":-0.949
   },
@@ -16441,9 +16441,9 @@
     "team_2_id":"regent",
     "team_1_score":68,
     "team_2_score":51,
-    "pred_score_1":84.842,
+    "pred_score_1":84.843,
     "pred_score_2":62.925,
-    "error":4.917,
+    "error":4.918,
     "t1_wab":null,
     "t2_wab":null
   },
@@ -16489,9 +16489,9 @@
     "team_2_id":"hiram",
     "team_1_score":87,
     "team_2_score":83,
-    "pred_score_1":78.819,
-    "pred_score_2":60.042,
-    "error":14.777,
+    "pred_score_1":78.824,
+    "pred_score_2":60.038,
+    "error":14.786,
     "t1_wab":0.045,
     "t2_wab":-0.821
   },
@@ -16506,7 +16506,7 @@
     "team_1_score":83,
     "team_2_score":72,
     "pred_score_1":85.563,
-    "pred_score_2":54.296,
+    "pred_score_2":54.295,
     "error":20.267,
     "t1_wab":0.017,
     "t2_wab":-0.476
@@ -16617,9 +16617,9 @@
     "team_2_id":"suny-old-westbury",
     "team_1_score":81,
     "team_2_score":57,
-    "pred_score_1":75.527,
-    "pred_score_2":56.325,
-    "error":4.798,
+    "pred_score_1":75.528,
+    "pred_score_2":56.324,
+    "error":4.797,
     "t1_wab":0.044,
     "t2_wab":-0.729
   },
@@ -16649,9 +16649,9 @@
     "team_2_id":"allegheny",
     "team_1_score":74,
     "team_2_score":69,
-    "pred_score_1":69.581,
-    "pred_score_2":55.395,
-    "error":9.186,
+    "pred_score_1":69.572,
+    "pred_score_2":55.402,
+    "error":9.17,
     "t1_wab":0.038,
     "t2_wab":-0.508
   },
@@ -16682,8 +16682,8 @@
     "team_1_score":94,
     "team_2_score":86,
     "pred_score_1":70.486,
-    "pred_score_2":80.035,
-    "error":17.549,
+    "pred_score_2":80.036,
+    "error":17.55,
     "t1_wab":0.208,
     "t2_wab":-0.949
   },
@@ -16717,7 +16717,7 @@
     "pred_score_2":79.898,
     "error":14.476,
     "t1_wab":0.042,
-    "t2_wab":-0.905
+    "t2_wab":-0.904
   },
   {
     "game_key":"2026-11-24_FDU-Florham_Ursinus",
@@ -16778,8 +16778,8 @@
     "team_1_score":81,
     "team_2_score":72,
     "pred_score_1":70.728,
-    "pred_score_2":65.584,
-    "error":3.856,
+    "pred_score_2":65.585,
+    "error":3.857,
     "t1_wab":0.046,
     "t2_wab":-0.888
   },
@@ -16825,9 +16825,9 @@
     "team_2_id":"eastern-mennonite",
     "team_1_score":78,
     "team_2_score":70,
-    "pred_score_1":67.48,
-    "pred_score_2":70.368,
-    "error":10.888,
+    "pred_score_1":67.496,
+    "pred_score_2":70.35,
+    "error":10.854,
     "t1_wab":0.145,
     "t2_wab":-0.881
   },
@@ -16841,9 +16841,9 @@
     "team_2_id":"elizabethtown",
     "team_1_score":85,
     "team_2_score":77,
-    "pred_score_1":77.128,
-    "pred_score_2":77.239,
-    "error":8.11,
+    "pred_score_1":77.129,
+    "pred_score_2":77.238,
+    "error":8.109,
     "t1_wab":0.102,
     "t2_wab":-0.79
   },
@@ -16859,7 +16859,7 @@
     "team_2_score":62,
     "pred_score_1":88.773,
     "pred_score_2":71.803,
-    "error":32.031,
+    "error":32.03,
     "t1_wab":0.143,
     "t2_wab":-0.176
   },
@@ -16891,7 +16891,7 @@
     "team_2_score":68,
     "pred_score_1":68.002,
     "pred_score_2":63.744,
-    "error":11.741,
+    "error":11.742,
     "t1_wab":0.423,
     "t2_wab":-0.413
   },
@@ -16906,8 +16906,8 @@
     "team_1_score":80,
     "team_2_score":60,
     "pred_score_1":78.318,
-    "pred_score_2":68.018,
-    "error":9.7,
+    "pred_score_2":68.019,
+    "error":9.701,
     "t1_wab":0.041,
     "t2_wab":-0.872
   },
@@ -16955,7 +16955,7 @@
     "team_2_score":55,
     "pred_score_1":65.873,
     "pred_score_2":62.113,
-    "error":7.241,
+    "error":7.24,
     "t1_wab":0.13,
     "t2_wab":-0.671
   },
@@ -17065,9 +17065,9 @@
     "team_2_id":"cairn",
     "team_1_score":97,
     "team_2_score":59,
-    "pred_score_1":80.354,
-    "pred_score_2":74.758,
-    "error":32.404,
+    "pred_score_1":80.353,
+    "pred_score_2":74.759,
+    "error":32.406,
     "t1_wab":0.005,
     "t2_wab":-0.962
   },
@@ -17131,7 +17131,7 @@
     "team_2_score":62,
     "pred_score_1":76.223,
     "pred_score_2":67.568,
-    "error":1.656,
+    "error":1.654,
     "t1_wab":0.142,
     "t2_wab":-0.648
   },
@@ -17161,9 +17161,9 @@
     "team_2_id":"waynesburg",
     "team_1_score":89,
     "team_2_score":86,
-    "pred_score_1":82.423,
-    "pred_score_2":70.682,
-    "error":8.741,
+    "pred_score_1":82.412,
+    "pred_score_2":70.692,
+    "error":8.72,
     "t1_wab":0.023,
     "t2_wab":-0.929
   },
@@ -17209,9 +17209,9 @@
     "team_2_id":"st-joseph-s-bklyn",
     "team_1_score":80,
     "team_2_score":67,
-    "pred_score_1":89.109,
-    "pred_score_2":71.823,
-    "error":4.286,
+    "pred_score_1":89.099,
+    "pred_score_2":71.833,
+    "error":4.266,
     "t1_wab":0.052,
     "t2_wab":-0.778
   },
@@ -17225,9 +17225,9 @@
     "team_2_id":"marymount",
     "team_1_score":66,
     "team_2_score":50,
-    "pred_score_1":62.48,
-    "pred_score_2":63.335,
-    "error":16.855,
+    "pred_score_1":62.476,
+    "pred_score_2":63.339,
+    "error":16.862,
     "t1_wab":0.219,
     "t2_wab":-0.583
   },
@@ -17260,7 +17260,7 @@
     "pred_score_1":66.007,
     "pred_score_2":67.11,
     "error":27.103,
-    "t1_wab":0.071,
+    "t1_wab":0.07,
     "t2_wab":-0.803
   },
   {
@@ -17323,7 +17323,7 @@
     "team_2_score":79,
     "pred_score_1":81.823,
     "pred_score_2":70.113,
-    "error":7.71,
+    "error":7.711,
     "t1_wab":0.259,
     "t2_wab":-0.256
   },
@@ -17355,7 +17355,7 @@
     "team_2_score":63,
     "pred_score_1":78.817,
     "pred_score_2":85.818,
-    "error":24.001,
+    "error":24.0,
     "t1_wab":0.171,
     "t2_wab":-0.94
   },
@@ -17417,11 +17417,11 @@
     "team_2_id":"geneva",
     "team_1_score":110,
     "team_2_score":89,
-    "pred_score_1":82.145,
-    "pred_score_2":73.901,
-    "error":12.756,
+    "pred_score_1":82.253,
+    "pred_score_2":73.788,
+    "error":12.535,
     "t1_wab":0.019,
-    "t2_wab":-0.883
+    "t2_wab":-0.881
   },
   {
     "game_key":"2026-11-28_Pfeiffer_Regent",
@@ -17435,7 +17435,7 @@
     "team_2_score":62,
     "pred_score_1":76.34,
     "pred_score_2":85.148,
-    "error":9.809,
+    "error":9.807,
     "t1_wab":null,
     "t2_wab":null
   },
@@ -17513,10 +17513,10 @@
     "team_2_id":"muw",
     "team_1_score":82,
     "team_2_score":72,
-    "pred_score_1":78.963,
+    "pred_score_1":78.962,
     "pred_score_2":67.004,
     "error":1.959,
-    "t1_wab":0.044,
+    "t1_wab":0.046,
     "t2_wab":-0.575
   },
   {
@@ -17641,9 +17641,9 @@
     "team_2_id":"alvernia",
     "team_1_score":77,
     "team_2_score":72,
-    "pred_score_1":68.964,
-    "pred_score_2":76.571,
-    "error":12.607,
+    "pred_score_1":68.965,
+    "pred_score_2":76.57,
+    "error":12.605,
     "t1_wab":0.102,
     "t2_wab":-0.912
   },
@@ -18155,7 +18155,7 @@
     "team_2_score":47,
     "pred_score_1":87.454,
     "pred_score_2":72.212,
-    "error":5.758,
+    "error":5.757,
     "t1_wab":0.044,
     "t2_wab":-0.648
   },
@@ -18217,9 +18217,9 @@
     "team_2_id":"oglethorpe",
     "team_1_score":107,
     "team_2_score":81,
-    "pred_score_1":99.829,
-    "pred_score_2":71.883,
-    "error":1.946,
+    "pred_score_1":99.828,
+    "pred_score_2":71.885,
+    "error":1.943,
     "t1_wab":0.035,
     "t2_wab":-0.386
   },
@@ -18235,7 +18235,7 @@
     "team_2_score":88,
     "pred_score_1":86.49,
     "pred_score_2":73.626,
-    "error":15.137,
+    "error":15.136,
     "t1_wab":0.142,
     "t2_wab":-0.612
   },
@@ -18251,7 +18251,7 @@
     "team_2_score":55,
     "pred_score_1":64.89,
     "pred_score_2":71.06,
-    "error":24.169,
+    "error":24.17,
     "t1_wab":0.188,
     "t2_wab":-0.798
   },
@@ -18266,8 +18266,8 @@
     "team_1_score":84,
     "team_2_score":63,
     "pred_score_1":87.651,
-    "pred_score_2":61.822,
-    "error":4.829,
+    "pred_score_2":61.821,
+    "error":4.83,
     "t1_wab":0.058,
     "t2_wab":-0.217
   },
@@ -18297,9 +18297,9 @@
     "team_2_id":"waynesburg",
     "team_1_score":93,
     "team_2_score":79,
-    "pred_score_1":85.013,
-    "pred_score_2":79.311,
-    "error":8.299,
+    "pred_score_1":85.003,
+    "pred_score_2":79.321,
+    "error":8.319,
     "t1_wab":null,
     "t2_wab":null
   },
@@ -18393,9 +18393,9 @@
     "team_2_id":"colby",
     "team_1_score":73,
     "team_2_score":52,
-    "pred_score_1":73.893,
-    "pred_score_2":74.144,
-    "error":21.251,
+    "pred_score_1":73.892,
+    "pred_score_2":74.145,
+    "error":21.253,
     "t1_wab":0.222,
     "t2_wab":-0.605
   },
@@ -18441,9 +18441,9 @@
     "team_2_id":"hunter",
     "team_1_score":77,
     "team_2_score":72,
-    "pred_score_1":76.307,
-    "pred_score_2":65.291,
-    "error":6.017,
+    "pred_score_1":76.316,
+    "pred_score_2":65.282,
+    "error":6.034,
     "t1_wab":0.006,
     "t2_wab":-0.948
   },
@@ -18523,7 +18523,7 @@
     "team_2_score":48,
     "pred_score_1":73.737,
     "pred_score_2":59.097,
-    "error":22.361,
+    "error":22.36,
     "t1_wab":0.199,
     "t2_wab":-0.25
   },
@@ -18555,7 +18555,7 @@
     "team_2_score":60,
     "pred_score_1":78.447,
     "pred_score_2":63.407,
-    "error":11.961,
+    "error":11.96,
     "t1_wab":0.007,
     "t2_wab":-0.893
   },
@@ -18572,7 +18572,7 @@
     "pred_score_1":74.599,
     "pred_score_2":65.055,
     "error":20.456,
-    "t1_wab":0.071,
+    "t1_wab":0.07,
     "t2_wab":-0.575
   },
   {
@@ -18650,7 +18650,7 @@
     "team_1_score":69,
     "team_2_score":60,
     "pred_score_1":83.05,
-    "pred_score_2":68.791,
+    "pred_score_2":68.792,
     "error":5.259,
     "t1_wab":0.036,
     "t2_wab":-0.858
@@ -18665,9 +18665,9 @@
     "team_2_id":"suny-oneonta",
     "team_1_score":80,
     "team_2_score":76,
-    "pred_score_1":69.14,
+    "pred_score_1":69.141,
     "pred_score_2":69.912,
-    "error":4.772,
+    "error":4.771,
     "t1_wab":0.408,
     "t2_wab":-0.725
   },
@@ -18729,9 +18729,9 @@
     "team_2_id":"johnson-and-wales-n-c",
     "team_1_score":82,
     "team_2_score":80,
-    "pred_score_1":82.284,
+    "pred_score_1":82.283,
     "pred_score_2":76.722,
-    "error":3.562,
+    "error":3.561,
     "t1_wab":null,
     "t2_wab":null
   },
@@ -18793,9 +18793,9 @@
     "team_2_id":"messiah",
     "team_1_score":98,
     "team_2_score":88,
-    "pred_score_1":109.603,
-    "pred_score_2":80.862,
-    "error":18.741,
+    "pred_score_1":109.604,
+    "pred_score_2":80.861,
+    "error":18.743,
     "t1_wab":0.074,
     "t2_wab":-0.619
   },
@@ -18828,7 +18828,7 @@
     "pred_score_1":80.787,
     "pred_score_2":73.54,
     "error":2.247,
-    "t1_wab":0.095,
+    "t1_wab":0.096,
     "t2_wab":-0.788
   },
   {
@@ -18858,8 +18858,8 @@
     "team_1_score":73,
     "team_2_score":70,
     "pred_score_1":70.081,
-    "pred_score_2":66.916,
-    "error":0.165,
+    "pred_score_2":66.915,
+    "error":0.166,
     "t1_wab":0.017,
     "t2_wab":-0.978
   },
@@ -18874,8 +18874,8 @@
     "team_1_score":78,
     "team_2_score":69,
     "pred_score_1":59.407,
-    "pred_score_2":71.631,
-    "error":21.224,
+    "pred_score_2":71.632,
+    "error":21.225,
     "t1_wab":0.271,
     "t2_wab":-0.769
   },
@@ -18987,7 +18987,7 @@
     "team_2_score":74,
     "pred_score_1":83.461,
     "pred_score_2":72.423,
-    "error":11.961,
+    "error":11.962,
     "t1_wab":0.032,
     "t2_wab":-0.871
   },
@@ -19037,7 +19037,7 @@
     "pred_score_2":75.26,
     "error":29.853,
     "t1_wab":0.041,
-    "t2_wab":-0.751
+    "t2_wab":-0.75
   },
   {
     "game_key":"2026-12-01_Framingham St._Lesley",
@@ -19066,7 +19066,7 @@
     "team_1_score":104,
     "team_2_score":62,
     "pred_score_1":85.43,
-    "pred_score_2":84.734,
+    "pred_score_2":84.735,
     "error":41.304,
     "t1_wab":0.119,
     "t2_wab":-0.768
@@ -19114,7 +19114,7 @@
     "team_1_score":86,
     "team_2_score":73,
     "pred_score_1":84.145,
-    "pred_score_2":66.759,
+    "pred_score_2":66.758,
     "error":4.386,
     "t1_wab":0.047,
     "t2_wab":-0.608
@@ -19131,7 +19131,7 @@
     "team_2_score":68,
     "pred_score_1":80.16,
     "pred_score_2":72.039,
-    "error":5.878,
+    "error":5.879,
     "t1_wab":0.028,
     "t2_wab":-0.852
   },
@@ -19177,11 +19177,11 @@
     "team_2_id":"la-roche",
     "team_1_score":84,
     "team_2_score":77,
-    "pred_score_1":82.096,
-    "pred_score_2":73.561,
-    "error":1.534,
+    "pred_score_1":82.097,
+    "pred_score_2":73.56,
+    "error":1.536,
     "t1_wab":0.044,
-    "t2_wab":-0.734
+    "t2_wab":-0.733
   },
   {
     "game_key":"2026-12-02_Millikin_Wheaton (IL)",
@@ -19275,7 +19275,7 @@
     "team_2_score":59,
     "pred_score_1":62.024,
     "pred_score_2":66.657,
-    "error":11.633,
+    "error":11.634,
     "t1_wab":0.204,
     "t2_wab":-0.784
   },
@@ -19289,9 +19289,9 @@
     "team_2_id":"gettysburg",
     "team_1_score":75,
     "team_2_score":63,
-    "pred_score_1":69.021,
-    "pred_score_2":58.821,
-    "error":1.8,
+    "pred_score_1":69.02,
+    "pred_score_2":58.823,
+    "error":1.803,
     "t1_wab":0.359,
     "t2_wab":-0.123
   },
@@ -19305,10 +19305,10 @@
     "team_2_id":"merchant-marine",
     "team_1_score":70,
     "team_2_score":66,
-    "pred_score_1":61.864,
-    "pred_score_2":70.769,
-    "error":12.905,
-    "t1_wab":0.025,
+    "pred_score_1":61.865,
+    "pred_score_2":70.768,
+    "error":12.903,
+    "t1_wab":0.026,
     "t2_wab":-0.994
   },
   {
@@ -19322,7 +19322,7 @@
     "team_1_score":68,
     "team_2_score":58,
     "pred_score_1":72.69,
-    "pred_score_2":54.914,
+    "pred_score_2":54.915,
     "error":7.776,
     "t1_wab":0.022,
     "t2_wab":-0.508
@@ -19355,7 +19355,7 @@
     "team_2_score":66,
     "pred_score_1":67.843,
     "pred_score_2":67.557,
-    "error":11.713,
+    "error":11.714,
     "t1_wab":0.179,
     "t2_wab":-0.75
   },
@@ -19401,9 +19401,9 @@
     "team_2_id":"hampden-sydney",
     "team_1_score":81,
     "team_2_score":74,
-    "pred_score_1":92.21,
-    "pred_score_2":89.553,
-    "error":4.343,
+    "pred_score_1":92.196,
+    "pred_score_2":89.568,
+    "error":4.371,
     "t1_wab":0.407,
     "t2_wab":-0.505
   },
@@ -19417,9 +19417,9 @@
     "team_2_id":"houghton",
     "team_1_score":61,
     "team_2_score":54,
-    "pred_score_1":74.635,
-    "pred_score_2":66.176,
-    "error":1.46,
+    "pred_score_1":74.64,
+    "pred_score_2":66.172,
+    "error":1.468,
     "t1_wab":0.022,
     "t2_wab":-0.925
   },
@@ -19434,8 +19434,8 @@
     "team_1_score":72,
     "team_2_score":68,
     "pred_score_1":67.538,
-    "pred_score_2":71.975,
-    "error":8.437,
+    "pred_score_2":71.976,
+    "error":8.438,
     "t1_wab":0.061,
     "t2_wab":-0.978
   },
@@ -19483,7 +19483,7 @@
     "team_2_score":61,
     "pred_score_1":71.907,
     "pred_score_2":78.831,
-    "error":25.924,
+    "error":25.925,
     "t1_wab":0.236,
     "t2_wab":-0.95
   },
@@ -19498,7 +19498,7 @@
     "team_1_score":80,
     "team_2_score":75,
     "pred_score_1":66.397,
-    "pred_score_2":71.56,
+    "pred_score_2":71.559,
     "error":10.163,
     "t1_wab":null,
     "t2_wab":null
@@ -19529,9 +19529,9 @@
     "team_2_id":"geneva",
     "team_1_score":97,
     "team_2_score":74,
-    "pred_score_1":85.807,
-    "pred_score_2":75.519,
-    "error":12.712,
+    "pred_score_1":85.796,
+    "pred_score_2":75.529,
+    "error":12.733,
     "t1_wab":0.039,
     "t2_wab":-0.806
   },
@@ -19577,9 +19577,9 @@
     "team_2_id":"wittenberg",
     "team_1_score":75,
     "team_2_score":56,
-    "pred_score_1":72.857,
-    "pred_score_2":63.521,
-    "error":9.665,
+    "pred_score_1":72.856,
+    "pred_score_2":63.522,
+    "error":9.666,
     "t1_wab":0.136,
     "t2_wab":-0.495
   },
@@ -19612,7 +19612,7 @@
     "pred_score_1":75.042,
     "pred_score_2":70.84,
     "error":7.798,
-    "t1_wab":0.093,
+    "t1_wab":0.092,
     "t2_wab":-0.794
   },
   {
@@ -19643,7 +19643,7 @@
     "team_2_score":65,
     "pred_score_1":67.948,
     "pred_score_2":68.427,
-    "error":11.478,
+    "error":11.479,
     "t1_wab":0.171,
     "t2_wab":-0.891
   },
@@ -19657,7 +19657,7 @@
     "team_2_id":"mass-boston",
     "team_1_score":95,
     "team_2_score":81,
-    "pred_score_1":90.431,
+    "pred_score_1":90.432,
     "pred_score_2":76.944,
     "error":0.513,
     "t1_wab":0.04,
@@ -19705,11 +19705,11 @@
     "team_2_id":"washington-and-lee",
     "team_1_score":78,
     "team_2_score":65,
-    "pred_score_1":74.679,
-    "pred_score_2":55.731,
-    "error":5.948,
-    "t1_wab":0.199,
-    "t2_wab":-0.216
+    "pred_score_1":74.58,
+    "pred_score_2":55.82,
+    "error":5.76,
+    "t1_wab":0.198,
+    "t2_wab":-0.22
   },
   {
     "game_key":"2026-12-02_Rhode Island Col._UMass Dartmouth",
@@ -19738,8 +19738,8 @@
     "team_1_score":80,
     "team_2_score":66,
     "pred_score_1":77.202,
-    "pred_score_2":57.27,
-    "error":5.932,
+    "pred_score_2":57.271,
+    "error":5.931,
     "t1_wab":0.144,
     "t2_wab":-0.173
   },
@@ -19770,8 +19770,8 @@
     "team_1_score":80,
     "team_2_score":60,
     "pred_score_1":69.413,
-    "pred_score_2":74.928,
-    "error":25.515,
+    "pred_score_2":74.927,
+    "error":25.514,
     "t1_wab":0.045,
     "t2_wab":-0.955
   },
@@ -19801,9 +19801,9 @@
     "team_2_id":"suny-geneseo",
     "team_1_score":98,
     "team_2_score":92,
-    "pred_score_1":79.146,
+    "pred_score_1":79.147,
     "pred_score_2":92.408,
-    "error":19.262,
+    "error":19.261,
     "t1_wab":0.19,
     "t2_wab":-0.94
   },
@@ -19817,7 +19817,7 @@
     "team_2_id":"wilson",
     "team_1_score":97,
     "team_2_score":93,
-    "pred_score_1":84.921,
+    "pred_score_1":84.922,
     "pred_score_2":80.568,
     "error":0.354,
     "t1_wab":0.014,
@@ -19849,10 +19849,10 @@
     "team_2_id":"notre-dame-md",
     "team_1_score":85,
     "team_2_score":80,
-    "pred_score_1":71.549,
-    "pred_score_2":73.647,
-    "error":7.098,
-    "t1_wab":0.05,
+    "pred_score_1":71.559,
+    "pred_score_2":73.637,
+    "error":7.078,
+    "t1_wab":0.049,
     "t2_wab":-0.956
   },
   {
@@ -19865,9 +19865,9 @@
     "team_2_id":"stevenson",
     "team_1_score":84,
     "team_2_score":79,
-    "pred_score_1":69.566,
-    "pred_score_2":74.178,
-    "error":9.612,
+    "pred_score_1":69.564,
+    "pred_score_2":74.179,
+    "error":9.615,
     "t1_wab":0.119,
     "t2_wab":-0.933
   },
@@ -19881,9 +19881,9 @@
     "team_2_id":"gallaudet",
     "team_1_score":108,
     "team_2_score":72,
-    "pred_score_1":103.461,
+    "pred_score_1":103.462,
     "pred_score_2":60.464,
-    "error":6.996,
+    "error":6.998,
     "t1_wab":0.005,
     "t2_wab":-0.502
   },
@@ -19897,11 +19897,11 @@
     "team_2_id":"tcnj",
     "team_1_score":85,
     "team_2_score":82,
-    "pred_score_1":86.765,
-    "pred_score_2":71.29,
-    "error":12.474,
+    "pred_score_1":86.776,
+    "pred_score_2":71.279,
+    "error":12.497,
     "t1_wab":0.108,
-    "t2_wab":-0.582
+    "t2_wab":-0.581
   },
   {
     "game_key":"2026-12-02_Franciscan_Saint Francis",
@@ -19913,9 +19913,9 @@
     "team_2_id":"st-francis",
     "team_1_score":101,
     "team_2_score":72,
-    "pred_score_1":86.22,
-    "pred_score_2":74.138,
-    "error":16.918,
+    "pred_score_1":86.219,
+    "pred_score_2":74.139,
+    "error":16.92,
     "t1_wab":null,
     "t2_wab":null
   },
@@ -19993,9 +19993,9 @@
     "team_2_id":"earlham",
     "team_1_score":82,
     "team_2_score":73,
-    "pred_score_1":79.189,
-    "pred_score_2":71.698,
-    "error":1.509,
+    "pred_score_1":79.19,
+    "pred_score_2":71.697,
+    "error":1.508,
     "t1_wab":0.013,
     "t2_wab":-0.965
   },
@@ -20025,9 +20025,9 @@
     "team_2_id":"waynesburg",
     "team_1_score":76,
     "team_2_score":70,
-    "pred_score_1":90.048,
-    "pred_score_2":74.117,
-    "error":9.931,
+    "pred_score_1":90.039,
+    "pred_score_2":74.126,
+    "error":9.912,
     "t1_wab":0.011,
     "t2_wab":-0.812
   },
@@ -20057,11 +20057,11 @@
     "team_2_id":"batten",
     "team_1_score":84,
     "team_2_score":73,
-    "pred_score_1":64.511,
-    "pred_score_2":69.276,
-    "error":15.765,
-    "t1_wab":0.238,
-    "t2_wab":-0.735
+    "pred_score_1":64.5,
+    "pred_score_2":69.286,
+    "error":15.786,
+    "t1_wab":0.237,
+    "t2_wab":-0.736
   },
   {
     "game_key":"2026-12-02_Baldwin Wallace_Mount Union",
@@ -20073,11 +20073,11 @@
     "team_2_id":"baldwin-wallace",
     "team_1_score":69,
     "team_2_score":66,
-    "pred_score_1":76.06,
-    "pred_score_2":73.828,
-    "error":0.767,
-    "t1_wab":0.315,
-    "t2_wab":-0.526
+    "pred_score_1":76.056,
+    "pred_score_2":73.832,
+    "error":0.776,
+    "t1_wab":0.316,
+    "t2_wab":-0.525
   },
   {
     "game_key":"2026-12-02_Caltech_Chapman",
@@ -20156,7 +20156,7 @@
     "pred_score_1":74.023,
     "pred_score_2":63.58,
     "error":9.443,
-    "t1_wab":0.131,
+    "t1_wab":0.13,
     "t2_wab":-0.598
   },
   {
@@ -20217,9 +20217,9 @@
     "team_2_id":"thiel",
     "team_1_score":79,
     "team_2_score":64,
-    "pred_score_1":78.381,
-    "pred_score_2":63.468,
-    "error":0.087,
+    "pred_score_1":78.388,
+    "pred_score_2":63.46,
+    "error":0.072,
     "t1_wab":0.007,
     "t2_wab":-0.923
   },
@@ -20281,9 +20281,9 @@
     "team_2_id":"averett",
     "team_1_score":70,
     "team_2_score":43,
-    "pred_score_1":78.592,
-    "pred_score_2":70.293,
-    "error":18.701,
+    "pred_score_1":78.601,
+    "pred_score_2":70.285,
+    "error":18.684,
     "t1_wab":0.152,
     "t2_wab":-0.696
   },
@@ -20361,9 +20361,9 @@
     "team_2_id":"lebanon-valley",
     "team_1_score":81,
     "team_2_score":73,
-    "pred_score_1":76.06,
+    "pred_score_1":76.059,
     "pred_score_2":77.829,
-    "error":9.769,
+    "error":9.77,
     "t1_wab":0.112,
     "t2_wab":-0.906
   },
@@ -20427,7 +20427,7 @@
     "team_2_score":65,
     "pred_score_1":76.355,
     "pred_score_2":71.606,
-    "error":8.25,
+    "error":8.251,
     "t1_wab":0.11,
     "t2_wab":-0.7
   },
@@ -20458,8 +20458,8 @@
     "team_1_score":90,
     "team_2_score":82,
     "pred_score_1":79.291,
-    "pred_score_2":81.548,
-    "error":10.257,
+    "pred_score_2":81.549,
+    "error":10.258,
     "t1_wab":0.143,
     "t2_wab":-0.806
   },
@@ -20537,11 +20537,11 @@
     "team_2_id":"huntingdon",
     "team_1_score":80,
     "team_2_score":66,
-    "pred_score_1":93.676,
-    "pred_score_2":72.089,
-    "error":7.586,
+    "pred_score_1":93.674,
+    "pred_score_2":72.091,
+    "error":7.583,
     "t1_wab":0.065,
-    "t2_wab":-0.57
+    "t2_wab":-0.571
   },
   {
     "game_key":"2026-12-02_Curry_Wentworth",
@@ -20601,9 +20601,9 @@
     "team_2_id":"chatham",
     "team_1_score":77,
     "team_2_score":56,
-    "pred_score_1":80.76,
-    "pred_score_2":74.605,
-    "error":14.845,
+    "pred_score_1":80.759,
+    "pred_score_2":74.606,
+    "error":14.848,
     "t1_wab":0.139,
     "t2_wab":-0.751
   },
@@ -20667,7 +20667,7 @@
     "team_2_score":63,
     "pred_score_1":86.554,
     "pred_score_2":72.716,
-    "error":9.162,
+    "error":9.163,
     "t1_wab":0.017,
     "t2_wab":-0.764
   },
@@ -20681,9 +20681,9 @@
     "team_2_id":"marymount",
     "team_1_score":77,
     "team_2_score":45,
-    "pred_score_1":72.828,
-    "pred_score_2":60.13,
-    "error":19.302,
+    "pred_score_1":72.824,
+    "pred_score_2":60.133,
+    "error":19.309,
     "t1_wab":0.117,
     "t2_wab":-0.217
   },
@@ -20715,7 +20715,7 @@
     "team_2_score":71,
     "pred_score_1":73.221,
     "pred_score_2":60.939,
-    "error":4.283,
+    "error":4.282,
     "t1_wab":0.142,
     "t2_wab":-0.601
   },
@@ -20733,7 +20733,7 @@
     "pred_score_2":76.78,
     "error":5.321,
     "t1_wab":0.066,
-    "t2_wab":-0.751
+    "t2_wab":-0.75
   },
   {
     "game_key":"2026-12-03_Greenville_MUW",
@@ -20748,7 +20748,7 @@
     "pred_score_1":106.064,
     "pred_score_2":111.159,
     "error":7.095,
-    "t1_wab":0.063,
+    "t1_wab":0.065,
     "t2_wab":-0.948
   },
   {
@@ -20761,9 +20761,9 @@
     "team_2_id":"covenant",
     "team_1_score":80,
     "team_2_score":73,
-    "pred_score_1":87.483,
+    "pred_score_1":87.484,
     "pred_score_2":83.241,
-    "error":2.758,
+    "error":2.757,
     "t1_wab":0.035,
     "t2_wab":-0.881
   },
@@ -20809,9 +20809,9 @@
     "team_2_id":"colby",
     "team_1_score":74,
     "team_2_score":73,
-    "pred_score_1":76.82,
+    "pred_score_1":76.819,
     "pred_score_2":81.233,
-    "error":5.413,
+    "error":5.414,
     "t1_wab":0.377,
     "t2_wab":-0.836
   },
@@ -20857,9 +20857,9 @@
     "team_2_id":"waynesburg",
     "team_1_score":81,
     "team_2_score":74,
-    "pred_score_1":81.842,
-    "pred_score_2":84.425,
-    "error":9.583,
+    "pred_score_1":81.833,
+    "pred_score_2":84.433,
+    "error":9.599,
     "t1_wab":0.023,
     "t2_wab":-0.985
   },
@@ -20873,7 +20873,7 @@
     "team_2_id":"regent",
     "team_1_score":94,
     "team_2_score":86,
-    "pred_score_1":81.058,
+    "pred_score_1":81.057,
     "pred_score_2":68.463,
     "error":4.594,
     "t1_wab":null,
@@ -20891,7 +20891,7 @@
     "team_2_score":62,
     "pred_score_1":89.055,
     "pred_score_2":74.389,
-    "error":0.335,
+    "error":0.334,
     "t1_wab":0.071,
     "t2_wab":-0.741
   },
@@ -21049,9 +21049,9 @@
     "team_2_id":"ithaca",
     "team_1_score":105,
     "team_2_score":91,
-    "pred_score_1":73.19,
-    "pred_score_2":76.184,
-    "error":16.994,
+    "pred_score_1":73.189,
+    "pred_score_2":76.185,
+    "error":16.996,
     "t1_wab":0.465,
     "t2_wab":-0.634
   },
@@ -21066,8 +21066,8 @@
     "team_1_score":75,
     "team_2_score":48,
     "pred_score_1":93.054,
-    "pred_score_2":52.163,
-    "error":13.891,
+    "pred_score_2":52.162,
+    "error":13.892,
     "t1_wab":0.001,
     "t2_wab":-0.56
   },
@@ -21130,8 +21130,8 @@
     "team_1_score":83,
     "team_2_score":78,
     "pred_score_1":71.771,
-    "pred_score_2":64.547,
-    "error":2.224,
+    "pred_score_2":64.548,
+    "error":2.223,
     "t1_wab":0.013,
     "t2_wab":-0.961
   },
@@ -21163,9 +21163,9 @@
     "team_2_score":47,
     "pred_score_1":82.154,
     "pred_score_2":79.679,
-    "error":26.526,
+    "error":26.525,
     "t1_wab":0.056,
-    "t2_wab":-0.621
+    "t2_wab":-0.622
   },
   {
     "game_key":"2026-12-04_Berry_Maryville (TN)",
@@ -21177,9 +21177,9 @@
     "team_2_id":"berry",
     "team_1_score":81,
     "team_2_score":50,
-    "pred_score_1":71.46,
+    "pred_score_1":71.459,
     "pred_score_2":63.745,
-    "error":23.285,
+    "error":23.286,
     "t1_wab":0.137,
     "t2_wab":-0.433
   },
@@ -21338,7 +21338,7 @@
     "team_1_score":85,
     "team_2_score":75,
     "pred_score_1":98.381,
-    "pred_score_2":82.234,
+    "pred_score_2":82.233,
     "error":6.148,
     "t1_wab":0.146,
     "t2_wab":-0.31
@@ -21369,9 +21369,9 @@
     "team_2_id":"lancaster-bible",
     "team_1_score":105,
     "team_2_score":96,
-    "pred_score_1":90.294,
-    "pred_score_2":81.287,
-    "error":0.007,
+    "pred_score_1":90.293,
+    "pred_score_2":81.288,
+    "error":0.005,
     "t1_wab":0.498,
     "t2_wab":-0.311
   },
@@ -21451,7 +21451,7 @@
     "team_2_score":55,
     "pred_score_1":78.159,
     "pred_score_2":62.333,
-    "error":9.175,
+    "error":9.174,
     "t1_wab":0.009,
     "t2_wab":-0.685
   },
@@ -21481,9 +21481,9 @@
     "team_2_id":"shenandoah",
     "team_1_score":81,
     "team_2_score":76,
-    "pred_score_1":66.66,
-    "pred_score_2":70.982,
-    "error":9.322,
+    "pred_score_1":66.659,
+    "pred_score_2":70.984,
+    "error":9.325,
     "t1_wab":0.074,
     "t2_wab":-0.934
   },
@@ -21513,7 +21513,7 @@
     "team_2_id":"marywood",
     "team_1_score":91,
     "team_2_score":82,
-    "pred_score_1":79.231,
+    "pred_score_1":79.232,
     "pred_score_2":72.002,
     "error":1.77,
     "t1_wab":0.115,
@@ -21561,9 +21561,9 @@
     "team_2_id":"immaculata",
     "team_1_score":88,
     "team_2_score":82,
-    "pred_score_1":76.493,
+    "pred_score_1":76.492,
     "pred_score_2":69.509,
-    "error":0.984,
+    "error":0.983,
     "t1_wab":0.02,
     "t2_wab":-0.945
   },
@@ -21578,7 +21578,7 @@
     "team_1_score":78,
     "team_2_score":62,
     "pred_score_1":62.343,
-    "pred_score_2":62.539,
+    "pred_score_2":62.54,
     "error":16.196,
     "t1_wab":0.089,
     "t2_wab":-0.764
@@ -21609,9 +21609,9 @@
     "team_2_id":"thiel",
     "team_1_score":95,
     "team_2_score":81,
-    "pred_score_1":74.687,
-    "pred_score_2":58.551,
-    "error":2.136,
+    "pred_score_1":74.691,
+    "pred_score_2":58.549,
+    "error":2.142,
     "t1_wab":0.007,
     "t2_wab":-0.925
   },
@@ -21625,9 +21625,9 @@
     "team_2_id":"guilford",
     "team_1_score":114,
     "team_2_score":80,
-    "pred_score_1":93.901,
-    "pred_score_2":79.514,
-    "error":19.613,
+    "pred_score_1":93.912,
+    "pred_score_2":79.502,
+    "error":19.59,
     "t1_wab":0.317,
     "t2_wab":-0.09
   },
@@ -21657,9 +21657,9 @@
     "team_2_id":"hamilton",
     "team_1_score":84,
     "team_2_score":77,
-    "pred_score_1":70.982,
+    "pred_score_1":70.981,
     "pred_score_2":69.805,
-    "error":5.823,
+    "error":5.824,
     "t1_wab":0.107,
     "t2_wab":-0.753
   },
@@ -21723,7 +21723,7 @@
     "team_2_score":71,
     "pred_score_1":72.35,
     "pred_score_2":69.029,
-    "error":1.678,
+    "error":1.68,
     "t1_wab":0.366,
     "t2_wab":-0.634
   },
@@ -21881,9 +21881,9 @@
     "team_2_id":"wittenberg",
     "team_1_score":73,
     "team_2_score":65,
-    "pred_score_1":65.307,
+    "pred_score_1":65.306,
     "pred_score_2":68.219,
-    "error":10.912,
+    "error":10.913,
     "t1_wab":0.25,
     "t2_wab":-0.902
   },
@@ -21913,9 +21913,9 @@
     "team_2_id":"suny-new-paltz",
     "team_1_score":91,
     "team_2_score":79,
-    "pred_score_1":80.339,
-    "pred_score_2":77.793,
-    "error":9.454,
+    "pred_score_1":80.349,
+    "pred_score_2":77.782,
+    "error":9.433,
     "t1_wab":0.307,
     "t2_wab":-0.746
   },
@@ -21945,11 +21945,11 @@
     "team_2_id":"washington-college",
     "team_1_score":83,
     "team_2_score":59,
-    "pred_score_1":75.251,
-    "pred_score_2":68.762,
-    "error":17.511,
+    "pred_score_1":75.344,
+    "pred_score_2":68.679,
+    "error":17.335,
     "t1_wab":0.049,
-    "t2_wab":-0.886
+    "t2_wab":-0.884
   },
   {
     "game_key":"2026-12-05_Southern Me._WestConn",
@@ -21993,9 +21993,9 @@
     "team_2_id":"wilson",
     "team_1_score":79,
     "team_2_score":71,
-    "pred_score_1":79.587,
-    "pred_score_2":68.344,
-    "error":3.242,
+    "pred_score_1":79.586,
+    "pred_score_2":68.345,
+    "error":3.24,
     "t1_wab":0.007,
     "t2_wab":-0.912
   },
@@ -22027,7 +22027,7 @@
     "team_2_score":94,
     "pred_score_1":80.486,
     "pred_score_2":81.037,
-    "error":3.55,
+    "error":3.551,
     "t1_wab":0.023,
     "t2_wab":-0.982
   },
@@ -22058,7 +22058,7 @@
     "team_1_score":79,
     "team_2_score":57,
     "pred_score_1":72.587,
-    "pred_score_2":61.506,
+    "pred_score_2":61.507,
     "error":10.919,
     "t1_wab":0.236,
     "t2_wab":-0.215
@@ -22137,7 +22137,7 @@
     "team_2_id":"williams",
     "team_1_score":73,
     "team_2_score":64,
-    "pred_score_1":71.806,
+    "pred_score_1":71.807,
     "pred_score_2":68.193,
     "error":5.387,
     "t1_wab":0.445,
@@ -22169,9 +22169,9 @@
     "team_2_id":"stevenson",
     "team_1_score":82,
     "team_2_score":70,
-    "pred_score_1":75.555,
-    "pred_score_2":70.335,
-    "error":6.78,
+    "pred_score_1":75.553,
+    "pred_score_2":70.337,
+    "error":6.783,
     "t1_wab":0.119,
     "t2_wab":-0.832
   },
@@ -22201,9 +22201,9 @@
     "team_2_id":"rutgers-newark",
     "team_1_score":66,
     "team_2_score":63,
-    "pred_score_1":69.808,
-    "pred_score_2":68.609,
-    "error":1.802,
+    "pred_score_1":69.809,
+    "pred_score_2":68.608,
+    "error":1.8,
     "t1_wab":0.115,
     "t2_wab":-0.796
   },
@@ -22237,7 +22237,7 @@
     "pred_score_2":83.95,
     "error":27.376,
     "t1_wab":0.1,
-    "t2_wab":-0.907
+    "t2_wab":-0.908
   },
   {
     "game_key":"2026-12-05_Mount Union_Otterbein",
@@ -22249,11 +22249,11 @@
     "team_2_id":"otterbein",
     "team_1_score":73,
     "team_2_score":70,
-    "pred_score_1":69.843,
+    "pred_score_1":69.844,
     "pred_score_2":68.357,
-    "error":1.514,
+    "error":1.513,
     "t1_wab":0.608,
-    "t2_wab":-0.526
+    "t2_wab":-0.525
   },
   {
     "game_key":"2026-12-05_Nichols_U New England",
@@ -22297,9 +22297,9 @@
     "team_2_id":"penn-college",
     "team_1_score":95,
     "team_2_score":94,
-    "pred_score_1":78.896,
-    "pred_score_2":83.118,
-    "error":5.222,
+    "pred_score_1":78.887,
+    "pred_score_2":83.127,
+    "error":5.24,
     "t1_wab":0.055,
     "t2_wab":-0.976
   },
@@ -22313,8 +22313,8 @@
     "team_2_id":"wooster",
     "team_1_score":90,
     "team_2_score":68,
-    "pred_score_1":72.474,
-    "pred_score_2":67.646,
+    "pred_score_1":72.475,
+    "pred_score_2":67.645,
     "error":17.171,
     "t1_wab":0.042,
     "t2_wab":-0.741
@@ -22363,7 +22363,7 @@
     "team_2_score":65,
     "pred_score_1":98.239,
     "pred_score_2":68.535,
-    "error":11.704,
+    "error":11.703,
     "t1_wab":0.024,
     "t2_wab":-0.45
   },
@@ -22379,7 +22379,7 @@
     "team_2_score":53,
     "pred_score_1":71.244,
     "pred_score_2":57.44,
-    "error":9.805,
+    "error":9.804,
     "t1_wab":0.038,
     "t2_wab":-0.628
   },
@@ -22505,9 +22505,9 @@
     "team_2_id":"greensboro",
     "team_1_score":72,
     "team_2_score":70,
-    "pred_score_1":74.098,
-    "pred_score_2":78.94,
-    "error":6.842,
+    "pred_score_1":74.205,
+    "pred_score_2":78.818,
+    "error":6.613,
     "t1_wab":null,
     "t2_wab":null
   },
@@ -22537,9 +22537,9 @@
     "team_2_id":"pacific-lutheran",
     "team_1_score":86,
     "team_2_score":76,
-    "pred_score_1":75.963,
+    "pred_score_1":75.964,
     "pred_score_2":88.258,
-    "error":22.295,
+    "error":22.294,
     "t1_wab":0.23,
     "t2_wab":-0.94
   },
@@ -22553,11 +22553,11 @@
     "team_2_id":"batten",
     "team_1_score":70,
     "team_2_score":68,
-    "pred_score_1":73.932,
-    "pred_score_2":60.771,
-    "error":11.162,
-    "t1_wab":0.398,
-    "t2_wab":-0.216
+    "pred_score_1":73.845,
+    "pred_score_2":60.85,
+    "error":10.995,
+    "t1_wab":0.397,
+    "t2_wab":-0.22
   },
   {
     "game_key":"2026-12-05_Belhaven_Centenary (LA)",
@@ -22697,9 +22697,9 @@
     "team_2_id":"bluffton",
     "team_1_score":95,
     "team_2_score":85,
-    "pred_score_1":85.547,
+    "pred_score_1":85.546,
     "pred_score_2":71.877,
-    "error":3.67,
+    "error":3.669,
     "t1_wab":0.072,
     "t2_wab":-0.686
   },
@@ -22729,9 +22729,9 @@
     "team_2_id":"lynchburg",
     "team_1_score":77,
     "team_2_score":68,
-    "pred_score_1":64.686,
-    "pred_score_2":80.868,
-    "error":25.182,
+    "pred_score_1":64.687,
+    "pred_score_2":80.867,
+    "error":25.18,
     "t1_wab":0.48,
     "t2_wab":-0.776
   },
@@ -22761,9 +22761,9 @@
     "team_2_id":"cairn",
     "team_1_score":87,
     "team_2_score":71,
-    "pred_score_1":81.755,
-    "pred_score_2":81.978,
-    "error":16.223,
+    "pred_score_1":81.754,
+    "pred_score_2":81.979,
+    "error":16.224,
     "t1_wab":0.002,
     "t2_wab":-0.99
   },
@@ -22825,8 +22825,8 @@
     "team_2_id":"capital",
     "team_1_score":100,
     "team_2_score":96,
-    "pred_score_1":82.149,
-    "pred_score_2":84.39,
+    "pred_score_1":82.15,
+    "pred_score_2":84.389,
     "error":6.24,
     "t1_wab":0.204,
     "t2_wab":-0.69
@@ -22873,11 +22873,11 @@
     "team_2_id":"adrian",
     "team_1_score":76,
     "team_2_score":72,
-    "pred_score_1":79.986,
-    "pred_score_2":79.346,
-    "error":3.36,
-    "t1_wab":0.095,
-    "t2_wab":-0.941
+    "pred_score_1":80.082,
+    "pred_score_2":79.243,
+    "error":3.161,
+    "t1_wab":0.096,
+    "t2_wab":-0.94
   },
   {
     "game_key":"2026-12-05_Albertus Magnus_New England Col.",
@@ -22921,8 +22921,8 @@
     "team_2_id":"albright",
     "team_1_score":96,
     "team_2_score":61,
-    "pred_score_1":76.132,
-    "pred_score_2":76.263,
+    "pred_score_1":76.133,
+    "pred_score_2":76.262,
     "error":35.13,
     "t1_wab":0.051,
     "t2_wab":-0.869
@@ -22937,9 +22937,9 @@
     "team_2_id":"marymount",
     "team_1_score":86,
     "team_2_score":69,
-    "pred_score_1":64.79,
-    "pred_score_2":60.175,
-    "error":12.385,
+    "pred_score_1":64.787,
+    "pred_score_2":60.178,
+    "error":12.391,
     "t1_wab":0.219,
     "t2_wab":-0.641
   },
@@ -22953,11 +22953,11 @@
     "team_2_id":"allegheny",
     "team_1_score":62,
     "team_2_score":58,
-    "pred_score_1":80.211,
-    "pred_score_2":69.207,
-    "error":7.004,
+    "pred_score_1":80.204,
+    "pred_score_2":69.213,
+    "error":6.991,
     "t1_wab":0.038,
-    "t2_wab":-0.663
+    "t2_wab":-0.662
   },
   {
     "game_key":"2026-12-05_Alma_Ohio Northern",
@@ -22985,10 +22985,10 @@
     "team_2_id":"baldwin-wallace",
     "team_1_score":85,
     "team_2_score":77,
-    "pred_score_1":73.743,
-    "pred_score_2":76.11,
-    "error":10.367,
-    "t1_wab":0.315,
+    "pred_score_1":73.739,
+    "pred_score_2":76.114,
+    "error":10.375,
+    "t1_wab":0.316,
     "t2_wab":-0.746
   },
   {
@@ -23001,9 +23001,9 @@
     "team_2_id":"alvernia",
     "team_1_score":88,
     "team_2_score":84,
-    "pred_score_1":102.746,
-    "pred_score_2":82.302,
-    "error":16.444,
+    "pred_score_1":102.747,
+    "pred_score_2":82.301,
+    "error":16.447,
     "t1_wab":0.102,
     "t2_wab":-0.434
   },
@@ -23017,11 +23017,11 @@
     "team_2_id":"lebanon-valley",
     "team_1_score":74,
     "team_2_score":73,
-    "pred_score_1":79.315,
+    "pred_score_1":79.314,
     "pred_score_2":67.283,
-    "error":11.032,
+    "error":11.031,
     "t1_wab":0.112,
-    "t2_wab":-0.692
+    "t2_wab":-0.691
   },
   {
     "game_key":"2026-12-05_Augsburg_Carleton",
@@ -23097,9 +23097,9 @@
     "team_2_id":"averett",
     "team_1_score":80,
     "team_2_score":63,
-    "pred_score_1":69.575,
-    "pred_score_2":61.163,
-    "error":8.589,
+    "pred_score_1":69.581,
+    "pred_score_2":61.158,
+    "error":8.577,
     "t1_wab":0.152,
     "t2_wab":-0.593
   },
@@ -23161,9 +23161,9 @@
     "team_2_id":"alfred",
     "team_1_score":71,
     "team_2_score":59,
-    "pred_score_1":67.033,
+    "pred_score_1":67.032,
     "pred_score_2":56.72,
-    "error":1.686,
+    "error":1.688,
     "t1_wab":0.046,
     "t2_wab":-0.858
   },
@@ -23177,9 +23177,9 @@
     "team_2_id":"wilkes",
     "team_1_score":69,
     "team_2_score":55,
-    "pred_score_1":66.539,
+    "pred_score_1":66.54,
     "pred_score_2":61.58,
-    "error":9.041,
+    "error":9.04,
     "t1_wab":0.206,
     "t2_wab":-0.583
   },
@@ -23209,9 +23209,9 @@
     "team_2_id":"randolph",
     "team_1_score":94,
     "team_2_score":83,
-    "pred_score_1":77.764,
-    "pred_score_2":71.379,
-    "error":4.616,
+    "pred_score_1":77.753,
+    "pred_score_2":71.389,
+    "error":4.636,
     "t1_wab":0.102,
     "t2_wab":-0.855
   },
@@ -23259,7 +23259,7 @@
     "team_2_score":78,
     "pred_score_1":79.353,
     "pred_score_2":71.15,
-    "error":5.204,
+    "error":5.203,
     "t1_wab":0.03,
     "t2_wab":-0.806
   },
@@ -23289,9 +23289,9 @@
     "team_2_id":"st-elizabeth",
     "team_1_score":84,
     "team_2_score":74,
-    "pred_score_1":82.023,
+    "pred_score_1":82.024,
     "pred_score_2":78.277,
-    "error":6.254,
+    "error":6.253,
     "t1_wab":0.007,
     "t2_wab":-0.981
   },
@@ -23307,7 +23307,7 @@
     "team_2_score":71,
     "pred_score_1":78.713,
     "pred_score_2":72.381,
-    "error":19.669,
+    "error":19.668,
     "t1_wab":0.046,
     "t2_wab":-0.857
   },
@@ -23341,7 +23341,7 @@
     "pred_score_2":65.531,
     "error":14.471,
     "t1_wab":0.004,
-    "t2_wab":-0.911
+    "t2_wab":-0.908
   },
   {
     "game_key":"2026-12-05_FDU-Florham_Misericordia",
@@ -23385,7 +23385,7 @@
     "team_2_id":"franciscan-ohio",
     "team_1_score":77,
     "team_2_score":66,
-    "pred_score_1":77.463,
+    "pred_score_1":77.462,
     "pred_score_2":71.548,
     "error":5.086,
     "t1_wab":0.129,
@@ -23401,9 +23401,9 @@
     "team_2_id":"hiram",
     "team_1_score":80,
     "team_2_score":77,
-    "pred_score_1":76.675,
-    "pred_score_2":74.155,
-    "error":0.481,
+    "pred_score_1":76.683,
+    "pred_score_2":74.146,
+    "error":0.464,
     "t1_wab":0.022,
     "t2_wab":-0.961
   },
@@ -23529,9 +23529,9 @@
     "team_2_id":"southern-virginia",
     "team_1_score":59,
     "team_2_score":46,
-    "pred_score_1":85.468,
-    "pred_score_2":62.613,
-    "error":9.854,
+    "pred_score_1":85.47,
+    "pred_score_2":62.611,
+    "error":9.859,
     "t1_wab":0.046,
     "t2_wab":-0.217
   },
@@ -23594,8 +23594,8 @@
     "team_1_score":80,
     "team_2_score":78,
     "pred_score_1":83.467,
-    "pred_score_2":69.764,
-    "error":11.703,
+    "pred_score_2":69.763,
+    "error":11.704,
     "t1_wab":0.051,
     "t2_wab":-0.623
   },
@@ -23610,7 +23610,7 @@
     "team_1_score":102,
     "team_2_score":79,
     "pred_score_1":79.165,
-    "pred_score_2":79.775,
+    "pred_score_2":79.776,
     "error":23.611,
     "t1_wab":0.139,
     "t2_wab":-0.853
@@ -23722,7 +23722,7 @@
     "team_1_score":83,
     "team_2_score":75,
     "pred_score_1":77.49,
-    "pred_score_2":79.367,
+    "pred_score_2":79.366,
     "error":9.876,
     "t1_wab":0.023,
     "t2_wab":-0.969
@@ -23754,7 +23754,7 @@
     "team_1_score":87,
     "team_2_score":85,
     "pred_score_1":70.209,
-    "pred_score_2":68.482,
+    "pred_score_2":68.481,
     "error":0.273,
     "t1_wab":0.103,
     "t2_wab":-0.872
@@ -23819,7 +23819,7 @@
     "team_2_score":81,
     "pred_score_1":73.321,
     "pred_score_2":71.439,
-    "error":1.117,
+    "error":1.118,
     "t1_wab":0.19,
     "t2_wab":-0.679
   },
@@ -23836,7 +23836,7 @@
     "pred_score_1":71.959,
     "pred_score_2":75.809,
     "error":9.85,
-    "t1_wab":0.071,
+    "t1_wab":0.07,
     "t2_wab":-0.929
   },
   {
@@ -23849,9 +23849,9 @@
     "team_2_id":"hunter",
     "team_1_score":87,
     "team_2_score":45,
-    "pred_score_1":76.581,
-    "pred_score_2":63.844,
-    "error":29.263,
+    "pred_score_1":76.58,
+    "pred_score_2":63.845,
+    "error":29.265,
     "t1_wab":0.006,
     "t2_wab":-0.91
   },
@@ -23865,9 +23865,9 @@
     "team_2_id":"suny-new-paltz",
     "team_1_score":79,
     "team_2_score":53,
-    "pred_score_1":75.567,
-    "pred_score_2":73.419,
-    "error":23.852,
+    "pred_score_1":75.566,
+    "pred_score_2":73.42,
+    "error":23.854,
     "t1_wab":0.307,
     "t2_wab":-0.591
   },
@@ -23901,7 +23901,7 @@
     "pred_score_2":69.759,
     "error":4.658,
     "t1_wab":0.137,
-    "t2_wab":-0.621
+    "t2_wab":-0.622
   },
   {
     "game_key":"2026-12-06_Maryville (TN)_Sewanee",
@@ -23913,9 +23913,9 @@
     "team_2_id":"sewanee",
     "team_1_score":88,
     "team_2_score":57,
-    "pred_score_1":80.496,
-    "pred_score_2":65.046,
-    "error":15.55,
+    "pred_score_1":80.495,
+    "pred_score_2":65.047,
+    "error":15.552,
     "t1_wab":0.056,
     "t2_wab":-0.433
   },
@@ -23945,9 +23945,9 @@
     "team_2_id":"centenary-n-j",
     "team_1_score":90,
     "team_2_score":55,
-    "pred_score_1":95.919,
-    "pred_score_2":69.912,
-    "error":8.992,
+    "pred_score_1":95.92,
+    "pred_score_2":69.911,
+    "error":8.991,
     "t1_wab":0.02,
     "t2_wab":-0.502
   },
@@ -23963,7 +23963,7 @@
     "team_2_score":65,
     "pred_score_1":72.279,
     "pred_score_2":64.827,
-    "error":0.549,
+    "error":0.548,
     "t1_wab":0.066,
     "t2_wab":-0.74
   },
@@ -24009,9 +24009,9 @@
     "team_2_id":"penn-state-abington",
     "team_1_score":73,
     "team_2_score":70,
-    "pred_score_1":80.004,
-    "pred_score_2":79.523,
-    "error":2.519,
+    "pred_score_1":80.011,
+    "pred_score_2":79.515,
+    "error":2.504,
     "t1_wab":0.022,
     "t2_wab":-0.948
   },
@@ -24125,7 +24125,7 @@
     "pred_score_2":69.89,
     "error":9.833,
     "t1_wab":0.087,
-    "t2_wab":-0.339
+    "t2_wab":-0.34
   },
   {
     "game_key":"2026-12-08_Westfield St._Williams",
@@ -24169,9 +24169,9 @@
     "team_2_id":"notre-dame-md",
     "team_1_score":92,
     "team_2_score":64,
-    "pred_score_1":95.15,
-    "pred_score_2":64.685,
-    "error":2.464,
+    "pred_score_1":95.157,
+    "pred_score_2":64.678,
+    "error":2.48,
     "t1_wab":0.024,
     "t2_wab":-0.166
   },
@@ -24217,9 +24217,9 @@
     "team_2_id":"houghton",
     "team_1_score":78,
     "team_2_score":53,
-    "pred_score_1":72.741,
+    "pred_score_1":72.742,
     "pred_score_2":60.587,
-    "error":12.846,
+    "error":12.845,
     "t1_wab":0.045,
     "t2_wab":-0.686
   },
@@ -24250,8 +24250,8 @@
     "team_1_score":75,
     "team_2_score":51,
     "pred_score_1":86.462,
-    "pred_score_2":59.5,
-    "error":2.962,
+    "pred_score_2":59.499,
+    "error":2.963,
     "t1_wab":0.012,
     "t2_wab":-0.56
   },
@@ -24265,9 +24265,9 @@
     "team_2_id":"colby",
     "team_1_score":75,
     "team_2_score":72,
-    "pred_score_1":77.779,
+    "pred_score_1":77.778,
     "pred_score_2":75.525,
-    "error":0.746,
+    "error":0.747,
     "t1_wab":0.222,
     "t2_wab":-0.747
   },
@@ -24297,9 +24297,9 @@
     "team_2_id":"cairn",
     "team_1_score":90,
     "team_2_score":59,
-    "pred_score_1":78.609,
-    "pred_score_2":81.605,
-    "error":33.996,
+    "pred_score_1":78.608,
+    "pred_score_2":81.606,
+    "error":33.998,
     "t1_wab":0.005,
     "t2_wab":-0.994
   },
@@ -24330,7 +24330,7 @@
     "team_1_score":81,
     "team_2_score":72,
     "pred_score_1":73.036,
-    "pred_score_2":58.471,
+    "pred_score_2":58.472,
     "error":5.564,
     "t1_wab":0.023,
     "t2_wab":-0.76
@@ -24345,9 +24345,9 @@
     "team_2_id":"goucher",
     "team_1_score":75,
     "team_2_score":67,
-    "pred_score_1":63.73,
+    "pred_score_1":63.729,
     "pred_score_2":83.378,
-    "error":27.648,
+    "error":27.649,
     "t1_wab":0.061,
     "t2_wab":-0.995
   },
@@ -24361,9 +24361,9 @@
     "team_2_id":"grove-city",
     "team_1_score":75,
     "team_2_score":61,
-    "pred_score_1":69.996,
-    "pred_score_2":74.319,
-    "error":18.323,
+    "pred_score_1":70.001,
+    "pred_score_2":74.314,
+    "error":18.314,
     "t1_wab":0.037,
     "t2_wab":-0.961
   },
@@ -24426,7 +24426,7 @@
     "team_1_score":94,
     "team_2_score":68,
     "pred_score_1":84.738,
-    "pred_score_2":73.721,
+    "pred_score_2":73.722,
     "error":14.984,
     "t1_wab":0.028,
     "t2_wab":-0.775
@@ -24441,9 +24441,9 @@
     "team_2_id":"st-john-fisher",
     "team_1_score":80,
     "team_2_score":75,
-    "pred_score_1":72.361,
-    "pred_score_2":80.273,
-    "error":12.912,
+    "pred_score_1":72.362,
+    "pred_score_2":80.272,
+    "error":12.91,
     "t1_wab":0.259,
     "t2_wab":-0.888
   },
@@ -24571,7 +24571,7 @@
     "team_2_score":75,
     "pred_score_1":83.894,
     "pred_score_2":80.493,
-    "error":1.6,
+    "error":1.599,
     "t1_wab":0.015,
     "t2_wab":-0.945
   },
@@ -24649,9 +24649,9 @@
     "team_2_id":"penn-state-brandywine",
     "team_1_score":92,
     "team_2_score":73,
-    "pred_score_1":81.503,
+    "pred_score_1":81.502,
     "pred_score_2":69.434,
-    "error":6.931,
+    "error":6.932,
     "t1_wab":0.077,
     "t2_wab":-0.761
   },
@@ -24682,7 +24682,7 @@
     "team_1_score":105,
     "team_2_score":85,
     "pred_score_1":85.401,
-    "pred_score_2":68.467,
+    "pred_score_2":68.468,
     "error":3.067,
     "t1_wab":0.115,
     "t2_wab":-0.419
@@ -24731,7 +24731,7 @@
     "team_2_score":80,
     "pred_score_1":75.521,
     "pred_score_2":69.48,
-    "error":0.959,
+    "error":0.958,
     "t1_wab":0.027,
     "t2_wab":-0.911
   },
@@ -24745,9 +24745,9 @@
     "team_2_id":"ohio-northern",
     "team_1_score":68,
     "team_2_score":54,
-    "pred_score_1":70.566,
+    "pred_score_1":70.567,
     "pred_score_2":71.118,
-    "error":14.552,
+    "error":14.551,
     "t1_wab":0.265,
     "t2_wab":-0.624
   },
@@ -24761,11 +24761,11 @@
     "team_2_id":"rowan",
     "team_1_score":100,
     "team_2_score":95,
-    "pred_score_1":83.263,
-    "pred_score_2":74.07,
-    "error":4.193,
+    "pred_score_1":83.272,
+    "pred_score_2":74.061,
+    "error":4.211,
     "t1_wab":0.159,
-    "t2_wab":-0.582
+    "t2_wab":-0.581
   },
   {
     "game_key":"2026-12-09_Rutgers-Camden_TCNJ",
@@ -24777,9 +24777,9 @@
     "team_2_id":"rutgers-camden",
     "team_1_score":72,
     "team_2_score":65,
-    "pred_score_1":67.457,
-    "pred_score_2":67.164,
-    "error":6.707,
+    "pred_score_1":67.458,
+    "pred_score_2":67.163,
+    "error":6.705,
     "t1_wab":0.089,
     "t2_wab":-0.892
   },
@@ -24793,9 +24793,9 @@
     "team_2_id":"william-paterson",
     "team_1_score":93,
     "team_2_score":63,
-    "pred_score_1":73.09,
-    "pred_score_2":66.566,
-    "error":23.476,
+    "pred_score_1":73.091,
+    "pred_score_2":66.565,
+    "error":23.474,
     "t1_wab":0.059,
     "t2_wab":-0.827
   },
@@ -24809,9 +24809,9 @@
     "team_2_id":"skidmore",
     "team_1_score":89,
     "team_2_score":86,
-    "pred_score_1":75.101,
-    "pred_score_2":66.98,
-    "error":5.12,
+    "pred_score_1":75.1,
+    "pred_score_2":66.981,
+    "error":5.119,
     "t1_wab":0.203,
     "t2_wab":-0.634
   },
@@ -24841,9 +24841,9 @@
     "team_2_id":"st-joseph-s-l-i",
     "team_1_score":76,
     "team_2_score":70,
-    "pred_score_1":64.1,
-    "pred_score_2":73.643,
-    "error":15.543,
+    "pred_score_1":64.101,
+    "pred_score_2":73.642,
+    "error":15.541,
     "t1_wab":0.031,
     "t2_wab":-0.987
   },
@@ -24857,9 +24857,9 @@
     "team_2_id":"neumann",
     "team_1_score":79,
     "team_2_score":78,
-    "pred_score_1":75.169,
+    "pred_score_1":75.168,
     "pred_score_2":86.727,
-    "error":12.558,
+    "error":12.559,
     "t1_wab":0.131,
     "t2_wab":-0.964
   },
@@ -24905,9 +24905,9 @@
     "team_2_id":"gwynedd-mercy",
     "team_1_score":66,
     "team_2_score":62,
-    "pred_score_1":74.321,
+    "pred_score_1":74.32,
     "pred_score_2":72.378,
-    "error":2.057,
+    "error":2.058,
     "t1_wab":0.095,
     "t2_wab":-0.926
   },
@@ -24940,7 +24940,7 @@
     "pred_score_1":65.81,
     "pred_score_2":71.965,
     "error":9.155,
-    "t1_wab":0.308,
+    "t1_wab":0.309,
     "t2_wab":-0.87
   },
   {
@@ -24969,9 +24969,9 @@
     "team_2_id":"averett",
     "team_1_score":68,
     "team_2_score":63,
-    "pred_score_1":68.912,
-    "pred_score_2":74.911,
-    "error":10.999,
+    "pred_score_1":68.918,
+    "pred_score_2":74.907,
+    "error":10.989,
     "t1_wab":0.152,
     "t2_wab":-0.942
   },
@@ -25001,9 +25001,9 @@
     "team_2_id":"st-vincent",
     "team_1_score":79,
     "team_2_score":73,
-    "pred_score_1":74.558,
-    "pred_score_2":83.216,
-    "error":14.657,
+    "pred_score_1":74.559,
+    "pred_score_2":83.215,
+    "error":14.656,
     "t1_wab":0.249,
     "t2_wab":-0.812
   },
@@ -25099,7 +25099,7 @@
     "team_2_score":72,
     "pred_score_1":85.121,
     "pred_score_2":74.493,
-    "error":2.372,
+    "error":2.371,
     "t1_wab":0.23,
     "t2_wab":-0.442
   },
@@ -25146,7 +25146,7 @@
     "team_1_score":72,
     "team_2_score":59,
     "pred_score_1":75.193,
-    "pred_score_2":60.538,
+    "pred_score_2":60.539,
     "error":1.654,
     "t1_wab":0.142,
     "t2_wab":-0.413
@@ -25193,7 +25193,7 @@
     "team_2_id":"elmhurst",
     "team_1_score":63,
     "team_2_score":60,
-    "pred_score_1":66.363,
+    "pred_score_1":66.364,
     "pred_score_2":72.728,
     "error":9.365,
     "t1_wab":0.467,
@@ -25258,7 +25258,7 @@
     "team_1_score":81,
     "team_2_score":75,
     "pred_score_1":76.845,
-    "pred_score_2":76.923,
+    "pred_score_2":76.924,
     "error":6.079,
     "t1_wab":0.151,
     "t2_wab":-0.922
@@ -25401,9 +25401,9 @@
     "team_2_id":"penn-state-abington",
     "team_1_score":73,
     "team_2_score":71,
-    "pred_score_1":77.595,
-    "pred_score_2":83.939,
-    "error":8.345,
+    "pred_score_1":77.594,
+    "pred_score_2":83.94,
+    "error":8.346,
     "t1_wab":0.022,
     "t2_wab":-0.985
   },
@@ -25433,10 +25433,10 @@
     "team_2_id":"notre-dame-md",
     "team_1_score":81,
     "team_2_score":79,
-    "pred_score_1":76.07,
-    "pred_score_2":78.528,
-    "error":4.458,
-    "t1_wab":0.05,
+    "pred_score_1":76.078,
+    "pred_score_2":78.52,
+    "error":4.443,
+    "t1_wab":0.049,
     "t2_wab":-0.97
   },
   {
@@ -25529,7 +25529,7 @@
     "team_2_id":"nvu-johnson",
     "team_1_score":98,
     "team_2_score":63,
-    "pred_score_1":84.722,
+    "pred_score_1":84.723,
     "pred_score_2":74.098,
     "error":24.375,
     "t1_wab":0.002,
@@ -25577,9 +25577,9 @@
     "team_2_id":"averett",
     "team_1_score":64,
     "team_2_score":55,
-    "pred_score_1":58.686,
-    "pred_score_2":63.09,
-    "error":13.403,
+    "pred_score_1":58.691,
+    "pred_score_2":63.086,
+    "error":13.394,
     "t1_wab":0.152,
     "t2_wab":-0.946
   },
@@ -25609,9 +25609,9 @@
     "team_2_id":"brockport",
     "team_1_score":74,
     "team_2_score":44,
-    "pred_score_1":69.359,
-    "pred_score_2":64.4,
-    "error":25.04,
+    "pred_score_1":69.36,
+    "pred_score_2":64.399,
+    "error":25.039,
     "t1_wab":0.099,
     "t2_wab":-0.508
   },
@@ -25642,8 +25642,8 @@
     "team_1_score":71,
     "team_2_score":63,
     "pred_score_1":71.883,
-    "pred_score_2":70.172,
-    "error":6.289,
+    "pred_score_2":70.173,
+    "error":6.291,
     "t1_wab":0.425,
     "t2_wab":-0.618
   },
@@ -25658,7 +25658,7 @@
     "team_1_score":91,
     "team_2_score":58,
     "pred_score_1":90.849,
-    "pred_score_2":72.706,
+    "pred_score_2":72.707,
     "error":14.858,
     "t1_wab":0.007,
     "t2_wab":-0.79
@@ -25707,9 +25707,9 @@
     "team_2_score":62,
     "pred_score_1":93.171,
     "pred_score_2":72.13,
-    "error":10.959,
+    "error":10.958,
     "t1_wab":0.035,
-    "t2_wab":-0.339
+    "t2_wab":-0.34
   },
   {
     "game_key":"2026-12-11_Gallaudet_Washington Col.",
@@ -25721,9 +25721,9 @@
     "team_2_id":"gallaudet",
     "team_1_score":89,
     "team_2_score":88,
-    "pred_score_1":82.147,
-    "pred_score_2":68.291,
-    "error":12.857,
+    "pred_score_1":82.155,
+    "pred_score_2":68.284,
+    "error":12.871,
     "t1_wab":0.005,
     "t2_wab":-0.951
   },
@@ -25737,7 +25737,7 @@
     "team_2_id":"fredonia",
     "team_1_score":85,
     "team_2_score":54,
-    "pred_score_1":88.201,
+    "pred_score_1":88.2,
     "pred_score_2":61.824,
     "error":4.623,
     "t1_wab":0.017,
@@ -25769,9 +25769,9 @@
     "team_2_id":"hunter",
     "team_1_score":62,
     "team_2_score":47,
-    "pred_score_1":70.047,
-    "pred_score_2":60.242,
-    "error":5.195,
+    "pred_score_1":70.046,
+    "pred_score_2":60.243,
+    "error":5.197,
     "t1_wab":0.013,
     "t2_wab":-0.948
   },
@@ -25787,7 +25787,7 @@
     "team_2_score":79,
     "pred_score_1":91.207,
     "pred_score_2":82.531,
-    "error":6.324,
+    "error":6.323,
     "t1_wab":null,
     "t2_wab":null
   },
@@ -25820,7 +25820,7 @@
     "pred_score_1":71.772,
     "pred_score_2":68.297,
     "error":14.525,
-    "t1_wab":0.139,
+    "t1_wab":0.137,
     "t2_wab":-0.776
   },
   {
@@ -25963,7 +25963,7 @@
     "team_2_score":71,
     "pred_score_1":88.097,
     "pred_score_2":62.636,
-    "error":18.461,
+    "error":18.46,
     "t1_wab":0.024,
     "t2_wab":-0.696
   },
@@ -25977,10 +25977,10 @@
     "team_2_id":"merchant-marine",
     "team_1_score":86,
     "team_2_score":73,
-    "pred_score_1":69.985,
-    "pred_score_2":71.861,
-    "error":14.876,
-    "t1_wab":0.025,
+    "pred_score_1":69.991,
+    "pred_score_2":71.853,
+    "error":14.862,
+    "t1_wab":0.026,
     "t2_wab":-0.975
   },
   {
@@ -26041,9 +26041,9 @@
     "team_2_id":"lehman",
     "team_1_score":91,
     "team_2_score":44,
-    "pred_score_1":84.409,
+    "pred_score_1":84.408,
     "pred_score_2":61.929,
-    "error":24.52,
+    "error":24.521,
     "t1_wab":0.064,
     "t2_wab":-0.166
   },
@@ -26073,9 +26073,9 @@
     "team_2_id":"wittenberg",
     "team_1_score":87,
     "team_2_score":83,
-    "pred_score_1":82.878,
-    "pred_score_2":71.509,
-    "error":7.369,
+    "pred_score_1":82.877,
+    "pred_score_2":71.51,
+    "error":7.367,
     "t1_wab":0.25,
     "t2_wab":-0.642
   },
@@ -26089,9 +26089,9 @@
     "team_2_id":"st-francis",
     "team_1_score":80,
     "team_2_score":73,
-    "pred_score_1":85.93,
-    "pred_score_2":77.043,
-    "error":1.887,
+    "pred_score_1":85.929,
+    "pred_score_2":77.044,
+    "error":1.885,
     "t1_wab":null,
     "t2_wab":null
   },
@@ -26105,11 +26105,11 @@
     "team_2_id":"immaculata",
     "team_1_score":93,
     "team_2_score":83,
-    "pred_score_1":83.406,
-    "pred_score_2":77.231,
-    "error":3.825,
+    "pred_score_1":83.399,
+    "pred_score_2":77.238,
+    "error":3.84,
     "t1_wab":0.02,
-    "t2_wab":-0.95
+    "t2_wab":-0.951
   },
   {
     "game_key":"2026-12-12_Illinois Tech_MSOE",
@@ -26171,7 +26171,7 @@
     "team_2_score":64,
     "pred_score_1":77.445,
     "pred_score_2":72.397,
-    "error":3.048,
+    "error":3.049,
     "t1_wab":null,
     "t2_wab":null
   },
@@ -26202,8 +26202,8 @@
     "team_1_score":75,
     "team_2_score":70,
     "pred_score_1":82.854,
-    "pred_score_2":90.123,
-    "error":12.269,
+    "pred_score_2":90.124,
+    "error":12.27,
     "t1_wab":0.381,
     "t2_wab":-0.7
   },
@@ -26218,7 +26218,7 @@
     "team_1_score":92,
     "team_2_score":70,
     "pred_score_1":78.027,
-    "pred_score_2":78.504,
+    "pred_score_2":78.505,
     "error":22.477,
     "t1_wab":0.099,
     "t2_wab":-0.79
@@ -26233,9 +26233,9 @@
     "team_2_id":"heidelberg",
     "team_1_score":65,
     "team_2_score":58,
-    "pred_score_1":73.579,
+    "pred_score_1":73.578,
     "pred_score_2":68.145,
-    "error":1.566,
+    "error":1.567,
     "t1_wab":0.362,
     "t2_wab":-0.577
   },
@@ -26299,7 +26299,7 @@
     "team_2_score":46,
     "pred_score_1":77.307,
     "pred_score_2":71.744,
-    "error":17.436,
+    "error":17.437,
     "t1_wab":0.007,
     "t2_wab":-0.964
   },
@@ -26313,9 +26313,9 @@
     "team_2_id":"montclair-state",
     "team_1_score":71,
     "team_2_score":67,
-    "pred_score_1":82.184,
-    "pred_score_2":94.698,
-    "error":16.514,
+    "pred_score_1":82.185,
+    "pred_score_2":94.697,
+    "error":16.513,
     "t1_wab":0.396,
     "t2_wab":-0.796
   },
@@ -26329,9 +26329,9 @@
     "team_2_id":"ramapo",
     "team_1_score":81,
     "team_2_score":80,
-    "pred_score_1":78.951,
-    "pred_score_2":64.015,
-    "error":13.936,
+    "pred_score_1":78.958,
+    "pred_score_2":64.007,
+    "error":13.951,
     "t1_wab":0.106,
     "t2_wab":-0.746
   },
@@ -26349,7 +26349,7 @@
     "pred_score_2":71.296,
     "error":14.999,
     "t1_wab":0.254,
-    "t2_wab":-0.344
+    "t2_wab":-0.343
   },
   {
     "game_key":"2026-12-12_Wesleyan (CT)_Western New Eng.",
@@ -26393,7 +26393,7 @@
     "team_2_id":"webster",
     "team_1_score":74,
     "team_2_score":62,
-    "pred_score_1":70.562,
+    "pred_score_1":70.563,
     "pred_score_2":72.673,
     "error":14.111,
     "t1_wab":0.217,
@@ -26457,9 +26457,9 @@
     "team_2_id":"rutgers-camden",
     "team_1_score":81,
     "team_2_score":55,
-    "pred_score_1":72.299,
-    "pred_score_2":62.45,
-    "error":16.15,
+    "pred_score_1":72.3,
+    "pred_score_2":62.449,
+    "error":16.149,
     "t1_wab":0.044,
     "t2_wab":-0.693
   },
@@ -26473,9 +26473,9 @@
     "team_2_id":"rowan",
     "team_1_score":75,
     "team_2_score":73,
-    "pred_score_1":69.117,
+    "pred_score_1":69.116,
     "pred_score_2":70.6,
-    "error":3.483,
+    "error":3.484,
     "t1_wab":0.159,
     "t2_wab":-0.784
   },
@@ -26537,9 +26537,9 @@
     "team_2_id":"shenandoah",
     "team_1_score":57,
     "team_2_score":56,
-    "pred_score_1":66.869,
-    "pred_score_2":75.876,
-    "error":10.007,
+    "pred_score_1":66.862,
+    "pred_score_2":75.885,
+    "error":10.023,
     "t1_wab":null,
     "t2_wab":null
   },
@@ -26553,9 +26553,9 @@
     "team_2_id":"southern-virginia",
     "team_1_score":89,
     "team_2_score":82,
-    "pred_score_1":74.99,
+    "pred_score_1":74.991,
     "pred_score_2":83.161,
-    "error":15.171,
+    "error":15.17,
     "t1_wab":0.093,
     "t2_wab":-0.949
   },
@@ -26569,9 +26569,9 @@
     "team_2_id":"grove-city",
     "team_1_score":82,
     "team_2_score":59,
-    "pred_score_1":73.237,
-    "pred_score_2":63.948,
-    "error":13.71,
+    "pred_score_1":73.234,
+    "pred_score_2":63.951,
+    "error":13.717,
     "t1_wab":0.075,
     "t2_wab":-0.751
   },
@@ -26585,9 +26585,9 @@
     "team_2_id":"york-n-y",
     "team_1_score":84,
     "team_2_score":73,
-    "pred_score_1":77.216,
-    "pred_score_2":67.001,
-    "error":0.784,
+    "pred_score_1":77.217,
+    "pred_score_2":67.0,
+    "error":0.783,
     "t1_wab":0.008,
     "t2_wab":-0.955
   },
@@ -26713,9 +26713,9 @@
     "team_2_id":"n-c-wesleyan",
     "team_1_score":63,
     "team_2_score":58,
-    "pred_score_1":88.025,
-    "pred_score_2":75.18,
-    "error":7.845,
+    "pred_score_1":88.026,
+    "pred_score_2":75.178,
+    "error":7.848,
     "t1_wab":0.16,
     "t2_wab":-0.459
   },
@@ -26763,7 +26763,7 @@
     "team_2_score":70,
     "pred_score_1":86.442,
     "pred_score_2":75.653,
-    "error":3.21,
+    "error":3.211,
     "t1_wab":0.022,
     "t2_wab":-0.9
   },
@@ -26809,7 +26809,7 @@
     "team_2_id":"fredonia",
     "team_1_score":75,
     "team_2_score":68,
-    "pred_score_1":85.677,
+    "pred_score_1":85.676,
     "pred_score_2":81.021,
     "error":2.345,
     "t1_wab":0.017,
@@ -26857,9 +26857,9 @@
     "team_2_id":"cairn",
     "team_1_score":80,
     "team_2_score":68,
-    "pred_score_1":89.03,
-    "pred_score_2":69.887,
-    "error":7.143,
+    "pred_score_1":89.029,
+    "pred_score_2":69.888,
+    "error":7.141,
     "t1_wab":0.002,
     "t2_wab":-0.958
   },
@@ -26891,7 +26891,7 @@
     "team_2_score":67,
     "pred_score_1":80.415,
     "pred_score_2":89.31,
-    "error":17.895,
+    "error":17.896,
     "t1_wab":0.071,
     "t2_wab":-0.982
   },
@@ -26906,7 +26906,7 @@
     "team_1_score":94,
     "team_2_score":63,
     "pred_score_1":72.74,
-    "pred_score_2":66.545,
+    "pred_score_2":66.544,
     "error":24.805,
     "t1_wab":0.068,
     "t2_wab":-0.747
@@ -27003,7 +27003,7 @@
     "team_2_score":102,
     "pred_score_1":84.392,
     "pred_score_2":83.221,
-    "error":6.829,
+    "error":6.83,
     "t1_wab":0.26,
     "t2_wab":-0.561
   },
@@ -27017,11 +27017,11 @@
     "team_2_id":"lancaster-bible",
     "team_1_score":78,
     "team_2_score":69,
-    "pred_score_1":79.429,
-    "pred_score_2":80.463,
-    "error":10.034,
+    "pred_score_1":79.417,
+    "pred_score_2":80.475,
+    "error":10.059,
     "t1_wab":0.319,
-    "t2_wab":-0.602
+    "t2_wab":-0.603
   },
   {
     "game_key":"2026-12-12_Bard_Rensselaer",
@@ -27035,7 +27035,7 @@
     "team_2_score":55,
     "pred_score_1":69.51,
     "pred_score_2":52.105,
-    "error":12.405,
+    "error":12.404,
     "t1_wab":0.008,
     "t2_wab":-0.836
   },
@@ -27083,7 +27083,7 @@
     "team_2_score":87,
     "pred_score_1":77.444,
     "pred_score_2":75.615,
-    "error":6.17,
+    "error":6.171,
     "t1_wab":0.073,
     "t2_wab":-0.944
   },
@@ -27129,9 +27129,9 @@
     "team_2_id":"neumann",
     "team_1_score":80,
     "team_2_score":69,
-    "pred_score_1":80.133,
-    "pred_score_2":76.365,
-    "error":7.233,
+    "pred_score_1":80.132,
+    "pred_score_2":76.366,
+    "error":7.234,
     "t1_wab":0.067,
     "t2_wab":-0.806
   },
@@ -27146,8 +27146,8 @@
     "team_1_score":81,
     "team_2_score":58,
     "pred_score_1":82.787,
-    "pred_score_2":65.31,
-    "error":5.523,
+    "pred_score_2":65.311,
+    "error":5.524,
     "t1_wab":0.042,
     "t2_wab":-0.437
   },
@@ -27163,7 +27163,7 @@
     "team_2_score":75,
     "pred_score_1":80.354,
     "pred_score_2":60.115,
-    "error":13.239,
+    "error":13.238,
     "t1_wab":0.024,
     "t2_wab":-0.615
   },
@@ -27177,9 +27177,9 @@
     "team_2_id":"carlow",
     "team_1_score":70,
     "team_2_score":49,
-    "pred_score_1":81.601,
-    "pred_score_2":64.149,
-    "error":3.549,
+    "pred_score_1":81.607,
+    "pred_score_2":64.142,
+    "error":3.535,
     "t1_wab":0.005,
     "t2_wab":-0.923
   },
@@ -27193,9 +27193,9 @@
     "team_2_id":"albright",
     "team_1_score":84,
     "team_2_score":77,
-    "pred_score_1":75.109,
-    "pred_score_2":77.105,
-    "error":8.996,
+    "pred_score_1":75.11,
+    "pred_score_2":77.104,
+    "error":8.993,
     "t1_wab":0.102,
     "t2_wab":-0.94
   },
@@ -27211,7 +27211,7 @@
     "team_2_score":64,
     "pred_score_1":76.972,
     "pred_score_2":76.404,
-    "error":2.431,
+    "error":2.432,
     "t1_wab":0.023,
     "t2_wab":-0.964
   },
@@ -27241,8 +27241,8 @@
     "team_2_id":"regis-mass",
     "team_1_score":80,
     "team_2_score":76,
-    "pred_score_1":75.186,
-    "pred_score_2":73.904,
+    "pred_score_1":75.185,
+    "pred_score_2":73.905,
     "error":2.719,
     "t1_wab":0.028,
     "t2_wab":-0.937
@@ -27259,7 +27259,7 @@
     "team_2_score":72,
     "pred_score_1":71.638,
     "pred_score_2":65.702,
-    "error":1.935,
+    "error":1.936,
     "t1_wab":0.195,
     "t2_wab":-0.707
   },
@@ -27289,9 +27289,9 @@
     "team_2_id":"baldwin-wallace",
     "team_1_score":97,
     "team_2_score":87,
-    "pred_score_1":81.178,
-    "pred_score_2":85.39,
-    "error":14.212,
+    "pred_score_1":81.175,
+    "pred_score_2":85.393,
+    "error":14.218,
     "t1_wab":0.179,
     "t2_wab":-0.69
   },
@@ -27323,7 +27323,7 @@
     "team_2_score":62,
     "pred_score_1":81.638,
     "pred_score_2":71.562,
-    "error":16.924,
+    "error":16.925,
     "t1_wab":0.014,
     "t2_wab":-0.929
   },
@@ -27369,11 +27369,11 @@
     "team_2_id":"franciscan-ohio",
     "team_1_score":86,
     "team_2_score":67,
-    "pred_score_1":76.365,
-    "pred_score_2":74.722,
-    "error":17.357,
+    "pred_score_1":76.367,
+    "pred_score_2":74.721,
+    "error":17.355,
     "t1_wab":0.129,
-    "t2_wab":-0.663
+    "t2_wab":-0.662
   },
   {
     "game_key":"2026-12-12_Eureka_Maranatha Baptist",
@@ -27433,9 +27433,9 @@
     "team_2_id":"elmira",
     "team_1_score":97,
     "team_2_score":76,
-    "pred_score_1":87.695,
-    "pred_score_2":77.52,
-    "error":10.825,
+    "pred_score_1":87.694,
+    "pred_score_2":77.521,
+    "error":10.827,
     "t1_wab":0.009,
     "t2_wab":-0.945
   },
@@ -27466,8 +27466,8 @@
     "team_1_score":79,
     "team_2_score":76,
     "pred_score_1":87.634,
-    "pred_score_2":75.058,
-    "error":9.576,
+    "pred_score_2":75.057,
+    "error":9.577,
     "t1_wab":0.036,
     "t2_wab":-0.792
   },
@@ -27497,11 +27497,11 @@
     "team_2_id":"st-mary-s-md",
     "team_1_score":70,
     "team_2_score":63,
-    "pred_score_1":76.559,
-    "pred_score_2":63.986,
-    "error":5.572,
+    "pred_score_1":76.55,
+    "pred_score_2":63.995,
+    "error":5.556,
     "t1_wab":0.044,
-    "t2_wab":-0.735
+    "t2_wab":-0.736
   },
   {
     "game_key":"2026-12-12_Franklin_Hanover",
@@ -27577,9 +27577,9 @@
     "team_2_id":"st-joseph-s-maine",
     "team_1_score":88,
     "team_2_score":86,
-    "pred_score_1":82.763,
+    "pred_score_1":82.764,
     "pred_score_2":84.362,
-    "error":3.599,
+    "error":3.598,
     "t1_wab":0.263,
     "t2_wab":-0.623
   },
@@ -27627,7 +27627,7 @@
     "team_2_score":47,
     "pred_score_1":87.428,
     "pred_score_2":66.799,
-    "error":13.371,
+    "error":13.372,
     "t1_wab":0.089,
     "t2_wab":-0.251
   },
@@ -27643,7 +27643,7 @@
     "team_2_score":71,
     "pred_score_1":78.778,
     "pred_score_2":74.885,
-    "error":11.106,
+    "error":11.107,
     "t1_wab":0.26,
     "t2_wab":-0.5
   },
@@ -27723,7 +27723,7 @@
     "team_2_score":69,
     "pred_score_1":82.273,
     "pred_score_2":70.413,
-    "error":3.861,
+    "error":3.86,
     "t1_wab":0.085,
     "t2_wab":-0.761
   },
@@ -27737,9 +27737,9 @@
     "team_2_id":"marywood",
     "team_1_score":93,
     "team_2_score":71,
-    "pred_score_1":77.372,
+    "pred_score_1":77.373,
     "pred_score_2":72.726,
-    "error":17.354,
+    "error":17.353,
     "t1_wab":0.058,
     "t2_wab":-0.764
   },
@@ -27835,8 +27835,8 @@
     "team_2_score":52,
     "pred_score_1":72.469,
     "pred_score_2":58.731,
-    "error":4.262,
-    "t1_wab":0.139,
+    "error":4.263,
+    "t1_wab":0.137,
     "t2_wab":-0.618
   },
   {
@@ -27849,9 +27849,9 @@
     "team_2_id":"st-mary-s-md",
     "team_1_score":82,
     "team_2_score":74,
-    "pred_score_1":84.856,
-    "pred_score_2":63.732,
-    "error":13.124,
+    "pred_score_1":84.857,
+    "pred_score_2":63.731,
+    "error":13.126,
     "t1_wab":0.044,
     "t2_wab":-0.52
   },
@@ -27883,7 +27883,7 @@
     "team_2_score":66,
     "pred_score_1":77.136,
     "pred_score_2":66.041,
-    "error":14.906,
+    "error":14.905,
     "t1_wab":0.03,
     "t2_wab":-0.764
   },
@@ -27945,10 +27945,10 @@
     "team_2_id":"batten",
     "team_1_score":82,
     "team_2_score":77,
-    "pred_score_1":74.107,
-    "pred_score_2":72.768,
-    "error":3.66,
-    "t1_wab":0.398,
+    "pred_score_1":74.117,
+    "pred_score_2":72.759,
+    "error":3.642,
+    "t1_wab":0.397,
     "t2_wab":-0.552
   },
   {
@@ -27994,8 +27994,8 @@
     "team_1_score":90,
     "team_2_score":85,
     "pred_score_1":89.021,
-    "pred_score_2":78.808,
-    "error":5.213,
+    "pred_score_2":78.807,
+    "error":5.214,
     "t1_wab":0.16,
     "t2_wab":-0.594
   },
@@ -28009,11 +28009,11 @@
     "team_2_id":"shenandoah",
     "team_1_score":83,
     "team_2_score":76,
-    "pred_score_1":68.777,
-    "pred_score_2":62.566,
-    "error":0.789,
+    "pred_score_1":68.771,
+    "pred_score_2":62.573,
+    "error":0.802,
     "t1_wab":0.074,
-    "t2_wab":-0.801
+    "t2_wab":-0.802
   },
   {
     "game_key":"2026-12-14_Saint Joseph (CT)_Trinity (CT)",
@@ -28057,9 +28057,9 @@
     "team_2_id":"guilford",
     "team_1_score":97,
     "team_2_score":79,
-    "pred_score_1":90.552,
-    "pred_score_2":81.657,
-    "error":9.104,
+    "pred_score_1":90.563,
+    "pred_score_2":81.647,
+    "error":9.084,
     "t1_wab":0.495,
     "t2_wab":-0.228
   },
@@ -28153,9 +28153,9 @@
     "team_2_id":"marymount",
     "team_1_score":63,
     "team_2_score":41,
-    "pred_score_1":64.357,
-    "pred_score_2":66.121,
-    "error":23.764,
+    "pred_score_1":64.355,
+    "pred_score_2":66.124,
+    "error":23.769,
     "t1_wab":0.219,
     "t2_wab":-0.776
   },
@@ -28185,10 +28185,10 @@
     "team_2_id":"pitt-greensburg",
     "team_1_score":90,
     "team_2_score":84,
-    "pred_score_1":81.177,
-    "pred_score_2":82.514,
-    "error":7.337,
-    "t1_wab":0.117,
+    "pred_score_1":81.081,
+    "pred_score_2":82.604,
+    "error":7.523,
+    "t1_wab":0.119,
     "t2_wab":-0.901
   },
   {
@@ -28217,9 +28217,9 @@
     "team_2_id":"gallaudet",
     "team_1_score":86,
     "team_2_score":47,
-    "pred_score_1":87.863,
+    "pred_score_1":87.862,
     "pred_score_2":60.023,
-    "error":11.16,
+    "error":11.161,
     "t1_wab":0.005,
     "t2_wab":-0.7
   },
@@ -28249,9 +28249,9 @@
     "team_2_id":"pitt-bradford",
     "team_1_score":122,
     "team_2_score":99,
-    "pred_score_1":97.562,
+    "pred_score_1":97.563,
     "pred_score_2":91.404,
-    "error":16.842,
+    "error":16.841,
     "t1_wab":0.06,
     "t2_wab":-0.853
   },
@@ -28265,10 +28265,10 @@
     "team_2_id":"westminster-pa",
     "team_1_score":80,
     "team_2_score":76,
-    "pred_score_1":76.69,
-    "pred_score_2":75.914,
-    "error":3.224,
-    "t1_wab":0.337,
+    "pred_score_1":76.689,
+    "pred_score_2":75.915,
+    "error":3.226,
+    "t1_wab":0.338,
     "t2_wab":-0.746
   },
   {
@@ -28282,8 +28282,8 @@
     "team_1_score":83,
     "team_2_score":68,
     "pred_score_1":72.409,
-    "pred_score_2":70.164,
-    "error":12.755,
+    "pred_score_2":70.163,
+    "error":12.754,
     "t1_wab":0.072,
     "t2_wab":-0.924
   },
@@ -28313,9 +28313,9 @@
     "team_2_id":"washington-college",
     "team_1_score":89,
     "team_2_score":83,
-    "pred_score_1":77.831,
-    "pred_score_2":77.021,
-    "error":5.19,
+    "pred_score_1":77.824,
+    "pred_score_2":77.029,
+    "error":5.204,
     "t1_wab":0.024,
     "t2_wab":-0.959
   },
@@ -28347,7 +28347,7 @@
     "team_2_score":69,
     "pred_score_1":74.596,
     "pred_score_2":79.611,
-    "error":9.015,
+    "error":9.016,
     "t1_wab":0.112,
     "t2_wab":-0.938
   },
@@ -28378,8 +28378,8 @@
     "team_1_score":94,
     "team_2_score":88,
     "pred_score_1":95.614,
-    "pred_score_2":76.479,
-    "error":13.136,
+    "pred_score_2":76.48,
+    "error":13.134,
     "t1_wab":0.06,
     "t2_wab":-0.434
   },
@@ -28393,9 +28393,9 @@
     "team_2_id":"albion",
     "team_1_score":87,
     "team_2_score":49,
-    "pred_score_1":72.955,
+    "pred_score_1":72.956,
     "pred_score_2":73.541,
-    "error":38.586,
+    "error":38.585,
     "t1_wab":0.108,
     "t2_wab":-0.788
   },
@@ -28426,8 +28426,8 @@
     "team_1_score":98,
     "team_2_score":66,
     "pred_score_1":79.55,
-    "pred_score_2":80.459,
-    "error":32.909,
+    "pred_score_2":80.46,
+    "error":32.91,
     "t1_wab":0.078,
     "t2_wab":-0.829
   },
@@ -28441,11 +28441,11 @@
     "team_2_id":"dominican",
     "team_1_score":82,
     "team_2_score":72,
-    "pred_score_1":80.645,
-    "pred_score_2":70.276,
-    "error":0.369,
+    "pred_score_1":80.655,
+    "pred_score_2":70.268,
+    "error":0.386,
     "t1_wab":0.01,
-    "t2_wab":-0.905
+    "t2_wab":-0.904
   },
   {
     "game_key":"2026-12-15_Brooklyn_UMSV",
@@ -28489,10 +28489,10 @@
     "team_2_id":"greensboro",
     "team_1_score":85,
     "team_2_score":61,
-    "pred_score_1":84.68,
-    "pred_score_2":60.503,
-    "error":0.177,
-    "t1_wab":0.102,
+    "pred_score_1":84.771,
+    "pred_score_2":60.399,
+    "error":0.372,
+    "t1_wab":0.1,
     "t2_wab":-0.228
   },
   {
@@ -28505,9 +28505,9 @@
     "team_2_id":"johnson-and-wales-n-c",
     "team_1_score":100,
     "team_2_score":82,
-    "pred_score_1":103.414,
-    "pred_score_2":75.012,
-    "error":10.402,
+    "pred_score_1":103.405,
+    "pred_score_2":75.022,
+    "error":10.383,
     "t1_wab":null,
     "t2_wab":null
   },
@@ -28555,7 +28555,7 @@
     "team_2_score":80,
     "pred_score_1":79.153,
     "pred_score_2":73.748,
-    "error":0.594,
+    "error":0.595,
     "t1_wab":0.108,
     "t2_wab":-0.714
   },
@@ -28569,9 +28569,9 @@
     "team_2_id":"southern-virginia",
     "team_1_score":90,
     "team_2_score":78,
-    "pred_score_1":73.475,
-    "pred_score_2":76.184,
-    "error":14.709,
+    "pred_score_1":73.47,
+    "pred_score_2":76.19,
+    "error":14.721,
     "t1_wab":null,
     "t2_wab":null
   },
@@ -28586,8 +28586,8 @@
     "team_1_score":80,
     "team_2_score":66,
     "pred_score_1":63.542,
-    "pred_score_2":63.202,
-    "error":13.66,
+    "pred_score_2":63.201,
+    "error":13.659,
     "t1_wab":0.059,
     "t2_wab":-0.947
   },
@@ -28618,8 +28618,8 @@
     "team_1_score":107,
     "team_2_score":97,
     "pred_score_1":92.494,
-    "pred_score_2":80.576,
-    "error":1.918,
+    "pred_score_2":80.577,
+    "error":1.917,
     "t1_wab":0.173,
     "t2_wab":-0.419
   },
@@ -28649,9 +28649,9 @@
     "team_2_id":"marietta",
     "team_1_score":75,
     "team_2_score":65,
-    "pred_score_1":80.92,
-    "pred_score_2":75.1,
-    "error":4.18,
+    "pred_score_1":80.919,
+    "pred_score_2":75.101,
+    "error":4.181,
     "t1_wab":0.31,
     "t2_wab":-0.577
   },
@@ -28681,9 +28681,9 @@
     "team_2_id":"methodist",
     "team_1_score":73,
     "team_2_score":61,
-    "pred_score_1":77.979,
-    "pred_score_2":64.131,
-    "error":1.848,
+    "pred_score_1":77.98,
+    "pred_score_2":64.13,
+    "error":1.849,
     "t1_wab":0.054,
     "t2_wab":-0.52
   },
@@ -28745,11 +28745,11 @@
     "team_2_id":"capital",
     "team_1_score":88,
     "team_2_score":83,
-    "pred_score_1":79.782,
-    "pred_score_2":75.573,
-    "error":0.792,
+    "pred_score_1":79.784,
+    "pred_score_2":75.571,
+    "error":0.787,
     "t1_wab":0.204,
-    "t2_wab":-0.685
+    "t2_wab":-0.684
   },
   {
     "game_key":"2026-12-16_Averett_William Peace",
@@ -28761,9 +28761,9 @@
     "team_2_id":"william-peace",
     "team_1_score":90,
     "team_2_score":86,
-    "pred_score_1":68.934,
-    "pred_score_2":61.621,
-    "error":3.313,
+    "pred_score_1":68.931,
+    "pred_score_2":61.626,
+    "error":3.306,
     "t1_wab":0.024,
     "t2_wab":-0.922
   },
@@ -28779,7 +28779,7 @@
     "team_2_score":65,
     "pred_score_1":86.078,
     "pred_score_2":72.089,
-    "error":2.012,
+    "error":2.011,
     "t1_wab":0.042,
     "t2_wab":-0.624
   },
@@ -28809,10 +28809,10 @@
     "team_2_id":"batten",
     "team_1_score":70,
     "team_2_score":50,
-    "pred_score_1":69.451,
-    "pred_score_2":62.667,
-    "error":13.215,
-    "t1_wab":0.398,
+    "pred_score_1":69.459,
+    "pred_score_2":62.659,
+    "error":13.2,
+    "t1_wab":0.397,
     "t2_wab":-0.369
   },
   {
@@ -28953,9 +28953,9 @@
     "team_2_id":"allegheny",
     "team_1_score":70,
     "team_2_score":66,
-    "pred_score_1":64.243,
-    "pred_score_2":67.824,
-    "error":7.581,
+    "pred_score_1":64.238,
+    "pred_score_2":67.828,
+    "error":7.59,
     "t1_wab":0.038,
     "t2_wab":-0.955
   },
@@ -28969,11 +28969,11 @@
     "team_2_id":"kean",
     "team_1_score":103,
     "team_2_score":86,
-    "pred_score_1":81.636,
-    "pred_score_2":76.37,
-    "error":11.735,
+    "pred_score_1":81.642,
+    "pred_score_2":76.363,
+    "error":11.721,
     "t1_wab":0.204,
-    "t2_wab":-0.582
+    "t2_wab":-0.581
   },
   {
     "game_key":"2026-12-17_Immaculata_Widener",
@@ -28985,9 +28985,9 @@
     "team_2_id":"widener",
     "team_1_score":58,
     "team_2_score":56,
-    "pred_score_1":64.729,
+    "pred_score_1":64.73,
     "pred_score_2":85.896,
-    "error":23.167,
+    "error":23.166,
     "t1_wab":0.3,
     "t2_wab":-0.98
   },
@@ -29065,11 +29065,11 @@
     "team_2_id":"washington-and-lee",
     "team_1_score":74,
     "team_2_score":68,
-    "pred_score_1":70.244,
-    "pred_score_2":74.858,
-    "error":10.614,
+    "pred_score_1":70.157,
+    "pred_score_2":74.934,
+    "error":10.777,
     "t1_wab":0.105,
-    "t2_wab":-0.898
+    "t2_wab":-0.9
   },
   {
     "game_key":"2026-12-17_Franciscan_Wash. & Jeff.",
@@ -29082,8 +29082,8 @@
     "team_1_score":77,
     "team_2_score":70,
     "pred_score_1":77.768,
-    "pred_score_2":81.867,
-    "error":11.099,
+    "pred_score_2":81.866,
+    "error":11.098,
     "t1_wab":0.239,
     "t2_wab":-0.853
   },
@@ -29098,7 +29098,7 @@
     "team_1_score":66,
     "team_2_score":56,
     "pred_score_1":71.863,
-    "pred_score_2":68.837,
+    "pred_score_2":68.836,
     "error":6.973,
     "t1_wab":0.045,
     "t2_wab":-0.915
@@ -29161,9 +29161,9 @@
     "team_2_id":"keystone",
     "team_1_score":89,
     "team_2_score":67,
-    "pred_score_1":87.944,
+    "pred_score_1":87.943,
     "pred_score_2":72.98,
-    "error":7.036,
+    "error":7.037,
     "t1_wab":0.015,
     "t2_wab":-0.806
   },
@@ -29193,11 +29193,11 @@
     "team_2_id":"marymount",
     "team_1_score":72,
     "team_2_score":63,
-    "pred_score_1":75.142,
-    "pred_score_2":56.377,
-    "error":9.765,
-    "t1_wab":0.162,
-    "t2_wab":-0.159
+    "pred_score_1":75.059,
+    "pred_score_2":56.452,
+    "error":9.606,
+    "t1_wab":0.161,
+    "t2_wab":-0.162
   },
   {
     "game_key":"2026-12-18_Maryville (TN)_Southwestern (TX)",
@@ -29209,9 +29209,9 @@
     "team_2_id":"southwestern",
     "team_1_score":62,
     "team_2_score":54,
-    "pred_score_1":76.606,
+    "pred_score_1":76.605,
     "pred_score_2":60.21,
-    "error":8.396,
+    "error":8.394,
     "t1_wab":0.087,
     "t2_wab":-0.433
   },
@@ -29225,9 +29225,9 @@
     "team_2_id":"merchant-marine",
     "team_1_score":72,
     "team_2_score":60,
-    "pred_score_1":78.931,
-    "pred_score_2":69.561,
-    "error":2.629,
+    "pred_score_1":78.93,
+    "pred_score_2":69.562,
+    "error":2.631,
     "t1_wab":0.018,
     "t2_wab":-0.918
   },
@@ -29273,10 +29273,10 @@
     "team_2_id":"notre-dame-md",
     "team_1_score":90,
     "team_2_score":76,
-    "pred_score_1":77.462,
-    "pred_score_2":82.745,
-    "error":19.283,
-    "t1_wab":0.05,
+    "pred_score_1":77.476,
+    "pred_score_2":82.733,
+    "error":19.257,
+    "t1_wab":0.049,
     "t2_wab":-0.976
   },
   {
@@ -29325,7 +29325,7 @@
     "pred_score_2":75.136,
     "error":5.883,
     "t1_wab":0.112,
-    "t2_wab":-0.929
+    "t2_wab":-0.93
   },
   {
     "game_key":"2026-12-18_Kalamazoo_Manchester",
@@ -29339,7 +29339,7 @@
     "team_2_score":58,
     "pred_score_1":80.021,
     "pred_score_2":74.093,
-    "error":17.072,
+    "error":17.071,
     "t1_wab":0.019,
     "t2_wab":-0.951
   },
@@ -29403,7 +29403,7 @@
     "team_2_score":48,
     "pred_score_1":61.997,
     "pred_score_2":71.907,
-    "error":17.91,
+    "error":17.909,
     "t1_wab":0.449,
     "t2_wab":-0.821
   },
@@ -29419,8 +29419,8 @@
     "team_2_score":74,
     "pred_score_1":73.398,
     "pred_score_2":69.677,
-    "error":2.721,
-    "t1_wab":0.252,
+    "error":2.72,
+    "t1_wab":0.251,
     "t2_wab":-0.741
   },
   {
@@ -29481,9 +29481,9 @@
     "team_2_id":"dominican",
     "team_1_score":80,
     "team_2_score":50,
-    "pred_score_1":72.549,
+    "pred_score_1":72.548,
     "pred_score_2":64.864,
-    "error":22.315,
+    "error":22.316,
     "t1_wab":0.01,
     "t2_wab":-0.928
   },
@@ -29545,9 +29545,9 @@
     "team_2_id":"gallaudet",
     "team_1_score":110,
     "team_2_score":84,
-    "pred_score_1":85.765,
-    "pred_score_2":73.867,
-    "error":14.102,
+    "pred_score_1":85.763,
+    "pred_score_2":73.869,
+    "error":14.106,
     "t1_wab":0.01,
     "t2_wab":-0.949
   },
@@ -29580,7 +29580,7 @@
     "pred_score_1":78.608,
     "pred_score_2":76.026,
     "error":18.419,
-    "t1_wab":0.379,
+    "t1_wab":0.378,
     "t2_wab":-0.521
   },
   {
@@ -29593,11 +29593,11 @@
     "team_2_id":"hiram",
     "team_1_score":93,
     "team_2_score":88,
-    "pred_score_1":76.182,
-    "pred_score_2":71.848,
-    "error":0.666,
+    "pred_score_1":76.257,
+    "pred_score_2":71.766,
+    "error":0.509,
     "t1_wab":0.045,
-    "t2_wab":-0.941
+    "t2_wab":-0.94
   },
   {
     "game_key":"2026-12-19_Hope_Rose-Hulman",
@@ -29657,10 +29657,10 @@
     "team_2_id":"john-carroll",
     "team_1_score":87,
     "team_2_score":78,
-    "pred_score_1":77.993,
-    "pred_score_2":87.285,
-    "error":18.291,
-    "t1_wab":0.447,
+    "pred_score_1":77.995,
+    "pred_score_2":87.284,
+    "error":18.289,
+    "t1_wab":0.448,
     "t2_wab":-0.741
   },
   {
@@ -29705,7 +29705,7 @@
     "team_2_id":"muhlenberg",
     "team_1_score":89,
     "team_2_score":78,
-    "pred_score_1":65.79,
+    "pred_score_1":65.791,
     "pred_score_2":63.828,
     "error":9.038,
     "t1_wab":0.066,
@@ -29739,7 +29739,7 @@
     "team_2_score":75,
     "pred_score_1":80.212,
     "pred_score_2":89.201,
-    "error":10.99,
+    "error":10.989,
     "t1_wab":0.376,
     "t2_wab":-0.825
   },
@@ -29753,9 +29753,9 @@
     "team_2_id":"st-elizabeth",
     "team_1_score":88,
     "team_2_score":78,
-    "pred_score_1":77.758,
+    "pred_score_1":77.759,
     "pred_score_2":69.392,
-    "error":1.634,
+    "error":1.633,
     "t1_wab":0.015,
     "t2_wab":-0.962
   },
@@ -29769,9 +29769,9 @@
     "team_2_id":"marywood",
     "team_1_score":81,
     "team_2_score":70,
-    "pred_score_1":75.308,
+    "pred_score_1":75.309,
     "pred_score_2":70.19,
-    "error":5.882,
+    "error":5.881,
     "t1_wab":0.082,
     "t2_wab":-0.816
   },
@@ -29785,9 +29785,9 @@
     "team_2_id":"merchant-marine",
     "team_1_score":77,
     "team_2_score":47,
-    "pred_score_1":77.845,
+    "pred_score_1":77.844,
     "pred_score_2":59.525,
-    "error":11.68,
+    "error":11.681,
     "t1_wab":0.012,
     "t2_wab":-0.709
   },
@@ -29802,7 +29802,7 @@
     "team_1_score":114,
     "team_2_score":91,
     "pred_score_1":96.237,
-    "pred_score_2":69.973,
+    "pred_score_2":69.972,
     "error":3.264,
     "t1_wab":0.028,
     "t2_wab":-0.419
@@ -29833,10 +29833,10 @@
     "team_2_id":"stockton",
     "team_1_score":75,
     "team_2_score":65,
-    "pred_score_1":69.58,
-    "pred_score_2":76.661,
-    "error":17.082,
-    "t1_wab":0.418,
+    "pred_score_1":69.573,
+    "pred_score_2":76.667,
+    "error":17.094,
+    "t1_wab":0.419,
     "t2_wab":-0.781
   },
   {
@@ -29851,7 +29851,7 @@
     "team_2_score":61,
     "pred_score_1":83.731,
     "pred_score_2":64.321,
-    "error":8.59,
+    "error":8.589,
     "t1_wab":0.052,
     "t2_wab":-0.325
   },
@@ -29897,9 +29897,9 @@
     "team_2_id":"whittier",
     "team_1_score":76,
     "team_2_score":72,
-    "pred_score_1":68.948,
-    "pred_score_2":77.692,
-    "error":12.744,
+    "pred_score_1":68.947,
+    "pred_score_2":77.694,
+    "error":12.747,
     "t1_wab":0.179,
     "t2_wab":-0.938
   },
@@ -29914,8 +29914,8 @@
     "team_1_score":80,
     "team_2_score":40,
     "pred_score_1":83.059,
-    "pred_score_2":61.293,
-    "error":18.234,
+    "pred_score_2":61.294,
+    "error":18.235,
     "t1_wab":0.06,
     "t2_wab":-0.237
   },
@@ -29961,9 +29961,9 @@
     "team_2_id":"hood",
     "team_1_score":89,
     "team_2_score":72,
-    "pred_score_1":86.973,
-    "pred_score_2":79.586,
-    "error":9.613,
+    "pred_score_1":86.965,
+    "pred_score_2":79.594,
+    "error":9.628,
     "t1_wab":0.566,
     "t2_wab":-0.228
   },
@@ -29993,9 +29993,9 @@
     "team_2_id":"waynesburg",
     "team_1_score":79,
     "team_2_score":65,
-    "pred_score_1":74.401,
-    "pred_score_2":67.176,
-    "error":6.776,
+    "pred_score_1":74.399,
+    "pred_score_2":67.177,
+    "error":6.778,
     "t1_wab":0.023,
     "t2_wab":-0.962
   },
@@ -30011,7 +30011,7 @@
     "team_2_score":72,
     "pred_score_1":64.936,
     "pred_score_2":75.364,
-    "error":11.427,
+    "error":11.429,
     "t1_wab":0.186,
     "t2_wab":-0.964
   },
@@ -30041,10 +30041,10 @@
     "team_2_id":"marymount",
     "team_1_score":62,
     "team_2_score":59,
-    "pred_score_1":67.29,
-    "pred_score_2":65.19,
-    "error":0.9,
-    "t1_wab":0.162,
+    "pred_score_1":67.292,
+    "pred_score_2":65.187,
+    "error":0.895,
+    "t1_wab":0.161,
     "t2_wab":-0.821
   },
   {
@@ -30057,9 +30057,9 @@
     "team_2_id":"christopher-newport",
     "team_1_score":74,
     "team_2_score":66,
-    "pred_score_1":55.263,
-    "pred_score_2":73.576,
-    "error":26.312,
+    "pred_score_1":55.261,
+    "pred_score_2":73.579,
+    "error":26.318,
     "t1_wab":0.631,
     "t2_wab":-0.848
   },
@@ -30089,7 +30089,7 @@
     "team_2_id":"berea",
     "team_1_score":75,
     "team_2_score":64,
-    "pred_score_1":75.218,
+    "pred_score_1":75.217,
     "pred_score_2":72.449,
     "error":8.231,
     "t1_wab":0.079,
@@ -30105,9 +30105,9 @@
     "team_2_id":"juniata",
     "team_1_score":96,
     "team_2_score":79,
-    "pred_score_1":72.252,
-    "pred_score_2":71.783,
-    "error":16.531,
+    "pred_score_1":72.26,
+    "pred_score_2":71.777,
+    "error":16.516,
     "t1_wab":0.089,
     "t2_wab":-0.812
   },
@@ -30170,7 +30170,7 @@
     "team_1_score":66,
     "team_2_score":55,
     "pred_score_1":67.39,
-    "pred_score_2":76.286,
+    "pred_score_2":76.285,
     "error":19.896,
     "t1_wab":0.082,
     "t2_wab":-0.957
@@ -30233,11 +30233,11 @@
     "team_2_id":"gettysburg",
     "team_1_score":74,
     "team_2_score":52,
-    "pred_score_1":68.819,
-    "pred_score_2":60.024,
-    "error":13.205,
+    "pred_score_1":68.745,
+    "pred_score_2":60.092,
+    "error":13.346,
     "t1_wab":0.449,
-    "t2_wab":-0.159
+    "t2_wab":-0.162
   },
   {
     "game_key":"2026-12-19_Greensboro_JWU Charlotte",
@@ -30249,9 +30249,9 @@
     "team_2_id":"johnson-and-wales-n-c",
     "team_1_score":84,
     "team_2_score":73,
-    "pred_score_1":79.436,
-    "pred_score_2":71.306,
-    "error":2.87,
+    "pred_score_1":79.347,
+    "pred_score_2":71.385,
+    "error":3.038,
     "t1_wab":null,
     "t2_wab":null
   },
@@ -30267,7 +30267,7 @@
     "team_2_score":56,
     "pred_score_1":74.641,
     "pred_score_2":61.959,
-    "error":1.318,
+    "error":1.317,
     "t1_wab":0.013,
     "t2_wab":-0.925
   },
@@ -30297,9 +30297,9 @@
     "team_2_id":"william-peace",
     "team_1_score":85,
     "team_2_score":58,
-    "pred_score_1":78.624,
-    "pred_score_2":66.123,
-    "error":14.5,
+    "pred_score_1":78.617,
+    "pred_score_2":66.13,
+    "error":14.514,
     "t1_wab":0.024,
     "t2_wab":-0.855
   },
@@ -30315,7 +30315,7 @@
     "team_2_score":55,
     "pred_score_1":78.798,
     "pred_score_2":72.596,
-    "error":3.201,
+    "error":3.202,
     "t1_wab":0.124,
     "t2_wab":-0.74
   },
@@ -30377,9 +30377,9 @@
     "team_2_id":"chatham",
     "team_1_score":71,
     "team_2_score":69,
-    "pred_score_1":78.645,
+    "pred_score_1":78.644,
     "pred_score_2":66.27,
-    "error":10.375,
+    "error":10.374,
     "t1_wab":0.139,
     "t2_wab":-0.58
   },
@@ -30410,7 +30410,7 @@
     "team_1_score":95,
     "team_2_score":54,
     "pred_score_1":79.191,
-    "pred_score_2":59.385,
+    "pred_score_2":59.384,
     "error":21.194,
     "t1_wab":0.116,
     "t2_wab":-0.136
@@ -30425,9 +30425,9 @@
     "team_2_id":"wooster",
     "team_1_score":64,
     "team_2_score":51,
-    "pred_score_1":79.733,
+    "pred_score_1":79.732,
     "pred_score_2":69.933,
-    "error":3.2,
+    "error":3.201,
     "t1_wab":0.06,
     "t2_wab":-0.805
   },
@@ -30442,8 +30442,8 @@
     "team_1_score":74,
     "team_2_score":59,
     "pred_score_1":69.995,
-    "pred_score_2":73.293,
-    "error":18.298,
+    "pred_score_2":73.292,
+    "error":18.297,
     "t1_wab":0.567,
     "t2_wab":-0.521
   },
@@ -30457,9 +30457,9 @@
     "team_2_id":"westminster-pa",
     "team_1_score":77,
     "team_2_score":75,
-    "pred_score_1":71.627,
-    "pred_score_2":77.406,
-    "error":7.778,
+    "pred_score_1":71.626,
+    "pred_score_2":77.407,
+    "error":7.781,
     "t1_wab":0.259,
     "t2_wab":-0.87
   },
@@ -30489,8 +30489,8 @@
     "team_2_id":"pitt-bradford",
     "team_1_score":85,
     "team_2_score":72,
-    "pred_score_1":89.709,
-    "pred_score_2":86.121,
+    "pred_score_1":89.708,
+    "pred_score_2":86.122,
     "error":9.413,
     "t1_wab":0.029,
     "t2_wab":-0.923
@@ -30521,9 +30521,9 @@
     "team_2_id":"penn-state-altoona",
     "team_1_score":78,
     "team_2_score":73,
-    "pred_score_1":75.907,
-    "pred_score_2":77.919,
-    "error":7.011,
+    "pred_score_1":75.9,
+    "pred_score_2":77.926,
+    "error":7.026,
     "t1_wab":null,
     "t2_wab":null
   },
@@ -30554,9 +30554,9 @@
     "team_1_score":97,
     "team_2_score":94,
     "pred_score_1":76.447,
-    "pred_score_2":88.125,
-    "error":14.678,
-    "t1_wab":0.447,
+    "pred_score_2":88.126,
+    "error":14.679,
+    "t1_wab":0.448,
     "t2_wab":-0.821
   },
   {
@@ -30585,9 +30585,9 @@
     "team_2_id":"husson",
     "team_1_score":86,
     "team_2_score":55,
-    "pred_score_1":77.476,
-    "pred_score_2":72.615,
-    "error":26.139,
+    "pred_score_1":77.477,
+    "pred_score_2":72.614,
+    "error":26.137,
     "t1_wab":0.067,
     "t2_wab":-0.814
   },
@@ -30601,11 +30601,11 @@
     "team_2_id":"salisbury",
     "team_1_score":73,
     "team_2_score":63,
-    "pred_score_1":76.22,
-    "pred_score_2":62.909,
-    "error":3.312,
-    "t1_wab":0.114,
-    "t2_wab":-0.408
+    "pred_score_1":76.145,
+    "pred_score_2":62.992,
+    "error":3.153,
+    "t1_wab":0.116,
+    "t2_wab":-0.407
   },
   {
     "game_key":"2026-12-20_George Fox_Schreiner",
@@ -30619,7 +30619,7 @@
     "team_2_score":86,
     "pred_score_1":90.038,
     "pred_score_2":86.076,
-    "error":6.037,
+    "error":6.038,
     "t1_wab":0.119,
     "t2_wab":-0.836
   },
@@ -30633,9 +30633,9 @@
     "team_2_id":"albion",
     "team_1_score":85,
     "team_2_score":63,
-    "pred_score_1":72.7,
-    "pred_score_2":67.311,
-    "error":16.611,
+    "pred_score_1":72.699,
+    "pred_score_2":67.312,
+    "error":16.613,
     "t1_wab":0.077,
     "t2_wab":-0.823
   },
@@ -30665,9 +30665,9 @@
     "team_2_id":"baldwin-wallace",
     "team_1_score":72,
     "team_2_score":69,
-    "pred_score_1":81.499,
-    "pred_score_2":81.562,
-    "error":3.063,
+    "pred_score_1":81.496,
+    "pred_score_2":81.565,
+    "error":3.068,
     "t1_wab":0.241,
     "t2_wab":-0.686
   },
@@ -30681,9 +30681,9 @@
     "team_2_id":"st-mary-s-md",
     "team_1_score":71,
     "team_2_score":58,
-    "pred_score_1":72.007,
-    "pred_score_2":71.315,
-    "error":12.307,
+    "pred_score_1":72.009,
+    "pred_score_2":71.313,
+    "error":12.304,
     "t1_wab":0.062,
     "t2_wab":-0.921
   },
@@ -30700,8 +30700,8 @@
     "pred_score_1":65.066,
     "pred_score_2":71.821,
     "error":9.755,
-    "t1_wab":0.252,
-    "t2_wab":-0.929
+    "t1_wab":0.251,
+    "t2_wab":-0.93
   },
   {
     "game_key":"2026-12-20_Buena Vista_Mary Hardin-Baylor",
@@ -30731,7 +30731,7 @@
     "team_2_score":64,
     "pred_score_1":74.576,
     "pred_score_2":55.003,
-    "error":8.573,
+    "error":8.572,
     "t1_wab":0.025,
     "t2_wab":-0.64
   },
@@ -30745,9 +30745,9 @@
     "team_2_id":"mount-union",
     "team_1_score":84,
     "team_2_score":82,
-    "pred_score_1":79.32,
+    "pred_score_1":79.319,
     "pred_score_2":90.017,
-    "error":12.697,
+    "error":12.698,
     "t1_wab":0.568,
     "t2_wab":-0.65
   },
@@ -30781,7 +30781,7 @@
     "pred_score_2":67.978,
     "error":4.025,
     "t1_wab":0.087,
-    "t2_wab":-0.621
+    "t2_wab":-0.622
   },
   {
     "game_key":"2026-12-20_Coe_Wis.-Stevens Point",
@@ -30795,7 +30795,7 @@
     "team_2_score":50,
     "pred_score_1":72.53,
     "pred_score_2":61.314,
-    "error":23.784,
+    "error":23.783,
     "t1_wab":0.209,
     "t2_wab":-0.237
   },
@@ -30842,7 +30842,7 @@
     "team_1_score":55,
     "team_2_score":53,
     "pred_score_1":74.756,
-    "pred_score_2":71.773,
+    "pred_score_2":71.772,
     "error":0.984,
     "t1_wab":0.199,
     "t2_wab":-0.74
@@ -30858,7 +30858,7 @@
     "team_1_score":79,
     "team_2_score":54,
     "pred_score_1":80.479,
-    "pred_score_2":69.744,
+    "pred_score_2":69.745,
     "error":14.265,
     "t1_wab":0.024,
     "t2_wab":-0.857
@@ -30873,9 +30873,9 @@
     "team_2_id":"stockton",
     "team_1_score":106,
     "team_2_score":89,
-    "pred_score_1":97.106,
-    "pred_score_2":90.814,
-    "error":10.708,
+    "pred_score_1":97.1,
+    "pred_score_2":90.819,
+    "error":10.72,
     "t1_wab":0.254,
     "t2_wab":-0.434
   },
@@ -30905,9 +30905,9 @@
     "team_2_id":"wilson",
     "team_1_score":103,
     "team_2_score":64,
-    "pred_score_1":86.866,
+    "pred_score_1":86.867,
     "pred_score_2":73.957,
-    "error":26.091,
+    "error":26.09,
     "t1_wab":0.014,
     "t2_wab":-0.888
   },
@@ -30937,9 +30937,9 @@
     "team_2_id":"wabash",
     "team_1_score":64,
     "team_2_score":52,
-    "pred_score_1":73.172,
-    "pred_score_2":60.754,
-    "error":0.418,
+    "pred_score_1":73.171,
+    "pred_score_2":60.755,
+    "error":0.416,
     "t1_wab":0.412,
     "t2_wab":-0.126
   },
@@ -30953,10 +30953,10 @@
     "team_2_id":"salisbury",
     "team_1_score":76,
     "team_2_score":73,
-    "pred_score_1":77.093,
-    "pred_score_2":64.827,
-    "error":9.266,
-    "t1_wab":0.158,
+    "pred_score_1":77.026,
+    "pred_score_2":64.901,
+    "error":9.125,
+    "t1_wab":0.16,
     "t2_wab":-0.432
   },
   {
@@ -30969,9 +30969,9 @@
     "team_2_id":"ripon",
     "team_1_score":72,
     "team_2_score":47,
-    "pred_score_1":78.493,
+    "pred_score_1":78.492,
     "pred_score_2":65.048,
-    "error":11.555,
+    "error":11.557,
     "t1_wab":0.105,
     "t2_wab":-0.552
   },
@@ -30986,8 +30986,8 @@
     "team_1_score":68,
     "team_2_score":57,
     "pred_score_1":70.802,
-    "pred_score_2":70.263,
-    "error":10.461,
+    "pred_score_2":70.262,
+    "error":10.46,
     "t1_wab":0.284,
     "t2_wab":-0.678
   },
@@ -31003,7 +31003,7 @@
     "team_2_score":67,
     "pred_score_1":68.691,
     "pred_score_2":67.88,
-    "error":3.189,
+    "error":3.188,
     "t1_wab":0.339,
     "t2_wab":-0.656
   },
@@ -31017,9 +31017,9 @@
     "team_2_id":"pitt-bradford",
     "team_1_score":90,
     "team_2_score":87,
-    "pred_score_1":92.795,
+    "pred_score_1":92.794,
     "pred_score_2":87.864,
-    "error":1.931,
+    "error":1.93,
     "t1_wab":0.029,
     "t2_wab":-0.905
   },
@@ -31049,9 +31049,9 @@
     "team_2_id":"dickinson",
     "team_1_score":88,
     "team_2_score":86,
-    "pred_score_1":66.671,
-    "pred_score_2":76.154,
-    "error":11.483,
+    "pred_score_1":66.666,
+    "pred_score_2":76.16,
+    "error":11.494,
     "t1_wab":null,
     "t2_wab":null
   },
@@ -31065,9 +31065,9 @@
     "team_2_id":"penn-state-altoona",
     "team_1_score":89,
     "team_2_score":76,
-    "pred_score_1":76.24,
+    "pred_score_1":76.241,
     "pred_score_2":75.347,
-    "error":12.107,
+    "error":12.106,
     "t1_wab":0.055,
     "t2_wab":-0.946
   },
@@ -31081,9 +31081,9 @@
     "team_2_id":"allegheny",
     "team_1_score":86,
     "team_2_score":50,
-    "pred_score_1":72.247,
-    "pred_score_2":60.222,
-    "error":23.975,
+    "pred_score_1":72.24,
+    "pred_score_2":60.227,
+    "error":23.987,
     "t1_wab":0.077,
     "t2_wab":-0.58
   },
@@ -31098,8 +31098,8 @@
     "team_1_score":90,
     "team_2_score":79,
     "pred_score_1":81.341,
-    "pred_score_2":73.583,
-    "error":3.242,
+    "pred_score_2":73.584,
+    "error":3.243,
     "t1_wab":0.042,
     "t2_wab":-0.898
   },
@@ -31113,9 +31113,9 @@
     "team_2_id":"emory",
     "team_1_score":75,
     "team_2_score":72,
-    "pred_score_1":77.337,
-    "pred_score_2":76.858,
-    "error":2.521,
+    "pred_score_1":77.338,
+    "pred_score_2":76.857,
+    "error":2.519,
     "t1_wab":0.523,
     "t2_wab":-0.44
   },
@@ -31145,10 +31145,10 @@
     "team_2_id":"adrian",
     "team_1_score":67,
     "team_2_score":58,
-    "pred_score_1":78.265,
-    "pred_score_2":76.079,
-    "error":6.814,
-    "t1_wab":0.047,
+    "pred_score_1":78.258,
+    "pred_score_2":76.088,
+    "error":6.83,
+    "t1_wab":0.048,
     "t2_wab":-0.927
   },
   {
@@ -31161,9 +31161,9 @@
     "team_2_id":"baldwin-wallace",
     "team_1_score":79,
     "team_2_score":72,
-    "pred_score_1":72.263,
-    "pred_score_2":85.008,
-    "error":19.745,
+    "pred_score_1":72.26,
+    "pred_score_2":85.01,
+    "error":19.75,
     "t1_wab":0.241,
     "t2_wab":-0.933
   },
@@ -31193,9 +31193,9 @@
     "team_2_id":"carroll",
     "team_1_score":67,
     "team_2_score":64,
-    "pred_score_1":69.497,
+    "pred_score_1":69.498,
     "pred_score_2":68.399,
-    "error":1.902,
+    "error":1.901,
     "t1_wab":0.143,
     "t2_wab":-0.814
   },
@@ -31210,7 +31210,7 @@
     "team_1_score":79,
     "team_2_score":73,
     "pred_score_1":74.143,
-    "pred_score_2":61.07,
+    "pred_score_2":61.071,
     "error":7.072,
     "t1_wab":0.11,
     "t2_wab":-0.398
@@ -31273,11 +31273,11 @@
     "team_2_id":"belhaven",
     "team_1_score":100,
     "team_2_score":87,
-    "pred_score_1":86.777,
-    "pred_score_2":77.763,
-    "error":3.986,
+    "pred_score_1":86.782,
+    "pred_score_2":77.757,
+    "error":3.975,
     "t1_wab":0.27,
-    "t2_wab":-0.408
+    "t2_wab":-0.407
   },
   {
     "game_key":"2026-12-22_Randolph-Macon_UChicago",
@@ -31289,9 +31289,9 @@
     "team_2_id":"chicago",
     "team_1_score":67,
     "team_2_score":51,
-    "pred_score_1":71.458,
+    "pred_score_1":71.457,
     "pred_score_2":63.881,
-    "error":8.422,
+    "error":8.424,
     "t1_wab":0.57,
     "t2_wab":-0.126
   },
@@ -31337,9 +31337,9 @@
     "team_2_id":"emory",
     "team_1_score":106,
     "team_2_score":104,
-    "pred_score_1":81.935,
-    "pred_score_2":84.124,
-    "error":4.189,
+    "pred_score_1":81.936,
+    "pred_score_2":84.123,
+    "error":4.187,
     "t1_wab":0.523,
     "t2_wab":-0.5
   },
@@ -31355,7 +31355,7 @@
     "team_2_score":80,
     "pred_score_1":74.717,
     "pred_score_2":68.947,
-    "error":4.77,
+    "error":4.769,
     "t1_wab":0.153,
     "t2_wab":-0.716
   },
@@ -31433,9 +31433,9 @@
     "team_2_id":"mary-baldwin",
     "team_1_score":82,
     "team_2_score":55,
-    "pred_score_1":99.434,
-    "pred_score_2":76.654,
-    "error":4.22,
+    "pred_score_1":99.427,
+    "pred_score_2":76.661,
+    "error":4.234,
     "t1_wab":0.032,
     "t2_wab":-0.505
   },
@@ -31450,7 +31450,7 @@
     "team_1_score":90,
     "team_2_score":59,
     "pred_score_1":84.113,
-    "pred_score_2":70.382,
+    "pred_score_2":70.383,
     "error":17.27,
     "t1_wab":0.079,
     "t2_wab":-0.462
@@ -31513,9 +31513,9 @@
     "team_2_id":"grove-city",
     "team_1_score":79,
     "team_2_score":61,
-    "pred_score_1":69.783,
-    "pred_score_2":55.109,
-    "error":3.326,
+    "pred_score_1":69.775,
+    "pred_score_2":55.118,
+    "error":3.344,
     "t1_wab":0.053,
     "t2_wab":-0.551
   },
@@ -31545,9 +31545,9 @@
     "team_2_id":"emmanuel",
     "team_1_score":66,
     "team_2_score":63,
-    "pred_score_1":68.636,
+    "pred_score_1":68.637,
     "pred_score_2":75.996,
-    "error":10.36,
+    "error":10.359,
     "t1_wab":0.167,
     "t2_wab":-0.925
   },
@@ -31562,7 +31562,7 @@
     "team_1_score":83,
     "team_2_score":77,
     "pred_score_1":75.679,
-    "pred_score_2":66.096,
+    "pred_score_2":66.095,
     "error":3.584,
     "t1_wab":0.06,
     "t2_wab":-0.706
@@ -31593,9 +31593,9 @@
     "team_2_id":"scranton",
     "team_1_score":75,
     "team_2_score":56,
-    "pred_score_1":73.359,
-    "pred_score_2":60.469,
-    "error":6.109,
+    "pred_score_1":73.358,
+    "pred_score_2":60.47,
+    "error":6.111,
     "t1_wab":0.175,
     "t2_wab":-0.287
   },
@@ -31609,9 +31609,9 @@
     "team_2_id":"southern-virginia",
     "team_1_score":89,
     "team_2_score":59,
-    "pred_score_1":80.035,
-    "pred_score_2":70.966,
-    "error":20.93,
+    "pred_score_1":80.038,
+    "pred_score_2":70.963,
+    "error":20.926,
     "t1_wab":0.066,
     "t2_wab":-0.705
   },
@@ -31657,9 +31657,9 @@
     "team_2_id":"benedictine",
     "team_1_score":82,
     "team_2_score":75,
-    "pred_score_1":78.146,
+    "pred_score_1":78.147,
     "pred_score_2":70.785,
-    "error":0.361,
+    "error":0.362,
     "t1_wab":0.11,
     "t2_wab":-0.675
   },
@@ -31673,9 +31673,9 @@
     "team_2_id":"franklin",
     "team_1_score":82,
     "team_2_score":75,
-    "pred_score_1":80.899,
+    "pred_score_1":80.898,
     "pred_score_2":72.586,
-    "error":1.313,
+    "error":1.312,
     "t1_wab":0.314,
     "t2_wab":-0.368
   },
@@ -31689,9 +31689,9 @@
     "team_2_id":"babson",
     "team_1_score":74,
     "team_2_score":54,
-    "pred_score_1":72.654,
+    "pred_score_1":72.653,
     "pred_score_2":62.497,
-    "error":9.842,
+    "error":9.844,
     "t1_wab":0.431,
     "t2_wab":-0.126
   },
@@ -31737,9 +31737,9 @@
     "team_2_id":"misericordia",
     "team_1_score":86,
     "team_2_score":81,
-    "pred_score_1":83.395,
-    "pred_score_2":75.299,
-    "error":3.096,
+    "pred_score_1":83.394,
+    "pred_score_2":75.3,
+    "error":3.095,
     "t1_wab":0.178,
     "t2_wab":-0.594
   },
@@ -31769,9 +31769,9 @@
     "team_2_id":"johnson-and-wales-n-c",
     "team_1_score":100,
     "team_2_score":50,
-    "pred_score_1":87.695,
-    "pred_score_2":53.897,
-    "error":16.202,
+    "pred_score_1":87.628,
+    "pred_score_2":53.96,
+    "error":16.332,
     "t1_wab":null,
     "t2_wab":null
   },
@@ -31833,8 +31833,8 @@
     "team_2_id":"manchester",
     "team_1_score":83,
     "team_2_score":54,
-    "pred_score_1":75.447,
-    "pred_score_2":61.669,
+    "pred_score_1":75.448,
+    "pred_score_2":61.668,
     "error":15.221,
     "t1_wab":0.013,
     "t2_wab":-0.806
@@ -31850,8 +31850,8 @@
     "team_1_score":63,
     "team_2_score":57,
     "pred_score_1":80.187,
-    "pred_score_2":74.006,
-    "error":0.181,
+    "pred_score_2":74.005,
+    "error":0.182,
     "t1_wab":0.632,
     "t2_wab":-0.246
   },
@@ -31881,9 +31881,9 @@
     "team_2_id":"hamilton",
     "team_1_score":103,
     "team_2_score":73,
-    "pred_score_1":80.234,
-    "pred_score_2":68.496,
-    "error":18.262,
+    "pred_score_1":80.239,
+    "pred_score_2":68.492,
+    "error":18.252,
     "t1_wab":0.149,
     "t2_wab":-0.432
   },
@@ -31898,10 +31898,10 @@
     "team_1_score":61,
     "team_2_score":59,
     "pred_score_1":76.64,
-    "pred_score_2":63.629,
-    "error":11.011,
+    "pred_score_2":63.628,
+    "error":11.012,
     "t1_wab":0.02,
-    "t2_wab":-0.83
+    "t2_wab":-0.829
   },
   {
     "game_key":"2026-12-29_Marietta_Saint Vincent",
@@ -31930,8 +31930,8 @@
     "team_1_score":99,
     "team_2_score":98,
     "pred_score_1":77.573,
-    "pred_score_2":68.221,
-    "error":8.352,
+    "pred_score_2":68.222,
+    "error":8.351,
     "t1_wab":0.029,
     "t2_wab":-0.9
   },
@@ -31945,9 +31945,9 @@
     "team_2_id":"messiah",
     "team_1_score":87,
     "team_2_score":71,
-    "pred_score_1":80.453,
-    "pred_score_2":63.958,
-    "error":0.494,
+    "pred_score_1":80.454,
+    "pred_score_2":63.957,
+    "error":0.497,
     "t1_wab":0.052,
     "t2_wab":-0.6
   },
@@ -31964,7 +31964,7 @@
     "pred_score_1":78.823,
     "pred_score_2":74.79,
     "error":6.967,
-    "t1_wab":0.139,
+    "t1_wab":0.137,
     "t2_wab":-0.836
   },
   {
@@ -31979,7 +31979,7 @@
     "team_2_score":63,
     "pred_score_1":74.684,
     "pred_score_2":70.855,
-    "error":0.171,
+    "error":0.172,
     "t1_wab":0.186,
     "t2_wab":-0.778
   },
@@ -32009,9 +32009,9 @@
     "team_2_id":"piedmont",
     "team_1_score":82,
     "team_2_score":70,
-    "pred_score_1":77.989,
+    "pred_score_1":77.99,
     "pred_score_2":75.01,
-    "error":9.021,
+    "error":9.02,
     "t1_wab":0.071,
     "t2_wab":-0.879
   },
@@ -32041,9 +32041,9 @@
     "team_2_id":"scranton",
     "team_1_score":72,
     "team_2_score":50,
-    "pred_score_1":76.67,
-    "pred_score_2":57.521,
-    "error":2.852,
+    "pred_score_1":76.669,
+    "pred_score_2":57.522,
+    "error":2.853,
     "t1_wab":0.175,
     "t2_wab":-0.126
   },
@@ -32089,11 +32089,11 @@
     "team_2_id":"sewanee",
     "team_1_score":71,
     "team_2_score":62,
-    "pred_score_1":78.787,
-    "pred_score_2":72.464,
-    "error":2.678,
+    "pred_score_1":78.773,
+    "pred_score_2":72.478,
+    "error":2.705,
     "t1_wab":0.056,
-    "t2_wab":-0.801
+    "t2_wab":-0.802
   },
   {
     "game_key":"2026-12-29_Shenandoah_Wilson",
@@ -32105,9 +32105,9 @@
     "team_2_id":"wilson",
     "team_1_score":97,
     "team_2_score":72,
-    "pred_score_1":81.703,
-    "pred_score_2":69.292,
-    "error":12.589,
+    "pred_score_1":81.702,
+    "pred_score_2":69.294,
+    "error":12.592,
     "t1_wab":0.014,
     "t2_wab":-0.926
   },
@@ -32123,7 +32123,7 @@
     "team_2_score":67,
     "pred_score_1":73.896,
     "pred_score_2":74.888,
-    "error":5.992,
+    "error":5.991,
     "t1_wab":0.366,
     "t2_wab":-0.536
   },
@@ -32138,8 +32138,8 @@
     "team_1_score":80,
     "team_2_score":70,
     "pred_score_1":73.386,
-    "pred_score_2":64.497,
-    "error":1.111,
+    "pred_score_2":64.498,
+    "error":1.112,
     "t1_wab":0.108,
     "t2_wab":-0.581
   },
@@ -32153,9 +32153,9 @@
     "team_2_id":"waynesburg",
     "team_1_score":84,
     "team_2_score":66,
-    "pred_score_1":82.087,
-    "pred_score_2":62.707,
-    "error":1.38,
+    "pred_score_1":82.081,
+    "pred_score_2":62.713,
+    "error":1.368,
     "t1_wab":0.011,
     "t2_wab":-0.75
   },
@@ -32185,9 +32185,9 @@
     "team_2_id":"southern-virginia",
     "team_1_score":89,
     "team_2_score":74,
-    "pred_score_1":101.512,
-    "pred_score_2":80.192,
-    "error":6.32,
+    "pred_score_1":101.506,
+    "pred_score_2":80.198,
+    "error":6.308,
     "t1_wab":0.046,
     "t2_wab":-0.505
   },
@@ -32233,9 +32233,9 @@
     "team_2_id":"susquehanna",
     "team_1_score":80,
     "team_2_score":61,
-    "pred_score_1":71.734,
+    "pred_score_1":71.733,
     "pred_score_2":67.343,
-    "error":14.609,
+    "error":14.61,
     "t1_wab":0.129,
     "t2_wab":-0.704
   },
@@ -32249,9 +32249,9 @@
     "team_2_id":"brevard",
     "team_1_score":94,
     "team_2_score":68,
-    "pred_score_1":80.802,
-    "pred_score_2":73.52,
-    "error":18.719,
+    "pred_score_1":80.801,
+    "pred_score_2":73.521,
+    "error":18.721,
     "t1_wab":0.018,
     "t2_wab":-0.898
   },
@@ -32281,11 +32281,11 @@
     "team_2_id":"methodist",
     "team_1_score":74,
     "team_2_score":41,
-    "pred_score_1":67.667,
-    "pred_score_2":63.315,
-    "error":28.648,
+    "pred_score_1":67.668,
+    "pred_score_2":63.313,
+    "error":28.646,
     "t1_wab":0.054,
-    "t2_wab":-0.748
+    "t2_wab":-0.749
   },
   {
     "game_key":"2026-12-29_Belhaven_MUW",
@@ -32297,10 +32297,10 @@
     "team_2_id":"muw",
     "team_1_score":117,
     "team_2_score":70,
-    "pred_score_1":87.515,
-    "pred_score_2":78.533,
-    "error":38.018,
-    "t1_wab":0.063,
+    "pred_score_1":87.516,
+    "pred_score_2":78.532,
+    "error":38.016,
+    "t1_wab":0.065,
     "t2_wab":-0.65
   },
   {
@@ -32315,7 +32315,7 @@
     "team_2_score":64,
     "pred_score_1":73.315,
     "pred_score_2":59.927,
-    "error":6.389,
+    "error":6.388,
     "t1_wab":0.039,
     "t2_wab":-0.763
   },
@@ -32329,9 +32329,9 @@
     "team_2_id":"babson",
     "team_1_score":87,
     "team_2_score":65,
-    "pred_score_1":69.276,
+    "pred_score_1":69.275,
     "pred_score_2":64.069,
-    "error":16.792,
+    "error":16.794,
     "t1_wab":0.431,
     "t2_wab":-0.287
   },
@@ -32362,8 +32362,8 @@
     "team_1_score":71,
     "team_2_score":56,
     "pred_score_1":67.682,
-    "pred_score_2":73.179,
-    "error":20.497,
+    "pred_score_2":73.178,
+    "error":20.496,
     "t1_wab":0.179,
     "t2_wab":-0.854
   },
@@ -32377,10 +32377,10 @@
     "team_2_id":"salisbury",
     "team_1_score":67,
     "team_2_score":63,
-    "pred_score_1":69.89,
-    "pred_score_2":67.515,
-    "error":1.625,
-    "t1_wab":0.158,
+    "pred_score_1":69.826,
+    "pred_score_2":67.587,
+    "error":1.761,
+    "t1_wab":0.16,
     "t2_wab":-0.765
   },
   {
@@ -32394,8 +32394,8 @@
     "team_1_score":54,
     "team_2_score":43,
     "pred_score_1":64.867,
-    "pred_score_2":62.523,
-    "error":8.656,
+    "pred_score_2":62.522,
+    "error":8.655,
     "t1_wab":0.032,
     "t2_wab":-0.946
   },
@@ -32409,9 +32409,9 @@
     "team_2_id":"mount-aloysius",
     "team_1_score":77,
     "team_2_score":68,
-    "pred_score_1":89.43,
-    "pred_score_2":77.141,
-    "error":3.288,
+    "pred_score_1":89.429,
+    "pred_score_2":77.142,
+    "error":3.286,
     "t1_wab":0.015,
     "t2_wab":-0.898
   },
@@ -32425,9 +32425,9 @@
     "team_2_id":"geneva",
     "team_1_score":102,
     "team_2_score":57,
-    "pred_score_1":82.629,
-    "pred_score_2":61.26,
-    "error":23.632,
+    "pred_score_1":82.622,
+    "pred_score_2":61.267,
+    "error":23.645,
     "t1_wab":0.019,
     "t2_wab":-0.392
   },
@@ -32457,11 +32457,11 @@
     "team_2_id":"bluffton",
     "team_1_score":90,
     "team_2_score":68,
-    "pred_score_1":76.101,
-    "pred_score_2":80.464,
-    "error":26.363,
+    "pred_score_1":76.109,
+    "pred_score_2":80.457,
+    "error":26.349,
     "t1_wab":0.072,
-    "t2_wab":-0.953
+    "t2_wab":-0.952
   },
   {
     "game_key":"2026-12-29_Brooklyn_Grove City",
@@ -32473,9 +32473,9 @@
     "team_2_id":"brooklyn",
     "team_1_score":69,
     "team_2_score":67,
-    "pred_score_1":65.2,
-    "pred_score_2":62.195,
-    "error":1.004,
+    "pred_score_1":65.202,
+    "pred_score_2":62.193,
+    "error":1.009,
     "t1_wab":0.035,
     "t2_wab":-0.947
   },
@@ -32505,9 +32505,9 @@
     "team_2_id":"hardin-simmons",
     "team_1_score":83,
     "team_2_score":80,
-    "pred_score_1":78.835,
-    "pred_score_2":75.0,
-    "error":0.835,
+    "pred_score_1":78.839,
+    "pred_score_2":74.995,
+    "error":0.844,
     "t1_wab":0.344,
     "t2_wab":-0.5
   },
@@ -32521,9 +32521,9 @@
     "team_2_id":"mary-baldwin",
     "team_1_score":69,
     "team_2_score":55,
-    "pred_score_1":77.297,
-    "pred_score_2":63.798,
-    "error":0.501,
+    "pred_score_1":77.299,
+    "pred_score_2":63.797,
+    "error":0.498,
     "t1_wab":0.046,
     "t2_wab":-0.705
   },
@@ -32553,9 +32553,9 @@
     "team_2_id":"uc-santa-cruz",
     "team_1_score":73,
     "team_2_score":62,
-    "pred_score_1":87.843,
-    "pred_score_2":74.37,
-    "error":2.473,
+    "pred_score_1":87.842,
+    "pred_score_2":74.371,
+    "error":2.471,
     "t1_wab":0.155,
     "t2_wab":-0.386
   },
@@ -32585,9 +32585,9 @@
     "team_2_id":"edgewood",
     "team_1_score":79,
     "team_2_score":65,
-    "pred_score_1":72.374,
+    "pred_score_1":72.375,
     "pred_score_2":75.789,
-    "error":17.415,
+    "error":17.414,
     "t1_wab":0.054,
     "t2_wab":-0.915
   },
@@ -32617,9 +32617,9 @@
     "team_2_id":"desales",
     "team_1_score":74,
     "team_2_score":59,
-    "pred_score_1":66.459,
-    "pred_score_2":56.413,
-    "error":4.954,
+    "pred_score_1":66.454,
+    "pred_score_2":56.418,
+    "error":4.964,
     "t1_wab":0.103,
     "t2_wab":-0.641
   },
@@ -32634,10 +32634,10 @@
     "team_1_score":91,
     "team_2_score":63,
     "pred_score_1":86.095,
-    "pred_score_2":71.753,
-    "error":13.658,
+    "pred_score_2":71.752,
+    "error":13.657,
     "t1_wab":0.038,
-    "t2_wab":-0.686
+    "t2_wab":-0.687
   },
   {
     "game_key":"2026-12-29_Emmanuel (MA)_Skidmore",
@@ -32651,7 +32651,7 @@
     "team_2_score":74,
     "pred_score_1":78.314,
     "pred_score_2":79.249,
-    "error":5.935,
+    "error":5.934,
     "t1_wab":0.149,
     "t2_wab":-0.833
   },
@@ -32683,7 +32683,7 @@
     "team_2_score":60,
     "pred_score_1":66.634,
     "pred_score_2":67.269,
-    "error":8.636,
+    "error":8.635,
     "t1_wab":0.474,
     "t2_wab":-0.498
   },
@@ -32779,7 +32779,7 @@
     "team_2_score":85,
     "pred_score_1":88.686,
     "pred_score_2":78.414,
-    "error":3.727,
+    "error":3.728,
     "t1_wab":0.011,
     "t2_wab":-0.929
   },
@@ -32804,16 +32804,16 @@
     "date":"2026-12-30",
     "team_1":"Millsaps",
     "team_1_id":"millsaps",
-    "team_1_hfa":0,
+    "team_1_hfa":1,
     "team_2":"MUW",
     "team_2_id":"muw",
     "team_1_score":78,
     "team_2_score":58,
-    "pred_score_1":70.202,
-    "pred_score_2":69.475,
-    "error":19.272,
-    "t1_wab":0.063,
-    "t2_wab":-0.9
+    "pred_score_1":71.402,
+    "pred_score_2":68.275,
+    "error":16.873,
+    "t1_wab":0.046,
+    "t2_wab":-0.863
   },
   {
     "game_key":"2026-12-30_Lewis & Clark_Pacific (OR)",
@@ -32841,9 +32841,9 @@
     "team_2_id":"lycoming",
     "team_1_score":95,
     "team_2_score":70,
-    "pred_score_1":78.422,
+    "pred_score_1":78.423,
     "pred_score_2":72.378,
-    "error":18.956,
+    "error":18.955,
     "t1_wab":0.046,
     "t2_wab":-0.888
   },
@@ -32857,9 +32857,9 @@
     "team_2_id":"montclair-state",
     "team_1_score":93,
     "team_2_score":89,
-    "pred_score_1":93.704,
+    "pred_score_1":93.703,
     "pred_score_2":97.213,
-    "error":7.509,
+    "error":7.511,
     "t1_wab":0.488,
     "t2_wab":-0.594
   },
@@ -32890,8 +32890,8 @@
     "team_1_score":82,
     "team_2_score":75,
     "pred_score_1":82.252,
-    "pred_score_2":72.53,
-    "error":2.722,
+    "pred_score_2":72.529,
+    "error":2.723,
     "t1_wab":0.063,
     "t2_wab":-0.79
   },
@@ -32907,8 +32907,8 @@
     "team_2_score":64,
     "pred_score_1":64.309,
     "pred_score_2":57.073,
-    "error":6.235,
-    "t1_wab":0.17,
+    "error":6.236,
+    "t1_wab":0.171,
     "t2_wab":-0.686
   },
   {
@@ -32938,7 +32938,7 @@
     "team_1_score":108,
     "team_2_score":94,
     "pred_score_1":82.175,
-    "pred_score_2":76.643,
+    "pred_score_2":76.644,
     "error":8.469,
     "t1_wab":0.189,
     "t2_wab":-0.708
@@ -32953,7 +32953,7 @@
     "team_2_id":"immaculata",
     "team_1_score":85,
     "team_2_score":64,
-    "pred_score_1":83.126,
+    "pred_score_1":83.125,
     "pred_score_2":81.247,
     "error":19.122,
     "t1_wab":0.029,
@@ -33001,9 +33001,9 @@
     "team_2_id":"hiram",
     "team_1_score":80,
     "team_2_score":60,
-    "pred_score_1":80.477,
-    "pred_score_2":63.352,
-    "error":2.875,
+    "pred_score_1":80.47,
+    "pred_score_2":63.359,
+    "error":2.889,
     "t1_wab":0.022,
     "t2_wab":-0.638
   },
@@ -33019,7 +33019,7 @@
     "team_2_score":58,
     "pred_score_1":69.093,
     "pred_score_2":71.084,
-    "error":15.991,
+    "error":15.992,
     "t1_wab":0.087,
     "t2_wab":-0.874
   },
@@ -33034,8 +33034,8 @@
     "team_1_score":82,
     "team_2_score":44,
     "pred_score_1":82.888,
-    "pred_score_2":56.15,
-    "error":11.263,
+    "pred_score_2":56.149,
+    "error":11.261,
     "t1_wab":0.009,
     "t2_wab":-0.392
   },
@@ -33067,7 +33067,7 @@
     "team_2_score":73,
     "pred_score_1":69.539,
     "pred_score_2":71.399,
-    "error":5.86,
+    "error":5.859,
     "t1_wab":0.011,
     "t2_wab":-0.987
   },
@@ -33081,9 +33081,9 @@
     "team_2_id":"wilson",
     "team_1_score":88,
     "team_2_score":36,
-    "pred_score_1":98.099,
-    "pred_score_2":54.325,
-    "error":8.226,
+    "pred_score_1":98.093,
+    "pred_score_2":54.331,
+    "error":8.238,
     "t1_wab":0.007,
     "t2_wab":-0.123
   },
@@ -33145,9 +33145,9 @@
     "team_2_id":"stevenson",
     "team_1_score":78,
     "team_2_score":68,
-    "pred_score_1":67.422,
-    "pred_score_2":74.16,
-    "error":16.737,
+    "pred_score_1":67.42,
+    "pred_score_2":74.162,
+    "error":16.742,
     "t1_wab":0.119,
     "t2_wab":-0.956
   },
@@ -33163,7 +33163,7 @@
     "team_2_score":79,
     "pred_score_1":73.307,
     "pred_score_2":69.757,
-    "error":2.549,
+    "error":2.55,
     "t1_wab":0.209,
     "t2_wab":-0.764
   },
@@ -33177,11 +33177,11 @@
     "team_2_id":"susquehanna",
     "team_1_score":95,
     "team_2_score":61,
-    "pred_score_1":84.368,
-    "pred_score_2":60.856,
-    "error":10.488,
-    "t1_wab":0.093,
-    "t2_wab":-0.115
+    "pred_score_1":84.301,
+    "pred_score_2":60.92,
+    "error":10.619,
+    "t1_wab":0.092,
+    "t2_wab":-0.117
   },
   {
     "game_key":"2026-12-30_Rhodes_Skidmore",
@@ -33225,10 +33225,10 @@
     "team_2_id":"pitt-greensburg",
     "team_1_score":93,
     "team_2_score":78,
-    "pred_score_1":83.609,
-    "pred_score_2":78.334,
-    "error":9.725,
-    "t1_wab":0.117,
+    "pred_score_1":83.527,
+    "pred_score_2":78.405,
+    "error":9.878,
+    "t1_wab":0.119,
     "t2_wab":-0.806
   },
   {
@@ -33243,7 +33243,7 @@
     "team_2_score":59,
     "pred_score_1":62.448,
     "pred_score_2":63.377,
-    "error":6.929,
+    "error":6.928,
     "t1_wab":0.291,
     "t2_wab":-0.781
   },
@@ -33257,9 +33257,9 @@
     "team_2_id":"penn-college",
     "team_1_score":82,
     "team_2_score":76,
-    "pred_score_1":85.881,
+    "pred_score_1":85.88,
     "pred_score_2":80.505,
-    "error":0.624,
+    "error":0.625,
     "t1_wab":0.038,
     "t2_wab":-0.92
   },
@@ -33289,9 +33289,9 @@
     "team_2_id":"oglethorpe",
     "team_1_score":84,
     "team_2_score":81,
-    "pred_score_1":81.195,
-    "pred_score_2":76.83,
-    "error":1.365,
+    "pred_score_1":81.196,
+    "pred_score_2":76.829,
+    "error":1.367,
     "t1_wab":0.071,
     "t2_wab":-0.913
   },
@@ -33338,7 +33338,7 @@
     "team_1_score":124,
     "team_2_score":80,
     "pred_score_1":93.13,
-    "pred_score_2":61.604,
+    "pred_score_2":61.605,
     "error":12.475,
     "t1_wab":0.028,
     "t2_wab":-0.176
@@ -33353,9 +33353,9 @@
     "team_2_id":"geneva",
     "team_1_score":96,
     "team_2_score":69,
-    "pred_score_1":77.651,
-    "pred_score_2":65.786,
-    "error":15.135,
+    "pred_score_1":77.644,
+    "pred_score_2":65.793,
+    "error":15.148,
     "t1_wab":0.027,
     "t2_wab":-0.806
   },
@@ -33369,11 +33369,11 @@
     "team_2_id":"wooster",
     "team_1_score":86,
     "team_2_score":78,
-    "pred_score_1":83.039,
-    "pred_score_2":65.556,
-    "error":9.482,
+    "pred_score_1":83.043,
+    "pred_score_2":65.552,
+    "error":9.49,
     "t1_wab":0.085,
-    "t2_wab":-0.526
+    "t2_wab":-0.525
   },
   {
     "game_key":"2026-12-30_Mount Aloysius_Salisbury",
@@ -33385,11 +33385,11 @@
     "team_2_id":"mount-aloysius",
     "team_1_score":85,
     "team_2_score":84,
-    "pred_score_1":85.565,
-    "pred_score_2":69.126,
-    "error":15.438,
+    "pred_score_1":85.633,
+    "pred_score_2":69.064,
+    "error":15.569,
     "t1_wab":0.022,
-    "t2_wab":-0.842
+    "t2_wab":-0.84
   },
   {
     "game_key":"2026-12-30_Middlebury_St. Lawrence",
@@ -33417,9 +33417,9 @@
     "team_2_id":"medgar-evers",
     "team_1_score":95,
     "team_2_score":66,
-    "pred_score_1":82.727,
-    "pred_score_2":63.08,
-    "error":9.353,
+    "pred_score_1":82.733,
+    "pred_score_2":63.074,
+    "error":9.341,
     "t1_wab":0.002,
     "t2_wab":-0.948
   },
@@ -33434,8 +33434,8 @@
     "team_1_score":93,
     "team_2_score":78,
     "pred_score_1":71.109,
-    "pred_score_2":72.927,
-    "error":16.818,
+    "pred_score_2":72.926,
+    "error":16.817,
     "t1_wab":0.038,
     "t2_wab":-0.959
   },
@@ -33450,7 +33450,7 @@
     "team_1_score":80,
     "team_2_score":69,
     "pred_score_1":66.059,
-    "pred_score_2":61.842,
+    "pred_score_2":61.843,
     "error":6.783,
     "t1_wab":0.13,
     "t2_wab":-0.671
@@ -33466,8 +33466,8 @@
     "team_1_score":67,
     "team_2_score":64,
     "pred_score_1":70.001,
-    "pred_score_2":79.254,
-    "error":12.253,
+    "pred_score_2":79.253,
+    "error":12.252,
     "t1_wab":0.15,
     "t2_wab":-0.933
   },
@@ -33482,8 +33482,8 @@
     "team_1_score":77,
     "team_2_score":73,
     "pred_score_1":81.065,
-    "pred_score_2":72.943,
-    "error":4.122,
+    "pred_score_2":72.944,
+    "error":4.121,
     "t1_wab":0.022,
     "t2_wab":-0.906
   },
@@ -33529,9 +33529,9 @@
     "team_2_id":"johnson-and-wales-n-c",
     "team_1_score":67,
     "team_2_score":63,
-    "pred_score_1":77.329,
-    "pred_score_2":59.756,
-    "error":13.573,
+    "pred_score_1":77.337,
+    "pred_score_2":59.748,
+    "error":13.589,
     "t1_wab":null,
     "t2_wab":null
   },
@@ -33594,8 +33594,8 @@
     "team_1_score":88,
     "team_2_score":56,
     "pred_score_1":82.275,
-    "pred_score_2":79.643,
-    "error":29.368,
+    "pred_score_2":79.642,
+    "error":29.367,
     "t1_wab":0.11,
     "t2_wab":-0.764
   },
@@ -33673,11 +33673,11 @@
     "team_2_id":"baldwin-wallace",
     "team_1_score":96,
     "team_2_score":87,
-    "pred_score_1":81.276,
-    "pred_score_2":81.439,
-    "error":9.163,
+    "pred_score_1":81.274,
+    "pred_score_2":81.441,
+    "error":9.166,
     "t1_wab":0.179,
-    "t2_wab":-0.734
+    "t2_wab":-0.733
   },
   {
     "game_key":"2026-12-30_Aurora_Monmouth (IL)",
@@ -33706,9 +33706,9 @@
     "team_1_score":70,
     "team_2_score":61,
     "pred_score_1":76.507,
-    "pred_score_2":68.665,
-    "error":1.158,
-    "t1_wab":0.131,
+    "pred_score_2":68.664,
+    "error":1.157,
+    "t1_wab":0.13,
     "t2_wab":-0.573
   },
   {
@@ -33721,9 +33721,9 @@
     "team_2_id":"tcnj",
     "team_1_score":80,
     "team_2_score":73,
-    "pred_score_1":71.568,
+    "pred_score_1":71.567,
     "pred_score_2":64.629,
-    "error":0.061,
+    "error":0.062,
     "t1_wab":0.15,
     "t2_wab":-0.649
   },
@@ -33738,7 +33738,7 @@
     "team_1_score":86,
     "team_2_score":57,
     "pred_score_1":82.519,
-    "pred_score_2":76.343,
+    "pred_score_2":76.342,
     "error":22.824,
     "t1_wab":0.085,
     "t2_wab":-0.796
@@ -33753,9 +33753,9 @@
     "team_2_id":"allegheny",
     "team_1_score":76,
     "team_2_score":55,
-    "pred_score_1":78.548,
-    "pred_score_2":60.792,
-    "error":3.244,
+    "pred_score_1":78.541,
+    "pred_score_2":60.797,
+    "error":3.255,
     "t1_wab":0.038,
     "t2_wab":-0.473
   },
@@ -33771,7 +33771,7 @@
     "team_2_score":59,
     "pred_score_1":68.907,
     "pred_score_2":50.644,
-    "error":0.736,
+    "error":0.738,
     "t1_wab":0.032,
     "t2_wab":-0.526
   },
@@ -33785,9 +33785,9 @@
     "team_2_id":"albright",
     "team_1_score":80,
     "team_2_score":76,
-    "pred_score_1":76.103,
-    "pred_score_2":69.038,
-    "error":3.065,
+    "pred_score_1":76.107,
+    "pred_score_2":69.034,
+    "error":3.074,
     "t1_wab":0.102,
     "t2_wab":-0.826
   },
@@ -33850,8 +33850,8 @@
     "team_1_score":112,
     "team_2_score":110,
     "pred_score_1":95.169,
-    "pred_score_2":89.703,
-    "error":3.466,
+    "pred_score_2":89.702,
+    "error":3.467,
     "t1_wab":0.222,
     "t2_wab":-0.65
   },
@@ -33897,9 +33897,9 @@
     "team_2_id":"emory",
     "team_1_score":64,
     "team_2_score":61,
-    "pred_score_1":68.34,
-    "pred_score_2":74.807,
-    "error":9.467,
+    "pred_score_1":68.341,
+    "pred_score_2":74.806,
+    "error":9.466,
     "t1_wab":0.614,
     "t2_wab":-0.664
   },
@@ -33913,9 +33913,9 @@
     "team_2_id":"calvin",
     "team_1_score":79,
     "team_2_score":71,
-    "pred_score_1":71.896,
-    "pred_score_2":64.641,
-    "error":0.746,
+    "pred_score_1":71.899,
+    "pred_score_2":64.638,
+    "error":0.739,
     "t1_wab":0.257,
     "t2_wab":-0.5
   },
@@ -33979,7 +33979,7 @@
     "team_2_score":98,
     "pred_score_1":97.148,
     "pred_score_2":86.161,
-    "error":0.987,
+    "error":0.988,
     "t1_wab":0.06,
     "t2_wab":-0.701
   },
@@ -34009,7 +34009,7 @@
     "team_2_id":"st-joseph-s-l-i",
     "team_1_score":72,
     "team_2_score":62,
-    "pred_score_1":83.636,
+    "pred_score_1":83.637,
     "pred_score_2":68.668,
     "error":4.969,
     "t1_wab":0.031,
@@ -34043,7 +34043,7 @@
     "team_2_score":82,
     "pred_score_1":83.95,
     "pred_score_2":72.015,
-    "error":6.935,
+    "error":6.936,
     "t1_wab":0.03,
     "t2_wab":-0.806
   },
@@ -34057,10 +34057,10 @@
     "team_2_id":"washington-and-lee",
     "team_1_score":69,
     "team_2_score":65,
-    "pred_score_1":71.691,
-    "pred_score_2":68.15,
-    "error":0.459,
-    "t1_wab":0.199,
+    "pred_score_1":71.703,
+    "pred_score_2":68.139,
+    "error":0.436,
+    "t1_wab":0.198,
     "t2_wab":-0.761
   },
   {
@@ -34075,7 +34075,7 @@
     "team_2_score":73,
     "pred_score_1":87.59,
     "pred_score_2":76.637,
-    "error":2.046,
+    "error":2.047,
     "t1_wab":0.016,
     "t2_wab":-0.929
   },
@@ -34107,7 +34107,7 @@
     "team_2_score":61,
     "pred_score_1":71.784,
     "pred_score_2":62.809,
-    "error":5.976,
+    "error":5.975,
     "t1_wab":0.179,
     "t2_wab":-0.544
   },
@@ -34123,7 +34123,7 @@
     "team_2_score":69,
     "pred_score_1":77.175,
     "pred_score_2":60.195,
-    "error":10.019,
+    "error":10.02,
     "t1_wab":0.054,
     "t2_wab":-0.498
   },
@@ -34139,7 +34139,7 @@
     "team_2_score":67,
     "pred_score_1":79.482,
     "pred_score_2":75.344,
-    "error":31.863,
+    "error":31.862,
     "t1_wab":0.108,
     "t2_wab":-0.778
   },
@@ -34170,7 +34170,7 @@
     "team_1_score":72,
     "team_2_score":50,
     "pred_score_1":71.399,
-    "pred_score_2":63.363,
+    "pred_score_2":63.362,
     "error":13.963,
     "t1_wab":0.042,
     "t2_wab":-0.885
@@ -34187,7 +34187,7 @@
     "team_2_score":83,
     "pred_score_1":97.955,
     "pred_score_2":80.06,
-    "error":10.896,
+    "error":10.895,
     "t1_wab":0.071,
     "t2_wab":-0.434
   },
@@ -34201,7 +34201,7 @@
     "team_2_id":"clark",
     "team_1_score":76,
     "team_2_score":48,
-    "pred_score_1":78.383,
+    "pred_score_1":78.382,
     "pred_score_2":53.433,
     "error":3.051,
     "t1_wab":0.082,
@@ -34269,7 +34269,7 @@
     "pred_score_2":79.175,
     "error":8.311,
     "t1_wab":0.129,
-    "t2_wab":-0.751
+    "t2_wab":-0.75
   },
   {
     "game_key":"2026-12-31_Rhode Island Col._SUNY Maritime",
@@ -34281,7 +34281,7 @@
     "team_2_id":"suny-maritime",
     "team_1_score":80,
     "team_2_score":69,
-    "pred_score_1":79.311,
+    "pred_score_1":79.31,
     "pred_score_2":69.521,
     "error":1.211,
     "t1_wab":0.04,
@@ -34314,8 +34314,8 @@
     "team_1_score":65,
     "team_2_score":56,
     "pred_score_1":58.067,
-    "pred_score_2":60.896,
-    "error":11.829,
+    "pred_score_2":60.897,
+    "error":11.83,
     "t1_wab":0.036,
     "t2_wab":-0.958
   },
@@ -34361,9 +34361,9 @@
     "team_2_id":"colorado-college",
     "team_1_score":79,
     "team_2_score":68,
-    "pred_score_1":73.149,
-    "pred_score_2":70.411,
-    "error":8.262,
+    "pred_score_1":73.15,
+    "pred_score_2":70.41,
+    "error":8.26,
     "t1_wab":0.164,
     "t2_wab":-0.808
   },
@@ -34425,9 +34425,9 @@
     "team_2_id":"texas-lutheran",
     "team_1_score":78,
     "team_2_score":69,
-    "pred_score_1":72.734,
-    "pred_score_2":59.317,
-    "error":4.418,
+    "pred_score_1":72.73,
+    "pred_score_2":59.321,
+    "error":4.409,
     "t1_wab":0.021,
     "t2_wab":-0.803
   },
@@ -34457,9 +34457,9 @@
     "team_2_id":"letourneau",
     "team_1_score":107,
     "team_2_score":87,
-    "pred_score_1":95.033,
-    "pred_score_2":90.118,
-    "error":15.085,
+    "pred_score_1":95.036,
+    "pred_score_2":90.115,
+    "error":15.079,
     "t1_wab":0.217,
     "t2_wab":-0.69
   },
@@ -34474,7 +34474,7 @@
     "team_1_score":100,
     "team_2_score":74,
     "pred_score_1":83.579,
-    "pred_score_2":73.087,
+    "pred_score_2":73.088,
     "error":15.508,
     "t1_wab":0.344,
     "t2_wab":-0.224
@@ -34505,11 +34505,11 @@
     "team_2_id":"wpi",
     "team_1_score":80,
     "team_2_score":68,
-    "pred_score_1":71.856,
-    "pred_score_2":66.98,
-    "error":7.124,
+    "pred_score_1":71.855,
+    "pred_score_2":66.981,
+    "error":7.126,
     "t1_wab":0.352,
-    "t2_wab":-0.339
+    "t2_wab":-0.34
   },
   {
     "game_key":"2027-01-01_Wheaton (IL)_Williams",
